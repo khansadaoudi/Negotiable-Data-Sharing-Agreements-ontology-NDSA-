@@ -1,0 +1,1236 @@
+@prefix : <https://w3id.org/ndsa#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://w3id.org/ndsa#> .
+
+<https://w3id.org/ndsa> rdf:type owl:Ontology ;
+                         owl:versionIRI <https://w3id.org/ndsa/1.0.0> ;
+                         owl:imports <http://www.w3.org/ns/dcat3> ,
+                                     <https://w3id.org/dpv/2.3/owl#> ;
+                         <http://purl.org/dc/terms/creator> "Khensa Daoudi" ;
+                         rdfs:comment "This ontology represent the Negotiable Data Sharing Agreement for Data Spaces" ;
+                         rdfs:label "Negotiable Data Sharing Agreement Ontology" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty ;
+                                   rdfs:subPropertyOf <http://purl.org/dc/terms/description> .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/ndsa#partiallyAlignement
+:partiallyAlignement rdf:type owl:AnnotationProperty ;
+                     rdfs:comment "It indicates that there is a partial semantic corresponding between ontology entities without implying equivalence"@en ;
+                     rdfs:label "Partially Alignement"@en ;
+                     :partiallyAlignement <http://www.w3.org/ns/odrl/2/LeftOperand> .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/addresses
+<https://w3id.org/addresses> rdf:type owl:ObjectProperty ;
+                             rdfs:domain :Provision ;
+                             rdfs:range :Party ;
+                             rdfs:comment "The addresses property is used to indicate the party that is addressed by a provision."@en ;
+                             rdfs:label "addresses"@en .
+
+
+###  https://w3id.org/concernsValue
+<https://w3id.org/concernsValue> rdf:type owl:ObjectProperty ;
+                                 rdfs:domain :ValuePreference ;
+                                 rdfs:range :Value ;
+                                 rdfs:comment "The concernsValue property is used to indicate the value that is concerned by a value preference."@en ;
+                                 rdfs:label "concerns value"@en .
+
+
+###  https://w3id.org/hasActivationCondition
+<https://w3id.org/hasActivationCondition> rdf:type owl:ObjectProperty ;
+                                          rdfs:domain :Provision ;
+                                          rdfs:range :ActivationCondition ;
+                                          rdfs:comment "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en ;
+                                          rdfs:label "has activation condition"@en .
+
+
+###  https://w3id.org/hasClause
+<https://w3id.org/hasClause> rdf:type owl:ObjectProperty ;
+                             rdfs:domain :DataSharingOffer ;
+                             rdfs:range :Clause ;
+                             rdfs:comment "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en ;
+                             rdfs:label "has clause"@en .
+
+
+###  https://w3id.org/hasRole
+<https://w3id.org/hasRole> rdf:type owl:ObjectProperty ;
+                           rdfs:domain :Party ;
+                           rdfs:range :Role ;
+                           rdfs:comment "The hasRole property is used to indicate the role that a party plays during the negotiation process."@en ;
+                           rdfs:label "has role"@en .
+
+
+###  https://w3id.org/hasSecondValue
+<https://w3id.org/hasSecondValue> rdf:type owl:ObjectProperty ;
+                                  rdfs:domain :PreferenceRelation ;
+                                  rdfs:range :Value ;
+                                  rdfs:comment "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en ;
+                                  rdfs:label "has second value"@en .
+
+
+###  https://w3id.org/ndsa#challenges
+:challenges rdf:type owl:ObjectProperty ;
+            rdfs:domain :Argument ;
+            rdfs:range :DataSharingOffer ,
+                       :Provision ,
+                       :Term ;
+            rdfs:comment "The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term."@en ;
+            rdfs:label "challenges"@en .
+
+
+###  https://w3id.org/ndsa#complements
+:complements rdf:type owl:ObjectProperty ;
+             rdfs:domain :Provision ;
+             rdfs:range :Provision ;
+             rdfs:comment "The complements property is used to indicate two provisions work together to govern a contractual aspect."@en ;
+             rdfs:label "complements"@en .
+
+
+###  https://w3id.org/ndsa#concernsIssue
+:concernsIssue rdf:type owl:ObjectProperty ;
+               rdfs:domain :IssuePreference ;
+               rdfs:range :Issue ;
+               rdfs:comment "The concernsIssue property is used to indicate the issue that is concerned by an issue preference."@en ;
+               rdfs:label "concerns issue"@en .
+
+
+###  https://w3id.org/ndsa#dependsOn
+:dependsOn rdf:type owl:ObjectProperty ;
+           rdfs:domain :Provision ;
+           rdfs:range :Provision ;
+           rdfs:comment "The dependsOn property is used to indicate that one provision depends on another provision."@en ;
+           rdfs:label "depends on"@en .
+
+
+###  https://w3id.org/ndsa#exchangedIn
+:exchangedIn rdf:type owl:ObjectProperty ;
+             rdfs:domain :DataSharingOffer ;
+             rdfs:range :NegotiationRound ;
+             rdfs:comment "The exchangedIn property is used to indicate the negotiation round in which a data sharing offer is exchanged."@en ;
+             rdfs:label "exchanged in"@en .
+
+
+###  https://w3id.org/ndsa#expresses
+:expresses rdf:type owl:ObjectProperty ;
+           rdfs:domain :Provision ;
+           rdfs:range :DeonticModality ;
+           rdfs:comment "The expresses property is used to indicate the deontic modality that is expressed by a provision."@en ;
+           rdfs:label "expresses"@en .
+
+
+###  https://w3id.org/ndsa#hasAcceptableValue
+:hasAcceptableValue rdf:type owl:ObjectProperty ;
+                    rdfs:domain :AcceptableValueSet ;
+                    rdfs:range :Value ;
+                    rdfs:comment "The hasAcceptableValue property is used to indicate the values that are considered acceptable for a particular issue."@en ;
+                    rdfs:label "has acceptable value"@en .
+
+
+###  https://w3id.org/ndsa#hasAction
+:hasAction rdf:type owl:ObjectProperty ;
+           rdfs:domain :NegotiationProcess ;
+           rdfs:range :NegotiationAction ;
+           rdfs:comment "The hasAction property is used to indicate the negotiation actions that are part of a negotiation process."@en ;
+           rdfs:label "has action"@en .
+
+
+###  https://w3id.org/ndsa#hasFirstValue
+:hasFirstValue rdf:type owl:ObjectProperty ;
+               rdfs:domain :PreferenceRelation ;
+               rdfs:range :Value ;
+               rdfs:comment "The hasFirstValue property is used to indicate the first value that is concerned by a preference relation."@en ;
+               rdfs:label "has first value"@en .
+
+
+###  https://w3id.org/ndsa#hasGovernanceRule
+:hasGovernanceRule rdf:type owl:ObjectProperty ;
+                   rdfs:domain :GovernanceFramework ;
+                   rdfs:range :GovernanceRule ;
+                   rdfs:comment "The hasGovernanceRule property is used to indicate the governance rules that are part of a governance framework."@en ;
+                   rdfs:label "has governance rule"@en .
+
+
+###  https://w3id.org/ndsa#hasIssue
+:hasIssue rdf:type owl:ObjectProperty ;
+          rdfs:domain :Term ;
+          rdfs:range :Issue ;
+          rdfs:comment "The hasIssue property is used to indicate the issue that is concerned by a term."@en ;
+          rdfs:label "has issue"@en .
+
+
+###  https://w3id.org/ndsa#hasNegotiationProfile
+:hasNegotiationProfile rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Party ;
+                       rdfs:range :NegotiationProfile ;
+                       rdfs:comment "The hasNegotiationProfile property is used to indicate the negotiation profile that is associated with a party."@en ;
+                       rdfs:label "has negotiation profile"@en .
+
+
+###  https://w3id.org/ndsa#hasNegotiationRound
+:hasNegotiationRound rdf:type owl:ObjectProperty ;
+                     rdfs:domain :NegotiationProcess ;
+                     rdfs:range :NegotiationRound ;
+                     rdfs:comment "The hasNegotiationRound property is used to indicate the negotiation rounds that are part of a negotiation process."@en ;
+                     rdfs:label "has negotiation round"@en .
+
+
+###  https://w3id.org/ndsa#hasNegotiationRule
+:hasNegotiationRule rdf:type owl:ObjectProperty ;
+                    rdfs:domain :NegotiationProtocol ;
+                    rdfs:range :NegotiationRule ;
+                    rdfs:comment "The hasNegotiationRule property is used to indicate the negotiation rules that are part of a negotiation protocol."@en ;
+                    rdfs:label "has negotiation rule"@en .
+
+
+###  https://w3id.org/ndsa#hasOutcome
+:hasOutcome rdf:type owl:ObjectProperty ;
+            rdfs:domain :NegotiationProcess ;
+            rdfs:range :NegotiationOutcome ;
+            rdfs:comment "The hasOutcome property is used to indicate the negotiation outcome ."@en ;
+            rdfs:label "has outcome"@en .
+
+
+###  https://w3id.org/ndsa#hasParticipant
+:hasParticipant rdf:type owl:ObjectProperty ;
+                rdfs:domain :NegotiationProcess ;
+                rdfs:range :Party ;
+                rdfs:comment "The hasParticipant property is used to indicate the parties that are participating in a negotiation process."@en ;
+                rdfs:label "has participant"@en .
+
+
+###  https://w3id.org/ndsa#hasPreferenceRelation
+:hasPreferenceRelation rdf:type owl:ObjectProperty ;
+                       rdfs:domain :OrdinalPreference ;
+                       rdfs:range :PreferenceRelation ;
+                       rdfs:comment "The hasPreferenceRelation property is used to indicate the preference relations that are part of an ordinal preference."@en ;
+                       rdfs:label "has preference relation"@en .
+
+
+###  https://w3id.org/ndsa#hasPrefrences
+:hasPrefrences rdf:type owl:ObjectProperty ;
+               rdfs:domain :NegotiationProfile ;
+               rdfs:range :Prefrence ;
+               rdfs:comment "The hasPreferences property is used to indicate the preferences that are part of a negotiation profile."@en ;
+               rdfs:label "has preferences"@en .
+
+
+###  https://w3id.org/ndsa#hasProtocol
+:hasProtocol rdf:type owl:ObjectProperty ;
+             rdfs:domain :NegotiationProcess ;
+             rdfs:range :NegotiationProtocol ;
+             rdfs:comment "The hasProtocol property is used to indicate the negotiation protocol that governs a negotiation process."@en ;
+             rdfs:label "has protocol"@en .
+
+
+###  https://w3id.org/ndsa#hasProvider
+:hasProvider rdf:type owl:ObjectProperty ;
+             rdfs:domain :DataProduct ;
+             rdfs:range :DataProvider ;
+             rdfs:comment "The hasProvider property is used to indicate the data provider that provides a data product."@en ;
+             rdfs:label "has provider"@en .
+
+
+###  https://w3id.org/ndsa#hasProvision
+:hasProvision rdf:type owl:ObjectProperty ;
+              rdfs:domain :Clause ;
+              rdfs:range :Provision ;
+              rdfs:comment "The hasProvision property is used to indicate the provisions that are part of a clause."@en ;
+              rdfs:label "has provision"@en .
+
+
+###  https://w3id.org/ndsa#hasSignature
+:hasSignature rdf:type owl:ObjectProperty ;
+              rdfs:domain :DataSharingAgreement ;
+              rdfs:range :Signature ;
+              rdfs:comment "The hasSignature property is used to indicate the signature on a data sharing agreement."@en ;
+              rdfs:label "has signature"@en .
+
+
+###  https://w3id.org/ndsa#hasStatus
+:hasStatus rdf:type owl:ObjectProperty ;
+           rdfs:domain :NegotiationProcess ;
+           rdfs:range :NegotiationStatus ;
+           rdfs:comment "The hasStatus property is used to indicate the status of a negotiation process."@en ;
+           rdfs:label "has status"@en .
+
+
+###  https://w3id.org/ndsa#hasTerm
+:hasTerm rdf:type owl:ObjectProperty ;
+         rdfs:domain :Provision ;
+         rdfs:range :Term ;
+         rdfs:comment "The hasTerm property is used to indicate the terms that are part of a provision."@en ;
+         rdfs:label "has term"@en .
+
+
+###  https://w3id.org/ndsa#hasTerminationCondition
+:hasTerminationCondition rdf:type owl:ObjectProperty ;
+                         rdfs:domain :TerminationRule ;
+                         rdfs:range :TerminationCondition ;
+                         rdfs:comment "The hasTerminationCondition property is used to indicate the termination conditions that are part of a termination rule."@en ;
+                         rdfs:label "has termination condition"@en .
+
+
+###  https://w3id.org/ndsa#hasValue
+:hasValue rdf:type owl:ObjectProperty ;
+          rdfs:domain :Issue ;
+          rdfs:range :Value ;
+          rdfs:comment "The hasValue property is used to indicate the value that is associated with an issue."@en ;
+          rdfs:label "has value"@en .
+
+
+###  https://w3id.org/ndsa#isBasedOn
+:isBasedOn rdf:type owl:ObjectProperty ;
+           rdfs:domain :LegalRule ;
+           rdfs:range :LegalSource ;
+           rdfs:comment "The isBasedOn property is used to indicate the legal source that a legal rule is based on."@en ;
+           rdfs:label "is based on"@en .
+
+
+###  https://w3id.org/ndsa#isConstrainedBy
+:isConstrainedBy rdf:type owl:ObjectProperty ;
+                 rdfs:domain :NegotiationRule ;
+                 rdfs:range :GovernanceRule ;
+                 rdfs:comment "The isConstrainedBy property is used to indicate the governance rule that constrains a negotiation rule."@en ;
+                 rdfs:label "is constrained by"@en .
+
+
+###  https://w3id.org/ndsa#isException
+:isException rdf:type owl:ObjectProperty ;
+             rdfs:domain :Provision ;
+             rdfs:range :Provision ;
+             rdfs:comment "The isException property is used to indicate that one provision is an exception to another provision."@en ;
+             rdfs:label "is exception"@en .
+
+
+###  https://w3id.org/ndsa#isGoverned
+:isGoverned rdf:type owl:ObjectProperty ;
+            rdfs:domain :NegotiationProcess ;
+            rdfs:range :GovernanceFramework ;
+            rdfs:comment "The isGoverned property is used to indicate the governance framework that governs a negotiation process."@en ;
+            rdfs:label "is governed"@en .
+
+
+###  https://w3id.org/ndsa#isReceiver
+:isReceiver rdf:type owl:ObjectProperty ;
+            rdfs:domain :Party ;
+            rdfs:range :Message ;
+            rdfs:comment "The isReceiver property is used to indicate the party that receives a message."@en ;
+            rdfs:label "is receiver"@en .
+
+
+###  https://w3id.org/ndsa#isSender
+:isSender rdf:type owl:ObjectProperty ;
+          rdfs:domain :Party ;
+          rdfs:range :Message ;
+          rdfs:comment "The isSender property is used to indicate the party that sends a message."@en ;
+          rdfs:label "is sender"@en .
+
+
+###  https://w3id.org/ndsa#leadsTo
+:leadsTo rdf:type owl:ObjectProperty ;
+         rdfs:domain :DataSharingOffer ;
+         rdfs:range :DataSharingAgreement ;
+         rdfs:comment "The leadsTo property is used to indicate that a data sharing offer leads to a data sharing agreement, when negotiation has positive outcome."@en ;
+         rdfs:label "leads to"@en .
+
+
+###  https://w3id.org/ndsa#negotiateOver
+:negotiateOver rdf:type owl:ObjectProperty ;
+               rdfs:domain :DataSharingOffer ;
+               rdfs:range :DataProduct ;
+               rdfs:comment "The negotiateOver property is used to indicate the data product that is the object of the negotiation."@en ;
+               rdfs:label "negotiate over"@en .
+
+
+###  https://w3id.org/ndsa#performedBy
+:performedBy rdf:type owl:ObjectProperty ;
+             rdfs:domain :NegotiationAction ;
+             rdfs:range :Party ;
+             rdfs:comment "The performedBy property is used to indicate the party that performs a negotiation action."@en ;
+             rdfs:label "performed by"@en .
+
+
+###  https://w3id.org/ndsa#precedes
+:precedes rdf:type owl:ObjectProperty ;
+          rdfs:domain :Provision ;
+          rdfs:range :Provision ;
+          rdfs:comment "The precedes property is used to indicate that one provision precedes another provision."@en ;
+          rdfs:label "precedes"@en .
+
+
+###  https://w3id.org/ndsa#proposes
+:proposes rdf:type owl:ObjectProperty ;
+          rdfs:domain :Party ;
+          rdfs:range :NegotiationRule ;
+          rdfs:comment "The proposes property is used to indicate the negotiation rule that is proposed by a party."@en ;
+          rdfs:label "proposes"@en .
+
+
+###  https://w3id.org/ndsa#receives
+:receives rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdfs:domain :Party ;
+          rdfs:range :DataSharingOffer ;
+          rdfs:comment "The receives property is used to indicate the data sharing offer that is received by a party."@en ;
+          rdfs:label "receives"@en .
+
+
+###  https://w3id.org/ndsa#responsesTo
+:responsesTo rdf:type owl:ObjectProperty ;
+             rdfs:domain :DataSharingOffer ;
+             rdfs:range :DataSharingOffer ;
+             rdfs:comment "The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en ;
+             rdfs:label "responses to"@en .
+
+
+###  https://w3id.org/ndsa#restricts
+:restricts rdf:type owl:ObjectProperty ;
+           rdfs:domain :Provision ;
+           rdfs:range :Provision ;
+           rdfs:comment "The restricts property is used to indicate that one provision restricts another provision."@en ;
+           rdfs:label "restricts"@en .
+
+
+###  https://w3id.org/ndsa#resultsIn
+:resultsIn rdf:type owl:ObjectProperty ;
+           rdfs:domain :NegotiationOutcome ;
+           rdfs:range :DataSharingAgreement ;
+           rdfs:comment "The resultsIn property is used to indicate the data sharing agreement that results from a negotiation outcome."@en ;
+           rdfs:label "results in"@en .
+
+
+###  https://w3id.org/ndsa#satisfies
+:satisfies rdf:type owl:ObjectProperty ;
+           rdfs:domain :StateOfTheWorld ;
+           rdfs:range :ActivationCondition ;
+           rdfs:comment "The satisfies property is used to indicate the activation condition that is satisfied by a state of the world."@en ;
+           rdfs:label "satisfies"@en .
+
+
+###  https://w3id.org/ndsa#sends
+:sends rdf:type owl:ObjectProperty ;
+       rdfs:domain :Party ;
+       rdfs:range :DataSharingOffer ;
+       rdfs:comment "The sends property is used to indicate the data sharing offer that is sent by a party."@en ;
+       rdfs:label "sends"@en .
+
+
+###  https://w3id.org/ndsa#signedBy
+:signedBy rdf:type owl:ObjectProperty ;
+          rdfs:domain :Signature ;
+          rdfs:range :Party ;
+          rdfs:comment "The signedBy property is used to indicate the party that signed a signature."@en ;
+          rdfs:label "signed by"@en .
+
+
+###  https://w3id.org/ndsa#specifies
+:specifies rdf:type owl:ObjectProperty ;
+           rdfs:domain :Provision ;
+           rdfs:range :Provision ;
+           rdfs:comment "The specifies property is used to indicate that one provision provides more granular description of what is mentioned in an another provision ."@en ;
+           rdfs:label "specifies"@en .
+
+
+###  https://w3id.org/ndsa#subjectOf
+:subjectOf rdf:type owl:ObjectProperty ;
+           rdfs:domain :Issue ;
+           rdfs:range :Restriction ;
+           rdfs:comment "The subjectOf property is used to indicate the restriction that the issue relates to."@en ;
+           rdfs:label "subject of"@en .
+
+
+###  https://w3id.org/ndsa#supports
+:supports rdf:type owl:ObjectProperty ;
+          rdfs:domain :Argument ;
+          rdfs:range :DataSharingOffer ,
+                     :Provision ,
+                     :Term ;
+          rdfs:comment "The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term."@en ;
+          rdfs:label "supports"@en .
+
+
+###  https://w3id.org/ndsa#triggerdBy
+:triggerdBy rdf:type owl:ObjectProperty ;
+            rdfs:domain :Provision ;
+            rdfs:range :GovernanceRule ;
+            rdfs:comment "The triggeredBy property is used to indicate the governance rule that triggers a provision."@en ;
+            rdfs:label "triggered by"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/ndsa#hasContent
+:hasContent rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Message ;
+            rdfs:range xsd:string ;
+            rdfs:comment "The hasContent property is used to indicate the content of a message."@en ;
+            rdfs:label "has content"@en .
+
+
+###  https://w3id.org/ndsa#hasCreationDate
+:hasCreationDate rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :DataSharingAgreement ,
+                             :DataSharingOffer ;
+                 rdfs:range xsd:dateTime ;
+                 rdfs:comment "The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created."@en ;
+                 rdfs:label "has creation date"@en .
+
+
+###  https://w3id.org/ndsa#hasDate
+:hasDate rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Signature ;
+         rdfs:range xsd:dateTime ;
+         rdfs:comment "The hasDate property is used to indicate the date when a signature was created."@en ;
+         rdfs:label "has date"@en .
+
+
+###  https://w3id.org/ndsa#hasEffectiveDate
+:hasEffectiveDate rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :DataSharingAgreement ;
+                  rdfs:range xsd:dateTime ;
+                  rdfs:comment "The hasEffectiveDate property is used to indicate the date when a data sharing agreement becomes effective."@en ;
+                  rdfs:label "has effective date"@en .
+
+
+###  https://w3id.org/ndsa#hasExpression
+:hasExpression rdf:type owl:DatatypeProperty ;
+               rdfs:domain :ActivationCondition ;
+               rdfs:range xsd:string ;
+               rdfs:comment "The hasExpression property is used to indicate the expression associated with an activation condition."@en ;
+               rdfs:label "has expression"@en .
+
+
+###  https://w3id.org/ndsa#hasName
+:hasName rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Issue ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The hasName property is used to indicate the name of an issue."@en ;
+         rdfs:label "has name"@en .
+
+
+###  https://w3id.org/ndsa#hasNegotiability
+:hasNegotiability rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :IssuePreference ;
+                  rdfs:range xsd:boolean ;
+                  rdfs:comment "The hasNegotiability property is used to indicate whether an issue is negotiable or not."@en ;
+                  rdfs:label "has negotiability"@en .
+
+
+###  https://w3id.org/ndsa#hasNumericalValue
+:hasNumericalValue rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :Value ;
+                   rdfs:range xsd:float ;
+                   rdfs:comment "The hasNumericalValue property is used to indicate the numerical value associated to a value of an issue ."@en ;
+                   rdfs:label "has numerical value"@en .
+
+
+###  https://w3id.org/ndsa#hasTerminationDate
+:hasTerminationDate rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :DataSharingAgreement ;
+                    rdfs:range xsd:dateTime ;
+                    rdfs:comment "The hasTerminationDate property is used to indicate the date when a data sharing agreement terminates."@en ;
+                    rdfs:label "has termination date"@en .
+
+
+###  https://w3id.org/ndsa#hasText
+:hasText rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Clause ,
+                     :Provision ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The hasText property is used to indicate the text of a clause or provision."@en ;
+         rdfs:label "has text"@en .
+
+
+###  https://w3id.org/ndsa#hasTextualValue
+:hasTextualValue rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty ;
+                 rdfs:domain :Value ;
+                 rdfs:range xsd:string ;
+                 rdfs:comment "The hasTextualValue property is used to indicate the textual value associated with a value of an issue."@en ;
+                 rdfs:label "has textual value"@en .
+
+
+###  https://w3id.org/ndsa#hasTimeValue
+:hasTimeValue rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Value ;
+              rdfs:range xsd:dateTime ;
+              rdfs:comment "The hasTimeValue property is used to indicate the time value associated with a value of an issue."@en ;
+              rdfs:label "has time value"@en .
+
+
+###  https://w3id.org/ndsa#hasTimestamp
+:hasTimestamp rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Message ,
+                          :NegotiationRound ;
+              rdfs:range xsd:dateTimeStamp ;
+              rdfs:comment "The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round."@en ;
+              rdfs:label "has timestamp"@en .
+
+
+###  https://w3id.org/ndsa#hasUtility
+:hasUtility rdf:type owl:DatatypeProperty ;
+            rdfs:range xsd:float ;
+            rdfs:comment "The hasUtility property is used to indicate the utility value associated with specific value of an issue."@en ;
+            rdfs:label "has utility"@en .
+
+
+###  https://w3id.org/ndsa#hasWeight
+:hasWeight rdf:type owl:DatatypeProperty ;
+           rdfs:domain :IssuePreference ;
+           rdfs:range xsd:float ;
+           rdfs:comment "The hasWeight property is used to indicate the weight preference associated to a specific issue."@en ;
+           rdfs:label "has weight"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/AccesClause
+<https://w3id.org/AccesClause> rdf:type owl:Class ;
+                               rdfs:subClassOf :Clause ;
+                               rdfs:comment "A clause that specifies that concern all the aspects related to the access to data."@en ;
+                               rdfs:label "Access Clause"@en .
+
+
+###  https://w3id.org/ndsa#AIAct
+:AIAct rdf:type owl:Class ;
+       rdfs:subClassOf :LegalSource ;
+       rdfs:comment "The European Union's regulatory framework for artificial intelligence https://artificialintelligenceact.eu/fr/ai-act-explorer/."@en ;
+       rdfs:label "AI Act"@en .
+
+
+###  https://w3id.org/ndsa#AcceptableValueSet
+:AcceptableValueSet rdf:type owl:Class ;
+                    rdfs:subClassOf :ValuePreference ;
+                    rdfs:comment "A set of values that are considered acceptable for a particular issue."@en ;
+                    rdfs:label "Acceptable Value Set"@en .
+
+
+###  https://w3id.org/ndsa#ActivationCondition
+:ActivationCondition rdf:type owl:Class ;
+                     rdfs:comment "A condition that must be met for a particular action or event to occur."@en ;
+                     rdfs:label "Activation Condition"@en .
+
+
+###  https://w3id.org/ndsa#Argument
+:Argument rdf:type owl:Class ;
+          rdfs:subClassOf :Message ;
+          rdfs:comment "A statement send by a negotiating party that supports or challenges a clause, aprovision or a term."@en ;
+          rdfs:label "Argument"@en .
+
+
+###  https://w3id.org/ndsa#BussinessRule
+:BussinessRule rdf:type owl:Class ;
+               rdfs:subClassOf :GovernanceRule ;
+               rdfs:comment "A rule that governs the business part of the negotiation system."@en ;
+               rdfs:label "Business Rule"@en .
+
+
+###  https://w3id.org/ndsa#CardinalPreference
+:CardinalPreference rdf:type owl:Class ;
+                    rdfs:subClassOf :ValuePreference ;
+                    rdfs:comment "It assigns the degree of preference of a value of an issue, usually expressed as utility. "@en ;
+                    rdfs:label "Cardinal Preference"@en .
+
+
+###  https://w3id.org/ndsa#Clause
+:Clause rdf:type owl:Class ;
+        rdfs:subClassOf <https://w3id.org/dpv/owl#ContractualClause> ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasProvision ;
+                          owl:someValuesFrom :Provision
+                        ] ;
+        rdfs:comment "A clause is a part of a contract that specifies a particular contractual aspect"@en ;
+        rdfs:label "Clause"@en .
+
+
+###  https://w3id.org/ndsa#Comment
+:Comment rdf:type owl:Class ;
+         rdfs:subClassOf :Message ;
+         rdfs:comment "A comment is a statement that provides additional information about a clause or provision."@en ;
+         rdfs:label "Comment"@en .
+
+
+###  https://w3id.org/ndsa#CompetitionLaw
+:CompetitionLaw rdf:type owl:Class ;
+                rdfs:subClassOf :LegalSource ;
+                rdfs:comment "A law that governs competition in the data sharing context."@en ;
+                rdfs:label "Competition Law"@en .
+
+
+###  https://w3id.org/ndsa#ComplianceClause
+:ComplianceClause rdf:type owl:Class ;
+                  rdfs:subClassOf :Clause ;
+                  rdfs:comment "A clause that specifies the requirements to comply during the negotiation, it concerns legal obligations, dispute resolution, remedies and risk managements."@en ;
+                  rdfs:label "Compliance Clause"@en .
+
+
+###  https://w3id.org/ndsa#ConsumerQualificationClause
+:ConsumerQualificationClause rdf:type owl:Class ;
+                             rdfs:subClassOf :Clause ;
+                             rdfs:comment "A clause that specifies the requirements to qualify as a data consumer to use or process the shared data."@en ;
+                             rdfs:label "Consumer Qualification Clause"@en .
+
+
+###  https://w3id.org/ndsa#ContractLifeCycleClause
+:ContractLifeCycleClause rdf:type owl:Class ;
+                         rdfs:subClassOf :Clause ;
+                         rdfs:comment "A clause that specifies the stages and processes of a contract's life cycle."@en ;
+                         rdfs:label "Contract Life Cycle Clause"@en .
+
+
+###  https://w3id.org/ndsa#CyberSecurityLaw
+:CyberSecurityLaw rdf:type owl:Class ;
+                  rdfs:subClassOf :LegalSource ;
+                  rdfs:comment "A law that governs cyber security in the data sharing context."@en ;
+                  rdfs:label "Cyber Security Law"@en .
+
+
+###  https://w3id.org/ndsa#DataAct
+:DataAct rdf:type owl:Class ;
+         rdfs:subClassOf :LegalSource ;
+         rdfs:comment "The European Union's regulatory framework for data access and sharing, specially IoT generated data"@en ;
+         rdfs:label "Data Act"@en .
+
+
+###  https://w3id.org/ndsa#DataConsumer
+:DataConsumer rdf:type owl:Class ;
+              rdfs:subClassOf :Role ;
+              rdfs:comment "A role that represents a party that want to access and use the data."@en ;
+              rdfs:label "Data Consumer"@en .
+
+
+###  https://w3id.org/ndsa#DataGovernanceAct
+:DataGovernanceAct rdf:type owl:Class ;
+                   rdfs:subClassOf :LegalSource ;
+                   rdfs:comment "The European Union's regulatory framework for data governance."@en ;
+                   rdfs:label "Data Governance Act"@en .
+
+
+###  https://w3id.org/ndsa#DataProduct
+:DataProduct rdf:type owl:Class ;
+             rdfs:subClassOf <http://www.w3.org/ns/dcat#Resource> ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :hasProvider ;
+                               owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                               owl:onClass :DataProvider
+                             ] ;
+             rdfs:comment "data sharing unit, packaging data and metadata, and any associated license terms."@en ;
+             rdfs:label "Data Product"@en .
+
+
+###  https://w3id.org/ndsa#DataProvider
+:DataProvider rdf:type owl:Class ;
+              rdfs:subClassOf :Role ;
+              rdfs:comment "party that has the right or duty to make data available to data users through data products."@en ;
+              rdfs:label "Data Provider"@en .
+
+
+###  https://w3id.org/ndsa#DataQualityClause
+:DataQualityClause rdf:type owl:Class ;
+                   rdfs:subClassOf :Clause ;
+                   rdfs:comment "A clause that specifies the quality standards and requirements for the data."@en ;
+                   rdfs:label "Data Quality Clause"@en .
+
+
+###  https://w3id.org/ndsa#DataSharingAgreement
+:DataSharingAgreement rdf:type owl:Class ;
+                      rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                        owl:onProperty :hasSignature ;
+                                        owl:qualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                                        owl:onClass :Signature
+                                      ] ;
+                      rdfs:comment "A data sharing agreement is a legally binding contract that governs the data sharing process between two or more parties, it specifies the constraints for access, use of the data and the rights, obligations and responsibilities of the parties."@en ;
+                      rdfs:label "Data Sharing Agreement"@en ;
+                      :partiallyAlignement <http://www.w3.org/ns/odrl/2/Agreement> ,
+                                           <https://w3id.org/dpv#NegotiatedContract> .
+
+
+###  https://w3id.org/ndsa#DataSharingOffer
+:DataSharingOffer rdf:type owl:Class ;
+                  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                    owl:onProperty <https://w3id.org/hasClause> ;
+                                    owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Clause
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :leadsTo ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :DataSharingAgreement
+                                  ] ;
+                  rdfs:comment "A proposal submitted by a negotiation party specifying the contractual terms and conditions under which it is willing to share or access a data product."@en ;
+                  rdfs:label "Data Sharing Offer"@en ;
+                  :partiallyAlignement <http://www.w3.org/ns/odrl/2/Offer> .
+
+
+###  https://w3id.org/ndsa#DataSpaceGovernanceFramework
+:DataSpaceGovernanceFramework rdf:type owl:Class ;
+                              rdfs:subClassOf :GovernanceFramework ;
+                              rdfs:comment "structured set of principles, processes, standards, protocols, rules and practices that guide and regulate the governance, management and operations within a data space to ensure effective and responsible leadership, control, and oversight."@en ;
+                              rdfs:label "Data Space Governance Framework"@en .
+
+
+###  https://w3id.org/ndsa#DataTransferClause
+:DataTransferClause rdf:type owl:Class ;
+                    rdfs:subClassOf :Clause ;
+                    rdfs:comment "A clause that specifies the requirements and conditions related to the transfer of data."@en ;
+                    rdfs:label "Data Transfer Clause"@en .
+
+
+###  https://w3id.org/ndsa#DeonticModality
+:DeonticModality rdf:type owl:Class ;
+                 rdfs:comment "A deontic modality is a type of modality that expresses the normative status of an action whether it is obligatory, permitted, or prohibited."@en ;
+                 rdfs:label "Deontic Modality"@en .
+
+
+###  https://w3id.org/ndsa#FinancialClause
+:FinancialClause rdf:type owl:Class ;
+                 rdfs:subClassOf :Clause ;
+                 rdfs:comment "A clause that specifies the financial aspects of a data sharing agreement, such as payment terms, fees, and financial obligations."@en ;
+                 rdfs:label "Financial Clause"@en .
+
+
+###  https://w3id.org/ndsa#GDPR
+:GDPR rdf:type owl:Class ;
+      rdfs:subClassOf :LegalSource ;
+      rdfs:comment "The European Union's regulatory framework for data protection and privacy."@en ;
+      rdfs:label "General Data Protection Regulation"@en .
+
+
+###  https://w3id.org/ndsa#GovernanceFramework
+:GovernanceFramework rdf:type owl:Class ;
+                     rdfs:comment "A governance framework is a set of strategies, policies, decision-making structures and accountabilities through which the organization’s"@en ;
+                     rdfs:label "Governance Framework"@en .
+
+
+###  https://w3id.org/ndsa#GovernanceRule
+:GovernanceRule rdf:type owl:Class ;
+                rdfs:comment "A governance rule is a specific directive that regulates a specific aspect within a data space."@en ;
+                rdfs:label "Governance Rule"@en .
+
+
+###  https://w3id.org/ndsa#IPLaw
+:IPLaw rdf:type owl:Class ;
+       rdfs:subClassOf :LegalSource ;
+       rdfs:comment "A set of laws and regulations governing the protection and enforcement of intellectual property rights."@en ;
+       rdfs:label "Intellectual Property Law"@en .
+
+
+###  https://w3id.org/ndsa#Issue
+:Issue rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasValue ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :Value
+                       ] ;
+       rdfs:comment "An issue is a specific parameters that is subject to negotiation."@en ;
+       rdfs:label "Issue"@en ;
+       :partiallyAlignement <http://www.w3.org/ns/odrl/2/LeftOperand> .
+
+
+###  https://w3id.org/ndsa#IssuePreference
+:IssuePreference rdf:type owl:Class ;
+                 rdfs:subClassOf :Prefrence ;
+                 rdfs:comment "An issue preference is a specific preference that a party has regarding a particular issue it is a weighted preference."@en ;
+                 rdfs:label "Issue Preference"@en .
+
+
+###  https://w3id.org/ndsa#LegalRule
+:LegalRule rdf:type owl:Class ;
+           rdfs:subClassOf :GovernanceRule ;
+           rdfs:comment "A legal rule is a specific directive that regulates a specific aspect within a data space, it is based on a legal source."@en ;
+           rdfs:label "Legal Rule"@en .
+
+
+###  https://w3id.org/ndsa#LegalSource
+:LegalSource rdf:type owl:Class ;
+             rdfs:comment "A legal source is a specific legal document or law that is the basis of a legal rule."@en ;
+             rdfs:label "Legal Source"@en ;
+             :partiallyAlignement <http://data.europa.eu/eli/ontology#LegalResource> ,
+                                  <http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#LegalSource> .
+
+
+###  https://w3id.org/ndsa#Message
+:Message rdf:type owl:Class ;
+         rdfs:comment "A message is a communication sent by a party to another party during the negotiation process."@en ;
+         rdfs:label "Message"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationAction
+:NegotiationAction rdf:type owl:Class ;
+                   rdfs:comment "A negotiation action is an action that a party can take during the negotiation process."@en ;
+                   rdfs:label "Negotiation Action"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationOutcome
+:NegotiationOutcome rdf:type owl:Class ;
+                    rdfs:comment "A negotiation outcome is the result of a negotiation process, it can be a data sharing agreement or a termination of the negotiation."@en ;
+                    rdfs:label "Negotiation Outcome"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationProcess
+:NegotiationProcess rdf:type owl:Class ;
+                    rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                      owl:onProperty :hasParticipant ;
+                                      owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                                      owl:onClass :Party
+                                    ] ;
+                    rdfs:comment "A negotiation process is a series of actions and communications between two parties with the goal of reaching an agreement on the terms and conditions of a data sharing offer."@en ;
+                    rdfs:label "Negotiation Process"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationProfile
+:NegotiationProfile rdf:type owl:Class ;
+                    rdfs:comment "A negotiation profile is a set of preferences, rules, and strategies that a party uses during the negotiation process."@en ;
+                    rdfs:label "Negotiation Profile"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationProtocol
+:NegotiationProtocol rdf:type owl:Class ;
+                     rdfs:comment "A negotiation protocol is a set of rules and procedures that govern the negotiation process."@en ;
+                     rdfs:label "Negotiation Protocol"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationRound
+:NegotiationRound rdf:type owl:Class ;
+                  rdfs:comment "A negotiation round is a specific phase within a negotiation process where parties exchange an offer."@en ;
+                  rdfs:label "Negotiation Round"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationRule
+:NegotiationRule rdf:type owl:Class ;
+                 rdfs:comment "A negotiation rule is a specific directive that governs the behavior of parties during the negotiation process."@en ;
+                 rdfs:label "Negotiation Rule"@en .
+
+
+###  https://w3id.org/ndsa#NegotiationStatus
+:NegotiationStatus rdf:type owl:Class ;
+                   rdfs:comment "A negotiation status is the current state of a negotiation process."@en ;
+                   rdfs:label "Negotiation Status"@en .
+
+
+###  https://w3id.org/ndsa#OrdinalPreference
+:OrdinalPreference rdf:type owl:Class ;
+                   rdfs:subClassOf :ValuePreference ;
+                   rdfs:comment "It assigns a rank to each value of an issue."@en ;
+                   rdfs:label "Ordinal Preference"@en .
+
+
+###  https://w3id.org/ndsa#Party
+:Party rdf:type owl:Class ;
+       rdfs:comment "A party is an entity that participates in a negotiation process, it can be a data provider, a data consumer or a third party."@en ;
+       rdfs:label "Party"@en ;
+       :partiallyAlignement <https://w3id.org/idsa/core/Participant> .
+
+
+###  https://w3id.org/ndsa#PreferenceRelation
+:PreferenceRelation rdf:type owl:Class ;
+                    rdfs:comment "A preference relation is a binary relation that represents the preference of a party over two values of an issue."@en ;
+                    rdfs:label "Preference Relation"@en .
+
+
+###  https://w3id.org/ndsa#Prefrence
+:Prefrence rdf:type owl:Class ;
+           rdfs:comment "A preference is a specific preference that a party has regarding a particular issue."@en ;
+           rdfs:label "Preference"@en .
+
+
+###  https://w3id.org/ndsa#ProcessingClause
+:ProcessingClause rdf:type owl:Class ;
+                  rdfs:subClassOf :Clause ;
+                  rdfs:comment "A clause that specifies the requirements and conditions related to the processing of data."@en ;
+                  rdfs:label "Processing Clause"@en .
+
+
+###  https://w3id.org/ndsa#ProvenanceClause
+:ProvenanceClause rdf:type owl:Class ;
+                  rdfs:subClassOf :Clause ;
+                  rdfs:comment "A clause that specifies the origin and the origin and the collection process of the data."@en ;
+                  rdfs:label "Provenance Clause"@en .
+
+
+###  https://w3id.org/ndsa#Provision
+:Provision rdf:type owl:Class ;
+           rdfs:subClassOf [ rdf:type owl:Restriction ;
+                             owl:onProperty :hasTerm ;
+                             owl:someValuesFrom :Term
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :expresses ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onClass :DeonticModality
+                           ] ;
+           rdfs:comment "deontic statement expressed through deontic modality, which can be a permission, an obligation or a prohibition, and a set of terms"@en ;
+           rdfs:label "Provision"@en ;
+           :partiallyAlignement <http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#PrescriptiveStatement> ,
+                                <http://www.w3.org/ns/odrl/2/Rule> .
+
+
+###  https://w3id.org/ndsa#ReportingClause
+:ReportingClause rdf:type owl:Class ;
+                 rdfs:subClassOf :Clause ;
+                 rdfs:comment "A clause that specifies the reporting and the audit requirements related to the data sharing agreement."@en ;
+                 rdfs:label "Reporting Clause"@en .
+
+
+###  https://w3id.org/ndsa#Restriction
+:Restriction rdf:type owl:Class ;
+             rdfs:comment "A restriction is a specific constraint expressed by an issue ."@en ;
+             rdfs:label "Restriction"@en .
+
+
+###  https://w3id.org/ndsa#Role
+:Role rdf:type owl:Class ;
+      rdfs:comment "A role is a specific function or position that a party can have within a negotiation process."@en ;
+      rdfs:label "Role"@en .
+
+
+###  https://w3id.org/ndsa#SectorialLaw
+:SectorialLaw rdf:type owl:Class ;
+              rdfs:subClassOf :LegalSource ;
+              rdfs:comment "A law that governs a specific sector or industry."@en ;
+              rdfs:label "Sectorial Law"@en .
+
+
+###  https://w3id.org/ndsa#SecurityClause
+:SecurityClause rdf:type owl:Class ;
+                rdfs:subClassOf :Clause ;
+                rdfs:comment "A clause that specifies the security, the privacy and the confidentiality requirements related to the data sharing agreement."@en ;
+                rdfs:label "Security Clause"@en .
+
+
+###  https://w3id.org/ndsa#ServiceClause
+:ServiceClause rdf:type owl:Class ;
+               rdfs:subClassOf :Clause ;
+               rdfs:comment "A clause that specifies the service level requirements related to the data sharing agreement."@en ;
+               rdfs:label "Service Clause"@en .
+
+
+###  https://w3id.org/ndsa#SharingAndThirdPartyClause
+:SharingAndThirdPartyClause rdf:type owl:Class ;
+                            rdfs:subClassOf :Clause ;
+                            rdfs:comment "A clause that specifies the requirements and conditions related to the sharing of data with third parties."@en ;
+                            rdfs:label "Sharing and Third Party Clause"@en .
+
+
+###  https://w3id.org/ndsa#Signature
+:Signature rdf:type owl:Class ;
+           rdfs:comment "A digital or electronic signature inside the data sharing agreement."@en ;
+           rdfs:label "Signature"@en .
+
+
+###  https://w3id.org/ndsa#SpatialRestriction
+:SpatialRestriction rdf:type owl:Class ;
+                    rdfs:subClassOf :Restriction ;
+                    rdfs:comment "A spatial restriction is a specific constraint expressed by an issue that relates to a specific geographical location."@en ;
+                    rdfs:label "Spatial Restriction"@en .
+
+
+###  https://w3id.org/ndsa#StateOfTheWorld
+:StateOfTheWorld rdf:type owl:Class ;
+                 rdfs:comment "A representation of the facts describing  the relevant circumstances at a given point in time."@en ;
+                 rdfs:label "State of the World"@en .
+
+
+###  https://w3id.org/ndsa#TechnicalRestriction
+:TechnicalRestriction rdf:type owl:Class ;
+                      rdfs:subClassOf :Restriction ;
+                      rdfs:comment "A technical restriction is a specific constraint expressed by an issue that relates to a specific technical aspect."@en ;
+                      rdfs:label "Technical Restriction"@en .
+
+
+###  https://w3id.org/ndsa#TechnicalRule
+:TechnicalRule rdf:type owl:Class ;
+               rdfs:subClassOf :GovernanceRule ;
+               rdfs:comment "A technical rule is a specific directive that regulates a specific technical aspect within a data space."@en ;
+               rdfs:label "Technical Rule"@en .
+
+
+###  https://w3id.org/ndsa#TemporalRestriction
+:TemporalRestriction rdf:type owl:Class ;
+                     rdfs:subClassOf :Restriction ;
+                     rdfs:comment "A temporal restriction is a specific constraint expressed by an issue that relates to a specific time period."@en ;
+                     rdfs:label "Temporal Restriction"@en .
+
+
+###  https://w3id.org/ndsa#Term
+:Term rdf:type owl:Class ;
+      rdfs:subClassOf [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasIssue ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :Issue
+                      ] ;
+      rdfs:comment "A term is an an association of an issue and its value and it can be seen as a parameter of a provision."@en ;
+      rdfs:label "Term"@en .
+
+
+###  https://w3id.org/ndsa#TerminationCondition
+:TerminationCondition rdf:type owl:Class ;
+                      rdfs:comment "A termination condition is a specific condition that must be met for a negotiation process to be terminated."@en ;
+                      rdfs:label "Termination Condition"@en .
+
+
+###  https://w3id.org/ndsa#TerminationRule
+:TerminationRule rdf:type owl:Class ;
+                 rdfs:subClassOf :NegotiationRule ;
+                 rdfs:comment "A termination rule is a specific directive that governs the termination of a negotiation process."@en ;
+                 rdfs:label "Termination Rule"@en .
+
+
+###  https://w3id.org/ndsa#ThirdParty
+:ThirdParty rdf:type owl:Class ;
+            rdfs:subClassOf :Role ;
+            rdfs:comment "A third party is an entity that is not directly involved in a negotiation process."@en ;
+            rdfs:label "Third Party"@en .
+
+
+###  https://w3id.org/ndsa#UseClause
+:UseClause rdf:type owl:Class ;
+           rdfs:subClassOf :Clause ;
+           rdfs:comment "A clause that specifies the requirements and conditions related to the purpose of the use of data."@en ;
+           rdfs:label "Use Clause"@en .
+
+
+###  https://w3id.org/ndsa#Value
+:Value rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasOutcome ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :NegotiationOutcome
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasStatus ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :NegotiationStatus
+                       ] ;
+       rdfs:comment "Concerns a specific value of an issue"@en ;
+       rdfs:label "Value"@en ;
+       :partiallyAlignement <http://www.w3.org/ns/odrl/2/RightOperand> .
+
+
+###  https://w3id.org/ndsa#ValuePreference
+:ValuePreference rdf:type owl:Class ;
+                 rdfs:subClassOf :Prefrence ;
+                 rdfs:comment "A value preference is a specific preference that a party has regarding a particular value of an issue."@en ;
+                 rdfs:label "Value Preference"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://w3id.org/ndsa#Accept
+:Accept rdf:type owl:NamedIndividual ,
+                 :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#Agreement
+:Agreement rdf:type owl:NamedIndividual ,
+                    :TerminationCondition .
+
+
+###  https://w3id.org/ndsa#Challenge
+:Challenge rdf:type owl:NamedIndividual ,
+                    :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#CounterPropose
+:CounterPropose rdf:type owl:NamedIndividual ,
+                         :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#Deadline
+:Deadline rdf:type owl:NamedIndividual ,
+                   :TerminationCondition .
+
+
+###  https://w3id.org/ndsa#Justify
+:Justify rdf:type owl:NamedIndividual ,
+                  :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#Obligation
+:Obligation rdf:type owl:NamedIndividual ,
+                     :DeonticModality ;
+            :partiallyAlignement <http://www.w3.org/ns/odrl/2/Duty> .
+
+
+###  https://w3id.org/ndsa#Ongoing
+:Ongoing rdf:type owl:NamedIndividual ,
+                  :NegotiationStatus .
+
+
+###  https://w3id.org/ndsa#Permission
+:Permission rdf:type owl:NamedIndividual ,
+                     :DeonticModality ;
+            :partiallyAlignement <http://www.w3.org/ns/odrl/2/Permission> .
+
+
+###  https://w3id.org/ndsa#Prohibition
+:Prohibition rdf:type owl:NamedIndividual ,
+                      :DeonticModality ;
+             :partiallyAlignement <http://www.w3.org/ns/odrl/2/Prohibition> .
+
+
+###  https://w3id.org/ndsa#Propose
+:Propose rdf:type owl:NamedIndividual ,
+                  :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#Reject
+:Reject rdf:type owl:NamedIndividual ,
+                 :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#RoundLimit
+:RoundLimit rdf:type owl:NamedIndividual ,
+                     :TerminationCondition .
+
+
+###  https://w3id.org/ndsa#Suspended
+:Suspended rdf:type owl:NamedIndividual ,
+                    :NegotiationStatus .
+
+
+###  https://w3id.org/ndsa#Terminate
+:Terminate rdf:type owl:NamedIndividual ,
+                    :NegotiationAction .
+
+
+###  https://w3id.org/ndsa#Terminated
+:Terminated rdf:type owl:NamedIndividual ,
+                     :NegotiationStatus .
+
+
+###  https://w3id.org/ndsa#Violation
+:Violation rdf:type owl:NamedIndividual ,
+                    :TerminationCondition .
+
+
+###  https://w3id.org/ndsa#terminate
+:terminate rdf:type owl:NamedIndividual ,
+                    :NegotiationAction .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

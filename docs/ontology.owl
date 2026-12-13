@@ -1,0 +1,1964 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/ndsa#"
+     xml:base="https://w3id.org/ndsa"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:ns="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+     xmlns:org="http://www.w3.org/ns/org#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:pav="http://purl.org/pav/"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:adms="http://www.w3.org/ns/adms#"
+     xmlns:bibo="http://purl.org/ontology/bibo/"
+     xmlns:dcam="http://purl.org/dc/dcam/"
+     xmlns:dcat="http://www.w3.org/ns/dcat#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:ndsa="https://w3id.org/ndsa#"
+     xmlns:prof="http://www.w3.org/ns/dx/prof/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:scoro="http://purl.org/spar/scoro/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:vocab="http://www.w3.org/1999/xhtml/vocab#"
+     xmlns:schema="https://schema.org/"
+     xmlns:schema1="http://schema.org/">
+    <owl:Ontology rdf:about="https://w3id.org/ndsa">
+        <owl:versionIRI rdf:resource="https://w3id.org/ndsa/1.0.0"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/dcat3"/>
+        <owl:imports rdf:resource="https://w3id.org/dpv/2.3/owl#"/>
+        <terms:creator>Khensa Daoudi</terms:creator>
+        <rdfs:comment>This ontology represent the Negotiable Data Sharing Agreement for Data Spaces</rdfs:comment>
+        <rdfs:label>Negotiable Data Sharing Agreement Ontology</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/description"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- https://w3id.org/ndsa#partiallyAlignement -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/ndsa#partiallyAlignement">
+        <rdfs:comment xml:lang="en">It indicates that there is a partial semantic corresponding between ontology entities without implying equivalence</rdfs:comment>
+        <rdfs:label xml:lang="en">Partially Alignement</rdfs:label>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/LeftOperand"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/addresses -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/addresses">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:comment xml:lang="en">The addresses property is used to indicate the party that is addressed by a provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">addresses</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/concernsValue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/concernsValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#ValuePreference"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:comment xml:lang="en">The concernsValue property is used to indicate the value that is concerned by a value preference.</rdfs:comment>
+        <rdfs:label xml:lang="en">concerns value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/hasActivationCondition -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/hasActivationCondition">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#ActivationCondition"/>
+        <rdfs:comment xml:lang="en">The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied.</rdfs:comment>
+        <rdfs:label xml:lang="en">has activation condition</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/hasClause -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/hasClause">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">The hasClause property is used to indicate the clause that is part of a data sharing offer.</rdfs:comment>
+        <rdfs:label xml:lang="en">has clause</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/hasRole -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/hasRole">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Role"/>
+        <rdfs:comment xml:lang="en">The hasRole property is used to indicate the role that a party plays during the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/hasSecondValue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/hasSecondValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#PreferenceRelation"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:comment xml:lang="en">The hasSecondValue property is used to indicate the second value that is concerned by a preference relation.</rdfs:comment>
+        <rdfs:label xml:lang="en">has second value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#challenges -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#challenges">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Argument"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Term"/>
+        <rdfs:comment xml:lang="en">The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term.</rdfs:comment>
+        <rdfs:label xml:lang="en">challenges</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#complements -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#complements">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The complements property is used to indicate two provisions work together to govern a contractual aspect.</rdfs:comment>
+        <rdfs:label xml:lang="en">complements</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#concernsIssue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#concernsIssue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#IssuePreference"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Issue"/>
+        <rdfs:comment xml:lang="en">The concernsIssue property is used to indicate the issue that is concerned by an issue preference.</rdfs:comment>
+        <rdfs:label xml:lang="en">concerns issue</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#dependsOn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#dependsOn">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The dependsOn property is used to indicate that one provision depends on another provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">depends on</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#exchangedIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#exchangedIn">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationRound"/>
+        <rdfs:comment xml:lang="en">The exchangedIn property is used to indicate the negotiation round in which a data sharing offer is exchanged.</rdfs:comment>
+        <rdfs:label xml:lang="en">exchanged in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#expresses -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#expresses">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DeonticModality"/>
+        <rdfs:comment xml:lang="en">The expresses property is used to indicate the deontic modality that is expressed by a provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">expresses</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasAcceptableValue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasAcceptableValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#AcceptableValueSet"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:comment xml:lang="en">The hasAcceptableValue property is used to indicate the values that are considered acceptable for a particular issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has acceptable value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasAction -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasAction">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+        <rdfs:comment xml:lang="en">The hasAction property is used to indicate the negotiation actions that are part of a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has action</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasFirstValue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasFirstValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#PreferenceRelation"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:comment xml:lang="en">The hasFirstValue property is used to indicate the first value that is concerned by a preference relation.</rdfs:comment>
+        <rdfs:label xml:lang="en">has first value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasGovernanceRule -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasGovernanceRule">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#GovernanceFramework"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">The hasGovernanceRule property is used to indicate the governance rules that are part of a governance framework.</rdfs:comment>
+        <rdfs:label xml:lang="en">has governance rule</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasIssue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasIssue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Term"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Issue"/>
+        <rdfs:comment xml:lang="en">The hasIssue property is used to indicate the issue that is concerned by a term.</rdfs:comment>
+        <rdfs:label xml:lang="en">has issue</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasNegotiationProfile -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasNegotiationProfile">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationProfile"/>
+        <rdfs:comment xml:lang="en">The hasNegotiationProfile property is used to indicate the negotiation profile that is associated with a party.</rdfs:comment>
+        <rdfs:label xml:lang="en">has negotiation profile</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasNegotiationRound -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasNegotiationRound">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationRound"/>
+        <rdfs:comment xml:lang="en">The hasNegotiationRound property is used to indicate the negotiation rounds that are part of a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has negotiation round</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasNegotiationRule -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasNegotiationRule">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProtocol"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationRule"/>
+        <rdfs:comment xml:lang="en">The hasNegotiationRule property is used to indicate the negotiation rules that are part of a negotiation protocol.</rdfs:comment>
+        <rdfs:label xml:lang="en">has negotiation rule</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasOutcome -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasOutcome">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationOutcome"/>
+        <rdfs:comment xml:lang="en">The hasOutcome property is used to indicate the negotiation outcome .</rdfs:comment>
+        <rdfs:label xml:lang="en">has outcome</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasParticipant -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasParticipant">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:comment xml:lang="en">The hasParticipant property is used to indicate the parties that are participating in a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasPreferenceRelation -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasPreferenceRelation">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#OrdinalPreference"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#PreferenceRelation"/>
+        <rdfs:comment xml:lang="en">The hasPreferenceRelation property is used to indicate the preference relations that are part of an ordinal preference.</rdfs:comment>
+        <rdfs:label xml:lang="en">has preference relation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasPrefrences -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasPrefrences">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProfile"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Prefrence"/>
+        <rdfs:comment xml:lang="en">The hasPreferences property is used to indicate the preferences that are part of a negotiation profile.</rdfs:comment>
+        <rdfs:label xml:lang="en">has preferences</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasProtocol -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasProtocol">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationProtocol"/>
+        <rdfs:comment xml:lang="en">The hasProtocol property is used to indicate the negotiation protocol that governs a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has protocol</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasProvider -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasProvider">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataProduct"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataProvider"/>
+        <rdfs:comment xml:lang="en">The hasProvider property is used to indicate the data provider that provides a data product.</rdfs:comment>
+        <rdfs:label xml:lang="en">has provider</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasProvision -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasProvision">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The hasProvision property is used to indicate the provisions that are part of a clause.</rdfs:comment>
+        <rdfs:label xml:lang="en">has provision</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasSignature -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasSignature">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Signature"/>
+        <rdfs:comment xml:lang="en">The hasSignature property is used to indicate the signature on a data sharing agreement.</rdfs:comment>
+        <rdfs:label xml:lang="en">has signature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasStatus -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasStatus">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationStatus"/>
+        <rdfs:comment xml:lang="en">The hasStatus property is used to indicate the status of a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTerm -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasTerm">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Term"/>
+        <rdfs:comment xml:lang="en">The hasTerm property is used to indicate the terms that are part of a provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">has term</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTerminationCondition -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasTerminationCondition">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#TerminationRule"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#TerminationCondition"/>
+        <rdfs:comment xml:lang="en">The hasTerminationCondition property is used to indicate the termination conditions that are part of a termination rule.</rdfs:comment>
+        <rdfs:label xml:lang="en">has termination condition</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasValue -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#hasValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Issue"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:comment xml:lang="en">The hasValue property is used to indicate the value that is associated with an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has value</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isBasedOn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isBasedOn">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#LegalRule"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">The isBasedOn property is used to indicate the legal source that a legal rule is based on.</rdfs:comment>
+        <rdfs:label xml:lang="en">is based on</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isConstrainedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isConstrainedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationRule"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">The isConstrainedBy property is used to indicate the governance rule that constrains a negotiation rule.</rdfs:comment>
+        <rdfs:label xml:lang="en">is constrained by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isException -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isException">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The isException property is used to indicate that one provision is an exception to another provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">is exception</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isGoverned -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isGoverned">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationProcess"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#GovernanceFramework"/>
+        <rdfs:comment xml:lang="en">The isGoverned property is used to indicate the governance framework that governs a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">is governed</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isReceiver -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isReceiver">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:comment xml:lang="en">The isReceiver property is used to indicate the party that receives a message.</rdfs:comment>
+        <rdfs:label xml:lang="en">is receiver</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#isSender -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#isSender">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:comment xml:lang="en">The isSender property is used to indicate the party that sends a message.</rdfs:comment>
+        <rdfs:label xml:lang="en">is sender</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#leadsTo -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#leadsTo">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:comment xml:lang="en">The leadsTo property is used to indicate that a data sharing offer leads to a data sharing agreement, when negotiation has positive outcome.</rdfs:comment>
+        <rdfs:label xml:lang="en">leads to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#negotiateOver -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#negotiateOver">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataProduct"/>
+        <rdfs:comment xml:lang="en">The negotiateOver property is used to indicate the data product that is the object of the negotiation.</rdfs:comment>
+        <rdfs:label xml:lang="en">negotiate over</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#performedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#performedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:comment xml:lang="en">The performedBy property is used to indicate the party that performs a negotiation action.</rdfs:comment>
+        <rdfs:label xml:lang="en">performed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#precedes -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#precedes">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The precedes property is used to indicate that one provision precedes another provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">precedes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#proposes -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#proposes">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#NegotiationRule"/>
+        <rdfs:comment xml:lang="en">The proposes property is used to indicate the negotiation rule that is proposed by a party.</rdfs:comment>
+        <rdfs:label xml:lang="en">proposes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#receives -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#receives">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:comment xml:lang="en">The receives property is used to indicate the data sharing offer that is received by a party.</rdfs:comment>
+        <rdfs:label xml:lang="en">receives</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#responsesTo -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#responsesTo">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:comment xml:lang="en">The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer.</rdfs:comment>
+        <rdfs:label xml:lang="en">responses to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#restricts -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#restricts">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The restricts property is used to indicate that one provision restricts another provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">restricts</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#resultsIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#resultsIn">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationOutcome"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:comment xml:lang="en">The resultsIn property is used to indicate the data sharing agreement that results from a negotiation outcome.</rdfs:comment>
+        <rdfs:label xml:lang="en">results in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#satisfies -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#satisfies">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#StateOfTheWorld"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#ActivationCondition"/>
+        <rdfs:comment xml:lang="en">The satisfies property is used to indicate the activation condition that is satisfied by a state of the world.</rdfs:comment>
+        <rdfs:label xml:lang="en">satisfies</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#sends -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#sends">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:comment xml:lang="en">The sends property is used to indicate the data sharing offer that is sent by a party.</rdfs:comment>
+        <rdfs:label xml:lang="en">sends</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#signedBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#signedBy">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Signature"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Party"/>
+        <rdfs:comment xml:lang="en">The signedBy property is used to indicate the party that signed a signature.</rdfs:comment>
+        <rdfs:label xml:lang="en">signed by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#specifies -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#specifies">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:comment xml:lang="en">The specifies property is used to indicate that one provision provides more granular description of what is mentioned in an another provision .</rdfs:comment>
+        <rdfs:label xml:lang="en">specifies</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#subjectOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#subjectOf">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Issue"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Restriction"/>
+        <rdfs:comment xml:lang="en">The subjectOf property is used to indicate the restriction that the issue relates to.</rdfs:comment>
+        <rdfs:label xml:lang="en">subject of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#supports -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#supports">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Argument"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#Term"/>
+        <rdfs:comment xml:lang="en">The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term.</rdfs:comment>
+        <rdfs:label xml:lang="en">supports</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#triggerdBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ndsa#triggerdBy">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">The triggeredBy property is used to indicate the governance rule that triggers a provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">triggered by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/ndsa#hasContent -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasContent">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The hasContent property is used to indicate the content of a message.</rdfs:comment>
+        <rdfs:label xml:lang="en">has content</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasCreationDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasCreationDate">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingOffer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created.</rdfs:comment>
+        <rdfs:label xml:lang="en">has creation date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasDate">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Signature"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The hasDate property is used to indicate the date when a signature was created.</rdfs:comment>
+        <rdfs:label xml:lang="en">has date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasEffectiveDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasEffectiveDate">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The hasEffectiveDate property is used to indicate the date when a data sharing agreement becomes effective.</rdfs:comment>
+        <rdfs:label xml:lang="en">has effective date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasExpression -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasExpression">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#ActivationCondition"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The hasExpression property is used to indicate the expression associated with an activation condition.</rdfs:comment>
+        <rdfs:label xml:lang="en">has expression</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasName -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasName">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Issue"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The hasName property is used to indicate the name of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasNegotiability -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasNegotiability">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#IssuePreference"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment xml:lang="en">The hasNegotiability property is used to indicate whether an issue is negotiable or not.</rdfs:comment>
+        <rdfs:label xml:lang="en">has negotiability</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasNumericalValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasNumericalValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="en">The hasNumericalValue property is used to indicate the numerical value associated to a value of an issue .</rdfs:comment>
+        <rdfs:label xml:lang="en">has numerical value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTerminationDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasTerminationDate">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The hasTerminationDate property is used to indicate the date when a data sharing agreement terminates.</rdfs:comment>
+        <rdfs:label xml:lang="en">has termination date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasText -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasText">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Provision"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The hasText property is used to indicate the text of a clause or provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">has text</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTextualValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasTextualValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">The hasTextualValue property is used to indicate the textual value associated with a value of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has textual value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTimeValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasTimeValue">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Value"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="en">The hasTimeValue property is used to indicate the time value associated with a value of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has time value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasTimestamp -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasTimestamp">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#NegotiationRound"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+        <rdfs:comment xml:lang="en">The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round.</rdfs:comment>
+        <rdfs:label xml:lang="en">has timestamp</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasUtility -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasUtility">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="en">The hasUtility property is used to indicate the utility value associated with specific value of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has utility</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/ndsa#hasWeight -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/ndsa#hasWeight">
+        <rdfs:domain rdf:resource="https://w3id.org/ndsa#IssuePreference"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="en">The hasWeight property is used to indicate the weight preference associated to a specific issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">has weight</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/AccesClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/AccesClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies that concern all the aspects related to the access to data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Access Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#AIAct -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#AIAct">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">The European Union&apos;s regulatory framework for artificial intelligence https://artificialintelligenceact.eu/fr/ai-act-explorer/.</rdfs:comment>
+        <rdfs:label xml:lang="en">AI Act</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#AcceptableValueSet -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#AcceptableValueSet">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#ValuePreference"/>
+        <rdfs:comment xml:lang="en">A set of values that are considered acceptable for a particular issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Acceptable Value Set</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ActivationCondition -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ActivationCondition">
+        <rdfs:comment xml:lang="en">A condition that must be met for a particular action or event to occur.</rdfs:comment>
+        <rdfs:label xml:lang="en">Activation Condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Argument -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Argument">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:comment xml:lang="en">A statement send by a negotiating party that supports or challenges a clause, aprovision or a term.</rdfs:comment>
+        <rdfs:label xml:lang="en">Argument</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#BussinessRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#BussinessRule">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">A rule that governs the business part of the negotiation system.</rdfs:comment>
+        <rdfs:label xml:lang="en">Business Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#CardinalPreference -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#CardinalPreference">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#ValuePreference"/>
+        <rdfs:comment xml:lang="en">It assigns the degree of preference of a value of an issue, usually expressed as utility. </rdfs:comment>
+        <rdfs:label xml:lang="en">Cardinal Preference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Clause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Clause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/dpv/owl#ContractualClause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasProvision"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/ndsa#Provision"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A clause is a part of a contract that specifies a particular contractual aspect</rdfs:comment>
+        <rdfs:label xml:lang="en">Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Comment -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Comment">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Message"/>
+        <rdfs:comment xml:lang="en">A comment is a statement that provides additional information about a clause or provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">Comment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#CompetitionLaw -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#CompetitionLaw">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">A law that governs competition in the data sharing context.</rdfs:comment>
+        <rdfs:label xml:lang="en">Competition Law</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ComplianceClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ComplianceClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements to comply during the negotiation, it concerns legal obligations, dispute resolution, remedies and risk managements.</rdfs:comment>
+        <rdfs:label xml:lang="en">Compliance Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ConsumerQualificationClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ConsumerQualificationClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements to qualify as a data consumer to use or process the shared data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Consumer Qualification Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ContractLifeCycleClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ContractLifeCycleClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the stages and processes of a contract&apos;s life cycle.</rdfs:comment>
+        <rdfs:label xml:lang="en">Contract Life Cycle Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#CyberSecurityLaw -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#CyberSecurityLaw">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">A law that governs cyber security in the data sharing context.</rdfs:comment>
+        <rdfs:label xml:lang="en">Cyber Security Law</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataAct -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataAct">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">The European Union&apos;s regulatory framework for data access and sharing, specially IoT generated data</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Act</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataConsumer -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataConsumer">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Role"/>
+        <rdfs:comment xml:lang="en">A role that represents a party that want to access and use the data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Consumer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataGovernanceAct -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataGovernanceAct">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">The European Union&apos;s regulatory framework for data governance.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Governance Act</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataProduct -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataProduct">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Resource"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasProvider"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#DataProvider"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">data sharing unit, packaging data and metadata, and any associated license terms.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Product</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataProvider -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataProvider">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Role"/>
+        <rdfs:comment xml:lang="en">party that has the right or duty to make data available to data users through data products.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Provider</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataQualityClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataQualityClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the quality standards and requirements for the data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Quality Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataSharingAgreement -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataSharingAgreement">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasSignature"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#Signature"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A data sharing agreement is a legally binding contract that governs the data sharing process between two or more parties, it specifies the constraints for access, use of the data and the rights, obligations and responsibilities of the parties.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Sharing Agreement</rdfs:label>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Agreement"/>
+        <partiallyAlignement rdf:resource="https://w3id.org/dpv#NegotiatedContract"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataSharingOffer -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataSharingOffer">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/hasClause"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#Clause"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#leadsTo"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#DataSharingAgreement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A proposal submitted by a negotiation party specifying the contractual terms and conditions under which it is willing to share or access a data product.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Sharing Offer</rdfs:label>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Offer"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataSpaceGovernanceFramework -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataSpaceGovernanceFramework">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#GovernanceFramework"/>
+        <rdfs:comment xml:lang="en">structured set of principles, processes, standards, protocols, rules and practices that guide and regulate the governance, management and operations within a data space to ensure effective and responsible leadership, control, and oversight.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Space Governance Framework</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DataTransferClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DataTransferClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements and conditions related to the transfer of data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Data Transfer Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#DeonticModality -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#DeonticModality">
+        <rdfs:comment xml:lang="en">A deontic modality is a type of modality that expresses the normative status of an action whether it is obligatory, permitted, or prohibited.</rdfs:comment>
+        <rdfs:label xml:lang="en">Deontic Modality</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#FinancialClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#FinancialClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the financial aspects of a data sharing agreement, such as payment terms, fees, and financial obligations.</rdfs:comment>
+        <rdfs:label xml:lang="en">Financial Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#GDPR -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#GDPR">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">The European Union&apos;s regulatory framework for data protection and privacy.</rdfs:comment>
+        <rdfs:label xml:lang="en">General Data Protection Regulation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#GovernanceFramework -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#GovernanceFramework">
+        <rdfs:comment xml:lang="en">A governance framework is a set of strategies, policies, decision-making structures and accountabilities through which the organization’s</rdfs:comment>
+        <rdfs:label xml:lang="en">Governance Framework</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#GovernanceRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#GovernanceRule">
+        <rdfs:comment xml:lang="en">A governance rule is a specific directive that regulates a specific aspect within a data space.</rdfs:comment>
+        <rdfs:label xml:lang="en">Governance Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#IPLaw -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#IPLaw">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">A set of laws and regulations governing the protection and enforcement of intellectual property rights.</rdfs:comment>
+        <rdfs:label xml:lang="en">Intellectual Property Law</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Issue -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Issue">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasValue"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#Value"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">An issue is a specific parameters that is subject to negotiation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Issue</rdfs:label>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/LeftOperand"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#IssuePreference -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#IssuePreference">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Prefrence"/>
+        <rdfs:comment xml:lang="en">An issue preference is a specific preference that a party has regarding a particular issue it is a weighted preference.</rdfs:comment>
+        <rdfs:label xml:lang="en">Issue Preference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#LegalRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#LegalRule">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">A legal rule is a specific directive that regulates a specific aspect within a data space, it is based on a legal source.</rdfs:comment>
+        <rdfs:label xml:lang="en">Legal Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#LegalSource -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#LegalSource">
+        <rdfs:comment xml:lang="en">A legal source is a specific legal document or law that is the basis of a legal rule.</rdfs:comment>
+        <rdfs:label xml:lang="en">Legal Source</rdfs:label>
+        <partiallyAlignement rdf:resource="http://data.europa.eu/eli/ontology#LegalResource"/>
+        <partiallyAlignement rdf:resource="http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#LegalSource"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Message -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Message">
+        <rdfs:comment xml:lang="en">A message is a communication sent by a party to another party during the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Message</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationAction -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationAction">
+        <rdfs:comment xml:lang="en">A negotiation action is an action that a party can take during the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationOutcome -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationOutcome">
+        <rdfs:comment xml:lang="en">A negotiation outcome is the result of a negotiation process, it can be a data sharing agreement or a termination of the negotiation.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Outcome</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationProcess -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationProcess">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasParticipant"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#Party"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A negotiation process is a series of actions and communications between two parties with the goal of reaching an agreement on the terms and conditions of a data sharing offer.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationProfile -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationProfile">
+        <rdfs:comment xml:lang="en">A negotiation profile is a set of preferences, rules, and strategies that a party uses during the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Profile</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationProtocol -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationProtocol">
+        <rdfs:comment xml:lang="en">A negotiation protocol is a set of rules and procedures that govern the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Protocol</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationRound -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationRound">
+        <rdfs:comment xml:lang="en">A negotiation round is a specific phase within a negotiation process where parties exchange an offer.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Round</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationRule">
+        <rdfs:comment xml:lang="en">A negotiation rule is a specific directive that governs the behavior of parties during the negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#NegotiationStatus -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#NegotiationStatus">
+        <rdfs:comment xml:lang="en">A negotiation status is the current state of a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Negotiation Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#OrdinalPreference -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#OrdinalPreference">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#ValuePreference"/>
+        <rdfs:comment xml:lang="en">It assigns a rank to each value of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ordinal Preference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Party -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Party">
+        <rdfs:comment xml:lang="en">A party is an entity that participates in a negotiation process, it can be a data provider, a data consumer or a third party.</rdfs:comment>
+        <rdfs:label xml:lang="en">Party</rdfs:label>
+        <partiallyAlignement rdf:resource="https://w3id.org/idsa/core/Participant"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#PreferenceRelation -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#PreferenceRelation">
+        <rdfs:comment xml:lang="en">A preference relation is a binary relation that represents the preference of a party over two values of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Preference Relation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Prefrence -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Prefrence">
+        <rdfs:comment xml:lang="en">A preference is a specific preference that a party has regarding a particular issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Preference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ProcessingClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ProcessingClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements and conditions related to the processing of data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Processing Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ProvenanceClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ProvenanceClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the origin and the origin and the collection process of the data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Provenance Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Provision -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Provision">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasTerm"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/ndsa#Term"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#expresses"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#DeonticModality"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">deontic statement expressed through deontic modality, which can be a permission, an obligation or a prohibition, and a set of terms</rdfs:comment>
+        <rdfs:label xml:lang="en">Provision</rdfs:label>
+        <partiallyAlignement rdf:resource="http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#PrescriptiveStatement"/>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Rule"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ReportingClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ReportingClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the reporting and the audit requirements related to the data sharing agreement.</rdfs:comment>
+        <rdfs:label xml:lang="en">Reporting Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Restriction -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Restriction">
+        <rdfs:comment xml:lang="en">A restriction is a specific constraint expressed by an issue .</rdfs:comment>
+        <rdfs:label xml:lang="en">Restriction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Role -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Role">
+        <rdfs:comment xml:lang="en">A role is a specific function or position that a party can have within a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#SectorialLaw -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#SectorialLaw">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#LegalSource"/>
+        <rdfs:comment xml:lang="en">A law that governs a specific sector or industry.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sectorial Law</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#SecurityClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#SecurityClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the security, the privacy and the confidentiality requirements related to the data sharing agreement.</rdfs:comment>
+        <rdfs:label xml:lang="en">Security Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ServiceClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ServiceClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the service level requirements related to the data sharing agreement.</rdfs:comment>
+        <rdfs:label xml:lang="en">Service Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#SharingAndThirdPartyClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#SharingAndThirdPartyClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements and conditions related to the sharing of data with third parties.</rdfs:comment>
+        <rdfs:label xml:lang="en">Sharing and Third Party Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Signature -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Signature">
+        <rdfs:comment xml:lang="en">A digital or electronic signature inside the data sharing agreement.</rdfs:comment>
+        <rdfs:label xml:lang="en">Signature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#SpatialRestriction -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#SpatialRestriction">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Restriction"/>
+        <rdfs:comment xml:lang="en">A spatial restriction is a specific constraint expressed by an issue that relates to a specific geographical location.</rdfs:comment>
+        <rdfs:label xml:lang="en">Spatial Restriction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#StateOfTheWorld -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#StateOfTheWorld">
+        <rdfs:comment xml:lang="en">A representation of the facts describing  the relevant circumstances at a given point in time.</rdfs:comment>
+        <rdfs:label xml:lang="en">State of the World</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#TechnicalRestriction -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#TechnicalRestriction">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Restriction"/>
+        <rdfs:comment xml:lang="en">A technical restriction is a specific constraint expressed by an issue that relates to a specific technical aspect.</rdfs:comment>
+        <rdfs:label xml:lang="en">Technical Restriction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#TechnicalRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#TechnicalRule">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#GovernanceRule"/>
+        <rdfs:comment xml:lang="en">A technical rule is a specific directive that regulates a specific technical aspect within a data space.</rdfs:comment>
+        <rdfs:label xml:lang="en">Technical Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#TemporalRestriction -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#TemporalRestriction">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Restriction"/>
+        <rdfs:comment xml:lang="en">A temporal restriction is a specific constraint expressed by an issue that relates to a specific time period.</rdfs:comment>
+        <rdfs:label xml:lang="en">Temporal Restriction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Term -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Term">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasIssue"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#Issue"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A term is an an association of an issue and its value and it can be seen as a parameter of a provision.</rdfs:comment>
+        <rdfs:label xml:lang="en">Term</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#TerminationCondition -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#TerminationCondition">
+        <rdfs:comment xml:lang="en">A termination condition is a specific condition that must be met for a negotiation process to be terminated.</rdfs:comment>
+        <rdfs:label xml:lang="en">Termination Condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#TerminationRule -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#TerminationRule">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#NegotiationRule"/>
+        <rdfs:comment xml:lang="en">A termination rule is a specific directive that governs the termination of a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Termination Rule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ThirdParty -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ThirdParty">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Role"/>
+        <rdfs:comment xml:lang="en">A third party is an entity that is not directly involved in a negotiation process.</rdfs:comment>
+        <rdfs:label xml:lang="en">Third Party</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#UseClause -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#UseClause">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Clause"/>
+        <rdfs:comment xml:lang="en">A clause that specifies the requirements and conditions related to the purpose of the use of data.</rdfs:comment>
+        <rdfs:label xml:lang="en">Use Clause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#Value -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#Value">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasOutcome"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#NegotiationOutcome"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/ndsa#hasStatus"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://w3id.org/ndsa#NegotiationStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Concerns a specific value of an issue</rdfs:comment>
+        <rdfs:label xml:lang="en">Value</rdfs:label>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/RightOperand"/>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/ndsa#ValuePreference -->
+
+
+    <owl:Class rdf:about="https://w3id.org/ndsa#ValuePreference">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/ndsa#Prefrence"/>
+        <rdfs:comment xml:lang="en">A value preference is a specific preference that a party has regarding a particular value of an issue.</rdfs:comment>
+        <rdfs:label xml:lang="en">Value Preference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://w3id.org/ndsa#Accept -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Accept">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Agreement -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Agreement">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#TerminationCondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Challenge -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Challenge">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#CounterPropose -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#CounterPropose">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Deadline -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Deadline">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#TerminationCondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Justify -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Justify">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Obligation -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Obligation">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#DeonticModality"/>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Duty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Ongoing -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Ongoing">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Permission -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Permission">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#DeonticModality"/>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Permission"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Prohibition -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Prohibition">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#DeonticModality"/>
+        <partiallyAlignement rdf:resource="http://www.w3.org/ns/odrl/2/Prohibition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Propose -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Propose">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Reject -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Reject">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#RoundLimit -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#RoundLimit">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#TerminationCondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Suspended -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Suspended">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Terminate -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Terminate">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Terminated -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Terminated">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationStatus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#Violation -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#Violation">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#TerminationCondition"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/ndsa#terminate -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/ndsa#terminate">
+        <rdf:type rdf:resource="https://w3id.org/ndsa#NegotiationAction"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

@@ -1,0 +1,1092 @@
+<https://w3id.org/ndsa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/ndsa> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/ndsa/1.0.0> .
+<https://w3id.org/ndsa> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/dcat3> .
+<https://w3id.org/ndsa> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/dpv/2.3/owl#> .
+<https://w3id.org/ndsa> <http://purl.org/dc/terms/creator> "Khensa Daoudi" .
+<https://w3id.org/ndsa> <http://www.w3.org/2000/01/rdf-schema#comment> "This ontology represent the Negotiable Data Sharing Agreement for Data Spaces" .
+<https://w3id.org/ndsa> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiable Data Sharing Agreement Ontology" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.org/dc/terms/creator> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/dc/terms/description> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/ndsa#partiallyAlignement
+<https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/2000/01/rdf-schema#comment> "It indicates that there is a partial semantic corresponding between ontology entities without implying equivalence"@en .
+<https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/2000/01/rdf-schema#label> "Partially Alignement"@en .
+<https://w3id.org/ndsa#partiallyAlignement> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/LeftOperand> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/addresses
+<https://w3id.org/addresses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#comment> "The addresses property is used to indicate the party that is addressed by a provision."@en .
+<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#label> "addresses"@en .
+# 
+# https://w3id.org/concernsValue
+<https://w3id.org/concernsValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#ValuePreference> .
+<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The concernsValue property is used to indicate the value that is concerned by a value preference."@en .
+<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#label> "concerns value"@en .
+# 
+# https://w3id.org/hasActivationCondition
+<https://w3id.org/hasActivationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#ActivationCondition> .
+<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en .
+<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "has activation condition"@en .
+# 
+# https://w3id.org/hasClause
+<https://w3id.org/hasClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en .
+<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#label> "has clause"@en .
+# 
+# https://w3id.org/hasRole
+<https://w3id.org/hasRole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/hasRole> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/hasRole> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Role> .
+<https://w3id.org/hasRole> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasRole property is used to indicate the role that a party plays during the negotiation process."@en .
+<https://w3id.org/hasRole> <http://www.w3.org/2000/01/rdf-schema#label> "has role"@en .
+# 
+# https://w3id.org/hasSecondValue
+<https://w3id.org/hasSecondValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#PreferenceRelation> .
+<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en .
+<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#label> "has second value"@en .
+# 
+# https://w3id.org/ndsa#challenges
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Argument> .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Term> .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#comment> "The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term."@en .
+<https://w3id.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#label> "challenges"@en .
+# 
+# https://w3id.org/ndsa#complements
+<https://w3id.org/ndsa#complements> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#complements> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#complements> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#complements> <http://www.w3.org/2000/01/rdf-schema#comment> "The complements property is used to indicate two provisions work together to govern a contractual aspect."@en .
+<https://w3id.org/ndsa#complements> <http://www.w3.org/2000/01/rdf-schema#label> "complements"@en .
+# 
+# https://w3id.org/ndsa#concernsIssue
+<https://w3id.org/ndsa#concernsIssue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#IssuePreference> .
+<https://w3id.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Issue> .
+<https://w3id.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#comment> "The concernsIssue property is used to indicate the issue that is concerned by an issue preference."@en .
+<https://w3id.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#label> "concerns issue"@en .
+# 
+# https://w3id.org/ndsa#dependsOn
+<https://w3id.org/ndsa#dependsOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#dependsOn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#dependsOn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#dependsOn> <http://www.w3.org/2000/01/rdf-schema#comment> "The dependsOn property is used to indicate that one provision depends on another provision."@en .
+<https://w3id.org/ndsa#dependsOn> <http://www.w3.org/2000/01/rdf-schema#label> "depends on"@en .
+# 
+# https://w3id.org/ndsa#exchangedIn
+<https://w3id.org/ndsa#exchangedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#exchangedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#exchangedIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationRound> .
+<https://w3id.org/ndsa#exchangedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "The exchangedIn property is used to indicate the negotiation round in which a data sharing offer is exchanged."@en .
+<https://w3id.org/ndsa#exchangedIn> <http://www.w3.org/2000/01/rdf-schema#label> "exchanged in"@en .
+# 
+# https://w3id.org/ndsa#expresses
+<https://w3id.org/ndsa#expresses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#expresses> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#expresses> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DeonticModality> .
+<https://w3id.org/ndsa#expresses> <http://www.w3.org/2000/01/rdf-schema#comment> "The expresses property is used to indicate the deontic modality that is expressed by a provision."@en .
+<https://w3id.org/ndsa#expresses> <http://www.w3.org/2000/01/rdf-schema#label> "expresses"@en .
+# 
+# https://w3id.org/ndsa#hasAcceptableValue
+<https://w3id.org/ndsa#hasAcceptableValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasAcceptableValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#AcceptableValueSet> .
+<https://w3id.org/ndsa#hasAcceptableValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasAcceptableValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasAcceptableValue property is used to indicate the values that are considered acceptable for a particular issue."@en .
+<https://w3id.org/ndsa#hasAcceptableValue> <http://www.w3.org/2000/01/rdf-schema#label> "has acceptable value"@en .
+# 
+# https://w3id.org/ndsa#hasAction
+<https://w3id.org/ndsa#hasAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationAction> .
+<https://w3id.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasAction property is used to indicate the negotiation actions that are part of a negotiation process."@en .
+<https://w3id.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#label> "has action"@en .
+# 
+# https://w3id.org/ndsa#hasFirstValue
+<https://w3id.org/ndsa#hasFirstValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasFirstValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#PreferenceRelation> .
+<https://w3id.org/ndsa#hasFirstValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasFirstValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasFirstValue property is used to indicate the first value that is concerned by a preference relation."@en .
+<https://w3id.org/ndsa#hasFirstValue> <http://www.w3.org/2000/01/rdf-schema#label> "has first value"@en .
+# 
+# https://w3id.org/ndsa#hasGovernanceRule
+<https://w3id.org/ndsa#hasGovernanceRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasGovernanceRule> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#GovernanceFramework> .
+<https://w3id.org/ndsa#hasGovernanceRule> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#hasGovernanceRule> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasGovernanceRule property is used to indicate the governance rules that are part of a governance framework."@en .
+<https://w3id.org/ndsa#hasGovernanceRule> <http://www.w3.org/2000/01/rdf-schema#label> "has governance rule"@en .
+# 
+# https://w3id.org/ndsa#hasIssue
+<https://w3id.org/ndsa#hasIssue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasIssue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Term> .
+<https://w3id.org/ndsa#hasIssue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Issue> .
+<https://w3id.org/ndsa#hasIssue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasIssue property is used to indicate the issue that is concerned by a term."@en .
+<https://w3id.org/ndsa#hasIssue> <http://www.w3.org/2000/01/rdf-schema#label> "has issue"@en .
+# 
+# https://w3id.org/ndsa#hasNegotiationProfile
+<https://w3id.org/ndsa#hasNegotiationProfile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasNegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#hasNegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationProfile> .
+<https://w3id.org/ndsa#hasNegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasNegotiationProfile property is used to indicate the negotiation profile that is associated with a party."@en .
+<https://w3id.org/ndsa#hasNegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#label> "has negotiation profile"@en .
+# 
+# https://w3id.org/ndsa#hasNegotiationRound
+<https://w3id.org/ndsa#hasNegotiationRound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasNegotiationRound> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasNegotiationRound> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationRound> .
+<https://w3id.org/ndsa#hasNegotiationRound> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasNegotiationRound property is used to indicate the negotiation rounds that are part of a negotiation process."@en .
+<https://w3id.org/ndsa#hasNegotiationRound> <http://www.w3.org/2000/01/rdf-schema#label> "has negotiation round"@en .
+# 
+# https://w3id.org/ndsa#hasNegotiationRule
+<https://w3id.org/ndsa#hasNegotiationRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasNegotiationRule> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProtocol> .
+<https://w3id.org/ndsa#hasNegotiationRule> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationRule> .
+<https://w3id.org/ndsa#hasNegotiationRule> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasNegotiationRule property is used to indicate the negotiation rules that are part of a negotiation protocol."@en .
+<https://w3id.org/ndsa#hasNegotiationRule> <http://www.w3.org/2000/01/rdf-schema#label> "has negotiation rule"@en .
+# 
+# https://w3id.org/ndsa#hasOutcome
+<https://w3id.org/ndsa#hasOutcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationOutcome> .
+<https://w3id.org/ndsa#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasOutcome property is used to indicate the negotiation outcome ."@en .
+<https://w3id.org/ndsa#hasOutcome> <http://www.w3.org/2000/01/rdf-schema#label> "has outcome"@en .
+# 
+# https://w3id.org/ndsa#hasParticipant
+<https://w3id.org/ndsa#hasParticipant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasParticipant property is used to indicate the parties that are participating in a negotiation process."@en .
+<https://w3id.org/ndsa#hasParticipant> <http://www.w3.org/2000/01/rdf-schema#label> "has participant"@en .
+# 
+# https://w3id.org/ndsa#hasPreferenceRelation
+<https://w3id.org/ndsa#hasPreferenceRelation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasPreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#OrdinalPreference> .
+<https://w3id.org/ndsa#hasPreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#PreferenceRelation> .
+<https://w3id.org/ndsa#hasPreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasPreferenceRelation property is used to indicate the preference relations that are part of an ordinal preference."@en .
+<https://w3id.org/ndsa#hasPreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#label> "has preference relation"@en .
+# 
+# https://w3id.org/ndsa#hasPrefrences
+<https://w3id.org/ndsa#hasPrefrences> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasPrefrences> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProfile> .
+<https://w3id.org/ndsa#hasPrefrences> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Prefrence> .
+<https://w3id.org/ndsa#hasPrefrences> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasPreferences property is used to indicate the preferences that are part of a negotiation profile."@en .
+<https://w3id.org/ndsa#hasPrefrences> <http://www.w3.org/2000/01/rdf-schema#label> "has preferences"@en .
+# 
+# https://w3id.org/ndsa#hasProtocol
+<https://w3id.org/ndsa#hasProtocol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasProtocol> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasProtocol> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationProtocol> .
+<https://w3id.org/ndsa#hasProtocol> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasProtocol property is used to indicate the negotiation protocol that governs a negotiation process."@en .
+<https://w3id.org/ndsa#hasProtocol> <http://www.w3.org/2000/01/rdf-schema#label> "has protocol"@en .
+# 
+# https://w3id.org/ndsa#hasProvider
+<https://w3id.org/ndsa#hasProvider> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasProvider> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataProduct> .
+<https://w3id.org/ndsa#hasProvider> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataProvider> .
+<https://w3id.org/ndsa#hasProvider> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasProvider property is used to indicate the data provider that provides a data product."@en .
+<https://w3id.org/ndsa#hasProvider> <http://www.w3.org/2000/01/rdf-schema#label> "has provider"@en .
+# 
+# https://w3id.org/ndsa#hasProvision
+<https://w3id.org/ndsa#hasProvision> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasProvision> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#hasProvision> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#hasProvision> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasProvision property is used to indicate the provisions that are part of a clause."@en .
+<https://w3id.org/ndsa#hasProvision> <http://www.w3.org/2000/01/rdf-schema#label> "has provision"@en .
+# 
+# https://w3id.org/ndsa#hasSignature
+<https://w3id.org/ndsa#hasSignature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasSignature> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#hasSignature> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Signature> .
+<https://w3id.org/ndsa#hasSignature> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasSignature property is used to indicate the signature on a data sharing agreement."@en .
+<https://w3id.org/ndsa#hasSignature> <http://www.w3.org/2000/01/rdf-schema#label> "has signature"@en .
+# 
+# https://w3id.org/ndsa#hasStatus
+<https://w3id.org/ndsa#hasStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#hasStatus> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationStatus> .
+<https://w3id.org/ndsa#hasStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasStatus property is used to indicate the status of a negotiation process."@en .
+<https://w3id.org/ndsa#hasStatus> <http://www.w3.org/2000/01/rdf-schema#label> "has status"@en .
+# 
+# https://w3id.org/ndsa#hasTerm
+<https://w3id.org/ndsa#hasTerm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasTerm> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#hasTerm> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Term> .
+<https://w3id.org/ndsa#hasTerm> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTerm property is used to indicate the terms that are part of a provision."@en .
+<https://w3id.org/ndsa#hasTerm> <http://www.w3.org/2000/01/rdf-schema#label> "has term"@en .
+# 
+# https://w3id.org/ndsa#hasTerminationCondition
+<https://w3id.org/ndsa#hasTerminationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasTerminationCondition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#TerminationRule> .
+<https://w3id.org/ndsa#hasTerminationCondition> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#TerminationCondition> .
+<https://w3id.org/ndsa#hasTerminationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTerminationCondition property is used to indicate the termination conditions that are part of a termination rule."@en .
+<https://w3id.org/ndsa#hasTerminationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "has termination condition"@en .
+# 
+# https://w3id.org/ndsa#hasValue
+<https://w3id.org/ndsa#hasValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#hasValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Issue> .
+<https://w3id.org/ndsa#hasValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasValue property is used to indicate the value that is associated with an issue."@en .
+<https://w3id.org/ndsa#hasValue> <http://www.w3.org/2000/01/rdf-schema#label> "has value"@en .
+# 
+# https://w3id.org/ndsa#isBasedOn
+<https://w3id.org/ndsa#isBasedOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isBasedOn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#LegalRule> .
+<https://w3id.org/ndsa#isBasedOn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#isBasedOn> <http://www.w3.org/2000/01/rdf-schema#comment> "The isBasedOn property is used to indicate the legal source that a legal rule is based on."@en .
+<https://w3id.org/ndsa#isBasedOn> <http://www.w3.org/2000/01/rdf-schema#label> "is based on"@en .
+# 
+# https://w3id.org/ndsa#isConstrainedBy
+<https://w3id.org/ndsa#isConstrainedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isConstrainedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationRule> .
+<https://w3id.org/ndsa#isConstrainedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#isConstrainedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The isConstrainedBy property is used to indicate the governance rule that constrains a negotiation rule."@en .
+<https://w3id.org/ndsa#isConstrainedBy> <http://www.w3.org/2000/01/rdf-schema#label> "is constrained by"@en .
+# 
+# https://w3id.org/ndsa#isException
+<https://w3id.org/ndsa#isException> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isException> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#isException> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#isException> <http://www.w3.org/2000/01/rdf-schema#comment> "The isException property is used to indicate that one provision is an exception to another provision."@en .
+<https://w3id.org/ndsa#isException> <http://www.w3.org/2000/01/rdf-schema#label> "is exception"@en .
+# 
+# https://w3id.org/ndsa#isGoverned
+<https://w3id.org/ndsa#isGoverned> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isGoverned> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationProcess> .
+<https://w3id.org/ndsa#isGoverned> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#GovernanceFramework> .
+<https://w3id.org/ndsa#isGoverned> <http://www.w3.org/2000/01/rdf-schema#comment> "The isGoverned property is used to indicate the governance framework that governs a negotiation process."@en .
+<https://w3id.org/ndsa#isGoverned> <http://www.w3.org/2000/01/rdf-schema#label> "is governed"@en .
+# 
+# https://w3id.org/ndsa#isReceiver
+<https://w3id.org/ndsa#isReceiver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isReceiver> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#isReceiver> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#isReceiver> <http://www.w3.org/2000/01/rdf-schema#comment> "The isReceiver property is used to indicate the party that receives a message."@en .
+<https://w3id.org/ndsa#isReceiver> <http://www.w3.org/2000/01/rdf-schema#label> "is receiver"@en .
+# 
+# https://w3id.org/ndsa#isSender
+<https://w3id.org/ndsa#isSender> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#isSender> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#isSender> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#isSender> <http://www.w3.org/2000/01/rdf-schema#comment> "The isSender property is used to indicate the party that sends a message."@en .
+<https://w3id.org/ndsa#isSender> <http://www.w3.org/2000/01/rdf-schema#label> "is sender"@en .
+# 
+# https://w3id.org/ndsa#leadsTo
+<https://w3id.org/ndsa#leadsTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#leadsTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#leadsTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#leadsTo> <http://www.w3.org/2000/01/rdf-schema#comment> "The leadsTo property is used to indicate that a data sharing offer leads to a data sharing agreement, when negotiation has positive outcome."@en .
+<https://w3id.org/ndsa#leadsTo> <http://www.w3.org/2000/01/rdf-schema#label> "leads to"@en .
+# 
+# https://w3id.org/ndsa#negotiateOver
+<https://w3id.org/ndsa#negotiateOver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#negotiateOver> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#negotiateOver> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataProduct> .
+<https://w3id.org/ndsa#negotiateOver> <http://www.w3.org/2000/01/rdf-schema#comment> "The negotiateOver property is used to indicate the data product that is the object of the negotiation."@en .
+<https://w3id.org/ndsa#negotiateOver> <http://www.w3.org/2000/01/rdf-schema#label> "negotiate over"@en .
+# 
+# https://w3id.org/ndsa#performedBy
+<https://w3id.org/ndsa#performedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#performedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationAction> .
+<https://w3id.org/ndsa#performedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#performedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The performedBy property is used to indicate the party that performs a negotiation action."@en .
+<https://w3id.org/ndsa#performedBy> <http://www.w3.org/2000/01/rdf-schema#label> "performed by"@en .
+# 
+# https://w3id.org/ndsa#precedes
+<https://w3id.org/ndsa#precedes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#precedes> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#precedes> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#precedes> <http://www.w3.org/2000/01/rdf-schema#comment> "The precedes property is used to indicate that one provision precedes another provision."@en .
+<https://w3id.org/ndsa#precedes> <http://www.w3.org/2000/01/rdf-schema#label> "precedes"@en .
+# 
+# https://w3id.org/ndsa#proposes
+<https://w3id.org/ndsa#proposes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#proposes> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#proposes> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#NegotiationRule> .
+<https://w3id.org/ndsa#proposes> <http://www.w3.org/2000/01/rdf-schema#comment> "The proposes property is used to indicate the negotiation rule that is proposed by a party."@en .
+<https://w3id.org/ndsa#proposes> <http://www.w3.org/2000/01/rdf-schema#label> "proposes"@en .
+# 
+# https://w3id.org/ndsa#receives
+<https://w3id.org/ndsa#receives> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<https://w3id.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#comment> "The receives property is used to indicate the data sharing offer that is received by a party."@en .
+<https://w3id.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#label> "receives"@en .
+# 
+# https://w3id.org/ndsa#responsesTo
+<https://w3id.org/ndsa#responsesTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#comment> "The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en .
+<https://w3id.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#label> "responses to"@en .
+# 
+# https://w3id.org/ndsa#restricts
+<https://w3id.org/ndsa#restricts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#restricts> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#restricts> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#restricts> <http://www.w3.org/2000/01/rdf-schema#comment> "The restricts property is used to indicate that one provision restricts another provision."@en .
+<https://w3id.org/ndsa#restricts> <http://www.w3.org/2000/01/rdf-schema#label> "restricts"@en .
+# 
+# https://w3id.org/ndsa#resultsIn
+<https://w3id.org/ndsa#resultsIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#resultsIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationOutcome> .
+<https://w3id.org/ndsa#resultsIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#resultsIn> <http://www.w3.org/2000/01/rdf-schema#comment> "The resultsIn property is used to indicate the data sharing agreement that results from a negotiation outcome."@en .
+<https://w3id.org/ndsa#resultsIn> <http://www.w3.org/2000/01/rdf-schema#label> "results in"@en .
+# 
+# https://w3id.org/ndsa#satisfies
+<https://w3id.org/ndsa#satisfies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#satisfies> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#StateOfTheWorld> .
+<https://w3id.org/ndsa#satisfies> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#ActivationCondition> .
+<https://w3id.org/ndsa#satisfies> <http://www.w3.org/2000/01/rdf-schema#comment> "The satisfies property is used to indicate the activation condition that is satisfied by a state of the world."@en .
+<https://w3id.org/ndsa#satisfies> <http://www.w3.org/2000/01/rdf-schema#label> "satisfies"@en .
+# 
+# https://w3id.org/ndsa#sends
+<https://w3id.org/ndsa#sends> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#sends> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#sends> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#sends> <http://www.w3.org/2000/01/rdf-schema#comment> "The sends property is used to indicate the data sharing offer that is sent by a party."@en .
+<https://w3id.org/ndsa#sends> <http://www.w3.org/2000/01/rdf-schema#label> "sends"@en .
+# 
+# https://w3id.org/ndsa#signedBy
+<https://w3id.org/ndsa#signedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#signedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Signature> .
+<https://w3id.org/ndsa#signedBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Party> .
+<https://w3id.org/ndsa#signedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The signedBy property is used to indicate the party that signed a signature."@en .
+<https://w3id.org/ndsa#signedBy> <http://www.w3.org/2000/01/rdf-schema#label> "signed by"@en .
+# 
+# https://w3id.org/ndsa#specifies
+<https://w3id.org/ndsa#specifies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#specifies> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#specifies> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#specifies> <http://www.w3.org/2000/01/rdf-schema#comment> "The specifies property is used to indicate that one provision provides more granular description of what is mentioned in an another provision ."@en .
+<https://w3id.org/ndsa#specifies> <http://www.w3.org/2000/01/rdf-schema#label> "specifies"@en .
+# 
+# https://w3id.org/ndsa#subjectOf
+<https://w3id.org/ndsa#subjectOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#subjectOf> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Issue> .
+<https://w3id.org/ndsa#subjectOf> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Restriction> .
+<https://w3id.org/ndsa#subjectOf> <http://www.w3.org/2000/01/rdf-schema#comment> "The subjectOf property is used to indicate the restriction that the issue relates to."@en .
+<https://w3id.org/ndsa#subjectOf> <http://www.w3.org/2000/01/rdf-schema#label> "subject of"@en .
+# 
+# https://w3id.org/ndsa#supports
+<https://w3id.org/ndsa#supports> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Argument> .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#Term> .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#comment> "The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term."@en .
+<https://w3id.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#label> "supports"@en .
+# 
+# https://w3id.org/ndsa#triggerdBy
+<https://w3id.org/ndsa#triggerdBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ndsa#triggerdBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#triggerdBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#triggerdBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The triggeredBy property is used to indicate the governance rule that triggers a provision."@en .
+<https://w3id.org/ndsa#triggerdBy> <http://www.w3.org/2000/01/rdf-schema#label> "triggered by"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/ndsa#hasContent
+<https://w3id.org/ndsa#hasContent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasContent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#hasContent> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/ndsa#hasContent> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasContent property is used to indicate the content of a message."@en .
+<https://w3id.org/ndsa#hasContent> <http://www.w3.org/2000/01/rdf-schema#label> "has content"@en .
+# 
+# https://w3id.org/ndsa#hasCreationDate
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingOffer> .
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created."@en .
+<https://w3id.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#label> "has creation date"@en .
+# 
+# https://w3id.org/ndsa#hasDate
+<https://w3id.org/ndsa#hasDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Signature> .
+<https://w3id.org/ndsa#hasDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/ndsa#hasDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasDate property is used to indicate the date when a signature was created."@en .
+<https://w3id.org/ndsa#hasDate> <http://www.w3.org/2000/01/rdf-schema#label> "has date"@en .
+# 
+# https://w3id.org/ndsa#hasEffectiveDate
+<https://w3id.org/ndsa#hasEffectiveDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasEffectiveDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#hasEffectiveDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/ndsa#hasEffectiveDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasEffectiveDate property is used to indicate the date when a data sharing agreement becomes effective."@en .
+<https://w3id.org/ndsa#hasEffectiveDate> <http://www.w3.org/2000/01/rdf-schema#label> "has effective date"@en .
+# 
+# https://w3id.org/ndsa#hasExpression
+<https://w3id.org/ndsa#hasExpression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasExpression> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#ActivationCondition> .
+<https://w3id.org/ndsa#hasExpression> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/ndsa#hasExpression> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasExpression property is used to indicate the expression associated with an activation condition."@en .
+<https://w3id.org/ndsa#hasExpression> <http://www.w3.org/2000/01/rdf-schema#label> "has expression"@en .
+# 
+# https://w3id.org/ndsa#hasName
+<https://w3id.org/ndsa#hasName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasName> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Issue> .
+<https://w3id.org/ndsa#hasName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/ndsa#hasName> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasName property is used to indicate the name of an issue."@en .
+<https://w3id.org/ndsa#hasName> <http://www.w3.org/2000/01/rdf-schema#label> "has name"@en .
+# 
+# https://w3id.org/ndsa#hasNegotiability
+<https://w3id.org/ndsa#hasNegotiability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasNegotiability> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#IssuePreference> .
+<https://w3id.org/ndsa#hasNegotiability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/ndsa#hasNegotiability> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasNegotiability property is used to indicate whether an issue is negotiable or not."@en .
+<https://w3id.org/ndsa#hasNegotiability> <http://www.w3.org/2000/01/rdf-schema#label> "has negotiability"@en .
+# 
+# https://w3id.org/ndsa#hasNumericalValue
+<https://w3id.org/ndsa#hasNumericalValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasNumericalValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasNumericalValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/ndsa#hasNumericalValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasNumericalValue property is used to indicate the numerical value associated to a value of an issue ."@en .
+<https://w3id.org/ndsa#hasNumericalValue> <http://www.w3.org/2000/01/rdf-schema#label> "has numerical value"@en .
+# 
+# https://w3id.org/ndsa#hasTerminationDate
+<https://w3id.org/ndsa#hasTerminationDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasTerminationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#DataSharingAgreement> .
+<https://w3id.org/ndsa#hasTerminationDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/ndsa#hasTerminationDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTerminationDate property is used to indicate the date when a data sharing agreement terminates."@en .
+<https://w3id.org/ndsa#hasTerminationDate> <http://www.w3.org/2000/01/rdf-schema#label> "has termination date"@en .
+# 
+# https://w3id.org/ndsa#hasText
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Provision> .
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasText property is used to indicate the text of a clause or provision."@en .
+<https://w3id.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#label> "has text"@en .
+# 
+# https://w3id.org/ndsa#hasTextualValue
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTextualValue property is used to indicate the textual value associated with a value of an issue."@en .
+<https://w3id.org/ndsa#hasTextualValue> <http://www.w3.org/2000/01/rdf-schema#label> "has textual value"@en .
+# 
+# https://w3id.org/ndsa#hasTimeValue
+<https://w3id.org/ndsa#hasTimeValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasTimeValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Value> .
+<https://w3id.org/ndsa#hasTimeValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/ndsa#hasTimeValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTimeValue property is used to indicate the time value associated with a value of an issue."@en .
+<https://w3id.org/ndsa#hasTimeValue> <http://www.w3.org/2000/01/rdf-schema#label> "has time value"@en .
+# 
+# https://w3id.org/ndsa#hasTimestamp
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#NegotiationRound> .
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTimeStamp> .
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round."@en .
+<https://w3id.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#label> "has timestamp"@en .
+# 
+# https://w3id.org/ndsa#hasUtility
+<https://w3id.org/ndsa#hasUtility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasUtility> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/ndsa#hasUtility> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasUtility property is used to indicate the utility value associated with specific value of an issue."@en .
+<https://w3id.org/ndsa#hasUtility> <http://www.w3.org/2000/01/rdf-schema#label> "has utility"@en .
+# 
+# https://w3id.org/ndsa#hasWeight
+<https://w3id.org/ndsa#hasWeight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/ndsa#hasWeight> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ndsa#IssuePreference> .
+<https://w3id.org/ndsa#hasWeight> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .
+<https://w3id.org/ndsa#hasWeight> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasWeight property is used to indicate the weight preference associated to a specific issue."@en .
+<https://w3id.org/ndsa#hasWeight> <http://www.w3.org/2000/01/rdf-schema#label> "has weight"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/AccesClause
+<https://w3id.org/AccesClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies that concern all the aspects related to the access to data."@en .
+<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#label> "Access Clause"@en .
+# 
+# https://w3id.org/ndsa#AIAct
+<https://w3id.org/ndsa#AIAct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#AIAct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#AIAct> <http://www.w3.org/2000/01/rdf-schema#comment> "The European Union's regulatory framework for artificial intelligence https://artificialintelligenceact.eu/fr/ai-act-explorer/."@en .
+<https://w3id.org/ndsa#AIAct> <http://www.w3.org/2000/01/rdf-schema#label> "AI Act"@en .
+# 
+# https://w3id.org/ndsa#AcceptableValueSet
+<https://w3id.org/ndsa#AcceptableValueSet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#AcceptableValueSet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#ValuePreference> .
+<https://w3id.org/ndsa#AcceptableValueSet> <http://www.w3.org/2000/01/rdf-schema#comment> "A set of values that are considered acceptable for a particular issue."@en .
+<https://w3id.org/ndsa#AcceptableValueSet> <http://www.w3.org/2000/01/rdf-schema#label> "Acceptable Value Set"@en .
+# 
+# https://w3id.org/ndsa#ActivationCondition
+<https://w3id.org/ndsa#ActivationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ActivationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "A condition that must be met for a particular action or event to occur."@en .
+<https://w3id.org/ndsa#ActivationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "Activation Condition"@en .
+# 
+# https://w3id.org/ndsa#Argument
+<https://w3id.org/ndsa#Argument> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Argument> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#Argument> <http://www.w3.org/2000/01/rdf-schema#comment> "A statement send by a negotiating party that supports or challenges a clause, aprovision or a term."@en .
+<https://w3id.org/ndsa#Argument> <http://www.w3.org/2000/01/rdf-schema#label> "Argument"@en .
+# 
+# https://w3id.org/ndsa#BussinessRule
+<https://w3id.org/ndsa#BussinessRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A rule that governs the business part of the negotiation system."@en .
+<https://w3id.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#label> "Business Rule"@en .
+# 
+# https://w3id.org/ndsa#CardinalPreference
+<https://w3id.org/ndsa#CardinalPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#CardinalPreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#ValuePreference> .
+<https://w3id.org/ndsa#CardinalPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "It assigns the degree of preference of a value of an issue, usually expressed as utility. "@en .
+<https://w3id.org/ndsa#CardinalPreference> <http://www.w3.org/2000/01/rdf-schema#label> "Cardinal Preference"@en .
+# 
+# https://w3id.org/ndsa#Clause
+<https://w3id.org/ndsa#Clause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/dpv/owl#ContractualClause> .
+<https://w3id.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/ndsa#Provision> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasProvision> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause is a part of a contract that specifies a particular contractual aspect"@en .
+<https://w3id.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#label> "Clause"@en .
+# 
+# https://w3id.org/ndsa#Comment
+<https://w3id.org/ndsa#Comment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Comment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Message> .
+<https://w3id.org/ndsa#Comment> <http://www.w3.org/2000/01/rdf-schema#comment> "A comment is a statement that provides additional information about a clause or provision."@en .
+<https://w3id.org/ndsa#Comment> <http://www.w3.org/2000/01/rdf-schema#label> "Comment"@en .
+# 
+# https://w3id.org/ndsa#CompetitionLaw
+<https://w3id.org/ndsa#CompetitionLaw> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#CompetitionLaw> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#CompetitionLaw> <http://www.w3.org/2000/01/rdf-schema#comment> "A law that governs competition in the data sharing context."@en .
+<https://w3id.org/ndsa#CompetitionLaw> <http://www.w3.org/2000/01/rdf-schema#label> "Competition Law"@en .
+# 
+# https://w3id.org/ndsa#ComplianceClause
+<https://w3id.org/ndsa#ComplianceClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ComplianceClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ComplianceClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements to comply during the negotiation, it concerns legal obligations, dispute resolution, remedies and risk managements."@en .
+<https://w3id.org/ndsa#ComplianceClause> <http://www.w3.org/2000/01/rdf-schema#label> "Compliance Clause"@en .
+# 
+# https://w3id.org/ndsa#ConsumerQualificationClause
+<https://w3id.org/ndsa#ConsumerQualificationClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ConsumerQualificationClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ConsumerQualificationClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements to qualify as a data consumer to use or process the shared data."@en .
+<https://w3id.org/ndsa#ConsumerQualificationClause> <http://www.w3.org/2000/01/rdf-schema#label> "Consumer Qualification Clause"@en .
+# 
+# https://w3id.org/ndsa#ContractLifeCycleClause
+<https://w3id.org/ndsa#ContractLifeCycleClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ContractLifeCycleClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ContractLifeCycleClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the stages and processes of a contract's life cycle."@en .
+<https://w3id.org/ndsa#ContractLifeCycleClause> <http://www.w3.org/2000/01/rdf-schema#label> "Contract Life Cycle Clause"@en .
+# 
+# https://w3id.org/ndsa#CyberSecurityLaw
+<https://w3id.org/ndsa#CyberSecurityLaw> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#CyberSecurityLaw> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#CyberSecurityLaw> <http://www.w3.org/2000/01/rdf-schema#comment> "A law that governs cyber security in the data sharing context."@en .
+<https://w3id.org/ndsa#CyberSecurityLaw> <http://www.w3.org/2000/01/rdf-schema#label> "Cyber Security Law"@en .
+# 
+# https://w3id.org/ndsa#DataAct
+<https://w3id.org/ndsa#DataAct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataAct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#DataAct> <http://www.w3.org/2000/01/rdf-schema#comment> "The European Union's regulatory framework for data access and sharing, specially IoT generated data"@en .
+<https://w3id.org/ndsa#DataAct> <http://www.w3.org/2000/01/rdf-schema#label> "Data Act"@en .
+# 
+# https://w3id.org/ndsa#DataConsumer
+<https://w3id.org/ndsa#DataConsumer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataConsumer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Role> .
+<https://w3id.org/ndsa#DataConsumer> <http://www.w3.org/2000/01/rdf-schema#comment> "A role that represents a party that want to access and use the data."@en .
+<https://w3id.org/ndsa#DataConsumer> <http://www.w3.org/2000/01/rdf-schema#label> "Data Consumer"@en .
+# 
+# https://w3id.org/ndsa#DataGovernanceAct
+<https://w3id.org/ndsa#DataGovernanceAct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataGovernanceAct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#DataGovernanceAct> <http://www.w3.org/2000/01/rdf-schema#comment> "The European Union's regulatory framework for data governance."@en .
+<https://w3id.org/ndsa#DataGovernanceAct> <http://www.w3.org/2000/01/rdf-schema#label> "Data Governance Act"@en .
+# 
+# https://w3id.org/ndsa#DataProduct
+<https://w3id.org/ndsa#DataProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/dcat#Resource> .
+<https://w3id.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#DataProvider> .
+_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasProvider> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "data sharing unit, packaging data and metadata, and any associated license terms."@en .
+<https://w3id.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#label> "Data Product"@en .
+# 
+# https://w3id.org/ndsa#DataProvider
+<https://w3id.org/ndsa#DataProvider> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataProvider> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Role> .
+<https://w3id.org/ndsa#DataProvider> <http://www.w3.org/2000/01/rdf-schema#comment> "party that has the right or duty to make data available to data users through data products."@en .
+<https://w3id.org/ndsa#DataProvider> <http://www.w3.org/2000/01/rdf-schema#label> "Data Provider"@en .
+# 
+# https://w3id.org/ndsa#DataQualityClause
+<https://w3id.org/ndsa#DataQualityClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataQualityClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#DataQualityClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the quality standards and requirements for the data."@en .
+<https://w3id.org/ndsa#DataQualityClause> <http://www.w3.org/2000/01/rdf-schema#label> "Data Quality Clause"@en .
+# 
+# https://w3id.org/ndsa#DataSharingAgreement
+<https://w3id.org/ndsa#DataSharingAgreement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#Signature> .
+_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasSignature> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#comment> "A data sharing agreement is a legally binding contract that governs the data sharing process between two or more parties, it specifies the constraints for access, use of the data and the rights, obligations and responsibilities of the parties."@en .
+<https://w3id.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sharing Agreement"@en .
+<https://w3id.org/ndsa#DataSharingAgreement> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Agreement> .
+<https://w3id.org/ndsa#DataSharingAgreement> <https://w3id.org/ndsa#partiallyAlignement> <https://w3id.org/dpv#NegotiatedContract> .
+# 
+# https://w3id.org/ndsa#DataSharingOffer
+<https://w3id.org/ndsa#DataSharingOffer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#Clause> .
+_:genid4 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hasClause> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#DataSharingAgreement> .
+_:genid5 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#leadsTo> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#comment> "A proposal submitted by a negotiation party specifying the contractual terms and conditions under which it is willing to share or access a data product."@en .
+<https://w3id.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sharing Offer"@en .
+<https://w3id.org/ndsa#DataSharingOffer> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Offer> .
+# 
+# https://w3id.org/ndsa#DataSpaceGovernanceFramework
+<https://w3id.org/ndsa#DataSpaceGovernanceFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataSpaceGovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#GovernanceFramework> .
+<https://w3id.org/ndsa#DataSpaceGovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "structured set of principles, processes, standards, protocols, rules and practices that guide and regulate the governance, management and operations within a data space to ensure effective and responsible leadership, control, and oversight."@en .
+<https://w3id.org/ndsa#DataSpaceGovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Data Space Governance Framework"@en .
+# 
+# https://w3id.org/ndsa#DataTransferClause
+<https://w3id.org/ndsa#DataTransferClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DataTransferClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#DataTransferClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements and conditions related to the transfer of data."@en .
+<https://w3id.org/ndsa#DataTransferClause> <http://www.w3.org/2000/01/rdf-schema#label> "Data Transfer Clause"@en .
+# 
+# https://w3id.org/ndsa#DeonticModality
+<https://w3id.org/ndsa#DeonticModality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#DeonticModality> <http://www.w3.org/2000/01/rdf-schema#comment> "A deontic modality is a type of modality that expresses the normative status of an action whether it is obligatory, permitted, or prohibited."@en .
+<https://w3id.org/ndsa#DeonticModality> <http://www.w3.org/2000/01/rdf-schema#label> "Deontic Modality"@en .
+# 
+# https://w3id.org/ndsa#FinancialClause
+<https://w3id.org/ndsa#FinancialClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#FinancialClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#FinancialClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the financial aspects of a data sharing agreement, such as payment terms, fees, and financial obligations."@en .
+<https://w3id.org/ndsa#FinancialClause> <http://www.w3.org/2000/01/rdf-schema#label> "Financial Clause"@en .
+# 
+# https://w3id.org/ndsa#GDPR
+<https://w3id.org/ndsa#GDPR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#GDPR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#GDPR> <http://www.w3.org/2000/01/rdf-schema#comment> "The European Union's regulatory framework for data protection and privacy."@en .
+<https://w3id.org/ndsa#GDPR> <http://www.w3.org/2000/01/rdf-schema#label> "General Data Protection Regulation"@en .
+# 
+# https://w3id.org/ndsa#GovernanceFramework
+<https://w3id.org/ndsa#GovernanceFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#GovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance framework is a set of strategies, policies, decision-making structures and accountabilities through which the organization’s"@en .
+<https://w3id.org/ndsa#GovernanceFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Governance Framework"@en .
+# 
+# https://w3id.org/ndsa#GovernanceRule
+<https://w3id.org/ndsa#GovernanceRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#GovernanceRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A governance rule is a specific directive that regulates a specific aspect within a data space."@en .
+<https://w3id.org/ndsa#GovernanceRule> <http://www.w3.org/2000/01/rdf-schema#label> "Governance Rule"@en .
+# 
+# https://w3id.org/ndsa#IPLaw
+<https://w3id.org/ndsa#IPLaw> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#IPLaw> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#IPLaw> <http://www.w3.org/2000/01/rdf-schema#comment> "A set of laws and regulations governing the protection and enforcement of intellectual property rights."@en .
+<https://w3id.org/ndsa#IPLaw> <http://www.w3.org/2000/01/rdf-schema#label> "Intellectual Property Law"@en .
+# 
+# https://w3id.org/ndsa#Issue
+<https://w3id.org/ndsa#Issue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Issue> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#Value> .
+_:genid6 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasValue> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Issue> <http://www.w3.org/2000/01/rdf-schema#comment> "An issue is a specific parameters that is subject to negotiation."@en .
+<https://w3id.org/ndsa#Issue> <http://www.w3.org/2000/01/rdf-schema#label> "Issue"@en .
+<https://w3id.org/ndsa#Issue> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/LeftOperand> .
+# 
+# https://w3id.org/ndsa#IssuePreference
+<https://w3id.org/ndsa#IssuePreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Prefrence> .
+<https://w3id.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#comment> "An issue preference is a specific preference that a party has regarding a particular issue it is a weighted preference."@en .
+<https://w3id.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#label> "Issue Preference"@en .
+# 
+# https://w3id.org/ndsa#LegalRule
+<https://w3id.org/ndsa#LegalRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#LegalRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#LegalRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A legal rule is a specific directive that regulates a specific aspect within a data space, it is based on a legal source."@en .
+<https://w3id.org/ndsa#LegalRule> <http://www.w3.org/2000/01/rdf-schema#label> "Legal Rule"@en .
+# 
+# https://w3id.org/ndsa#LegalSource
+<https://w3id.org/ndsa#LegalSource> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#LegalSource> <http://www.w3.org/2000/01/rdf-schema#comment> "A legal source is a specific legal document or law that is the basis of a legal rule."@en .
+<https://w3id.org/ndsa#LegalSource> <http://www.w3.org/2000/01/rdf-schema#label> "Legal Source"@en .
+<https://w3id.org/ndsa#LegalSource> <https://w3id.org/ndsa#partiallyAlignement> <http://data.europa.eu/eli/ontology#LegalResource> .
+<https://w3id.org/ndsa#LegalSource> <https://w3id.org/ndsa#partiallyAlignement> <http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#LegalSource> .
+# 
+# https://w3id.org/ndsa#Message
+<https://w3id.org/ndsa#Message> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Message> <http://www.w3.org/2000/01/rdf-schema#comment> "A message is a communication sent by a party to another party during the negotiation process."@en .
+<https://w3id.org/ndsa#Message> <http://www.w3.org/2000/01/rdf-schema#label> "Message"@en .
+# 
+# https://w3id.org/ndsa#NegotiationAction
+<https://w3id.org/ndsa#NegotiationAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation action is an action that a party can take during the negotiation process."@en .
+<https://w3id.org/ndsa#NegotiationAction> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Action"@en .
+# 
+# https://w3id.org/ndsa#NegotiationOutcome
+<https://w3id.org/ndsa#NegotiationOutcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationOutcome> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation outcome is the result of a negotiation process, it can be a data sharing agreement or a termination of the negotiation."@en .
+<https://w3id.org/ndsa#NegotiationOutcome> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Outcome"@en .
+# 
+# https://w3id.org/ndsa#NegotiationProcess
+<https://w3id.org/ndsa#NegotiationProcess> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#Party> .
+_:genid7 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasParticipant> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation process is a series of actions and communications between two parties with the goal of reaching an agreement on the terms and conditions of a data sharing offer."@en .
+<https://w3id.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Process"@en .
+# 
+# https://w3id.org/ndsa#NegotiationProfile
+<https://w3id.org/ndsa#NegotiationProfile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation profile is a set of preferences, rules, and strategies that a party uses during the negotiation process."@en .
+<https://w3id.org/ndsa#NegotiationProfile> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Profile"@en .
+# 
+# https://w3id.org/ndsa#NegotiationProtocol
+<https://w3id.org/ndsa#NegotiationProtocol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationProtocol> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation protocol is a set of rules and procedures that govern the negotiation process."@en .
+<https://w3id.org/ndsa#NegotiationProtocol> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Protocol"@en .
+# 
+# https://w3id.org/ndsa#NegotiationRound
+<https://w3id.org/ndsa#NegotiationRound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationRound> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation round is a specific phase within a negotiation process where parties exchange an offer."@en .
+<https://w3id.org/ndsa#NegotiationRound> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Round"@en .
+# 
+# https://w3id.org/ndsa#NegotiationRule
+<https://w3id.org/ndsa#NegotiationRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation rule is a specific directive that governs the behavior of parties during the negotiation process."@en .
+<https://w3id.org/ndsa#NegotiationRule> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Rule"@en .
+# 
+# https://w3id.org/ndsa#NegotiationStatus
+<https://w3id.org/ndsa#NegotiationStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#NegotiationStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation status is the current state of a negotiation process."@en .
+<https://w3id.org/ndsa#NegotiationStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Status"@en .
+# 
+# https://w3id.org/ndsa#OrdinalPreference
+<https://w3id.org/ndsa#OrdinalPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#OrdinalPreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#ValuePreference> .
+<https://w3id.org/ndsa#OrdinalPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "It assigns a rank to each value of an issue."@en .
+<https://w3id.org/ndsa#OrdinalPreference> <http://www.w3.org/2000/01/rdf-schema#label> "Ordinal Preference"@en .
+# 
+# https://w3id.org/ndsa#Party
+<https://w3id.org/ndsa#Party> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Party> <http://www.w3.org/2000/01/rdf-schema#comment> "A party is an entity that participates in a negotiation process, it can be a data provider, a data consumer or a third party."@en .
+<https://w3id.org/ndsa#Party> <http://www.w3.org/2000/01/rdf-schema#label> "Party"@en .
+<https://w3id.org/ndsa#Party> <https://w3id.org/ndsa#partiallyAlignement> <https://w3id.org/idsa/core/Participant> .
+# 
+# https://w3id.org/ndsa#PreferenceRelation
+<https://w3id.org/ndsa#PreferenceRelation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#PreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#comment> "A preference relation is a binary relation that represents the preference of a party over two values of an issue."@en .
+<https://w3id.org/ndsa#PreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#label> "Preference Relation"@en .
+# 
+# https://w3id.org/ndsa#Prefrence
+<https://w3id.org/ndsa#Prefrence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Prefrence> <http://www.w3.org/2000/01/rdf-schema#comment> "A preference is a specific preference that a party has regarding a particular issue."@en .
+<https://w3id.org/ndsa#Prefrence> <http://www.w3.org/2000/01/rdf-schema#label> "Preference"@en .
+# 
+# https://w3id.org/ndsa#ProcessingClause
+<https://w3id.org/ndsa#ProcessingClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ProcessingClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ProcessingClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements and conditions related to the processing of data."@en .
+<https://w3id.org/ndsa#ProcessingClause> <http://www.w3.org/2000/01/rdf-schema#label> "Processing Clause"@en .
+# 
+# https://w3id.org/ndsa#ProvenanceClause
+<https://w3id.org/ndsa#ProvenanceClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ProvenanceClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ProvenanceClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the origin and the origin and the collection process of the data."@en .
+<https://w3id.org/ndsa#ProvenanceClause> <http://www.w3.org/2000/01/rdf-schema#label> "Provenance Clause"@en .
+# 
+# https://w3id.org/ndsa#Provision
+<https://w3id.org/ndsa#Provision> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/ndsa#Term> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasTerm> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#DeonticModality> .
+_:genid9 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#expresses> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#comment> "deontic statement expressed through deontic modality, which can be a permission, an obligation or a prohibition, and a set of terms"@en .
+<https://w3id.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#label> "Provision"@en .
+<https://w3id.org/ndsa#Provision> <https://w3id.org/ndsa#partiallyAlignement> <http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#PrescriptiveStatement> .
+<https://w3id.org/ndsa#Provision> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Rule> .
+# 
+# https://w3id.org/ndsa#ReportingClause
+<https://w3id.org/ndsa#ReportingClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ReportingClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ReportingClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the reporting and the audit requirements related to the data sharing agreement."@en .
+<https://w3id.org/ndsa#ReportingClause> <http://www.w3.org/2000/01/rdf-schema#label> "Reporting Clause"@en .
+# 
+# https://w3id.org/ndsa#Restriction
+<https://w3id.org/ndsa#Restriction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Restriction> <http://www.w3.org/2000/01/rdf-schema#comment> "A restriction is a specific constraint expressed by an issue ."@en .
+<https://w3id.org/ndsa#Restriction> <http://www.w3.org/2000/01/rdf-schema#label> "Restriction"@en .
+# 
+# https://w3id.org/ndsa#Role
+<https://w3id.org/ndsa#Role> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Role> <http://www.w3.org/2000/01/rdf-schema#comment> "A role is a specific function or position that a party can have within a negotiation process."@en .
+<https://w3id.org/ndsa#Role> <http://www.w3.org/2000/01/rdf-schema#label> "Role"@en .
+# 
+# https://w3id.org/ndsa#SectorialLaw
+<https://w3id.org/ndsa#SectorialLaw> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#SectorialLaw> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#LegalSource> .
+<https://w3id.org/ndsa#SectorialLaw> <http://www.w3.org/2000/01/rdf-schema#comment> "A law that governs a specific sector or industry."@en .
+<https://w3id.org/ndsa#SectorialLaw> <http://www.w3.org/2000/01/rdf-schema#label> "Sectorial Law"@en .
+# 
+# https://w3id.org/ndsa#SecurityClause
+<https://w3id.org/ndsa#SecurityClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#SecurityClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#SecurityClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the security, the privacy and the confidentiality requirements related to the data sharing agreement."@en .
+<https://w3id.org/ndsa#SecurityClause> <http://www.w3.org/2000/01/rdf-schema#label> "Security Clause"@en .
+# 
+# https://w3id.org/ndsa#ServiceClause
+<https://w3id.org/ndsa#ServiceClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ServiceClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#ServiceClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the service level requirements related to the data sharing agreement."@en .
+<https://w3id.org/ndsa#ServiceClause> <http://www.w3.org/2000/01/rdf-schema#label> "Service Clause"@en .
+# 
+# https://w3id.org/ndsa#SharingAndThirdPartyClause
+<https://w3id.org/ndsa#SharingAndThirdPartyClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#SharingAndThirdPartyClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#SharingAndThirdPartyClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements and conditions related to the sharing of data with third parties."@en .
+<https://w3id.org/ndsa#SharingAndThirdPartyClause> <http://www.w3.org/2000/01/rdf-schema#label> "Sharing and Third Party Clause"@en .
+# 
+# https://w3id.org/ndsa#Signature
+<https://w3id.org/ndsa#Signature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Signature> <http://www.w3.org/2000/01/rdf-schema#comment> "A digital or electronic signature inside the data sharing agreement."@en .
+<https://w3id.org/ndsa#Signature> <http://www.w3.org/2000/01/rdf-schema#label> "Signature"@en .
+# 
+# https://w3id.org/ndsa#SpatialRestriction
+<https://w3id.org/ndsa#SpatialRestriction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#SpatialRestriction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Restriction> .
+<https://w3id.org/ndsa#SpatialRestriction> <http://www.w3.org/2000/01/rdf-schema#comment> "A spatial restriction is a specific constraint expressed by an issue that relates to a specific geographical location."@en .
+<https://w3id.org/ndsa#SpatialRestriction> <http://www.w3.org/2000/01/rdf-schema#label> "Spatial Restriction"@en .
+# 
+# https://w3id.org/ndsa#StateOfTheWorld
+<https://w3id.org/ndsa#StateOfTheWorld> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#StateOfTheWorld> <http://www.w3.org/2000/01/rdf-schema#comment> "A representation of the facts describing  the relevant circumstances at a given point in time."@en .
+<https://w3id.org/ndsa#StateOfTheWorld> <http://www.w3.org/2000/01/rdf-schema#label> "State of the World"@en .
+# 
+# https://w3id.org/ndsa#TechnicalRestriction
+<https://w3id.org/ndsa#TechnicalRestriction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#TechnicalRestriction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Restriction> .
+<https://w3id.org/ndsa#TechnicalRestriction> <http://www.w3.org/2000/01/rdf-schema#comment> "A technical restriction is a specific constraint expressed by an issue that relates to a specific technical aspect."@en .
+<https://w3id.org/ndsa#TechnicalRestriction> <http://www.w3.org/2000/01/rdf-schema#label> "Technical Restriction"@en .
+# 
+# https://w3id.org/ndsa#TechnicalRule
+<https://w3id.org/ndsa#TechnicalRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#TechnicalRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#GovernanceRule> .
+<https://w3id.org/ndsa#TechnicalRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A technical rule is a specific directive that regulates a specific technical aspect within a data space."@en .
+<https://w3id.org/ndsa#TechnicalRule> <http://www.w3.org/2000/01/rdf-schema#label> "Technical Rule"@en .
+# 
+# https://w3id.org/ndsa#TemporalRestriction
+<https://w3id.org/ndsa#TemporalRestriction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#TemporalRestriction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Restriction> .
+<https://w3id.org/ndsa#TemporalRestriction> <http://www.w3.org/2000/01/rdf-schema#comment> "A temporal restriction is a specific constraint expressed by an issue that relates to a specific time period."@en .
+<https://w3id.org/ndsa#TemporalRestriction> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal Restriction"@en .
+# 
+# https://w3id.org/ndsa#Term
+<https://w3id.org/ndsa#Term> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
+_:genid10 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#Issue> .
+_:genid10 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasIssue> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#comment> "A term is an an association of an issue and its value and it can be seen as a parameter of a provision."@en .
+<https://w3id.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#label> "Term"@en .
+# 
+# https://w3id.org/ndsa#TerminationCondition
+<https://w3id.org/ndsa#TerminationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#TerminationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "A termination condition is a specific condition that must be met for a negotiation process to be terminated."@en .
+<https://w3id.org/ndsa#TerminationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "Termination Condition"@en .
+# 
+# https://w3id.org/ndsa#TerminationRule
+<https://w3id.org/ndsa#TerminationRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#TerminationRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#NegotiationRule> .
+<https://w3id.org/ndsa#TerminationRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A termination rule is a specific directive that governs the termination of a negotiation process."@en .
+<https://w3id.org/ndsa#TerminationRule> <http://www.w3.org/2000/01/rdf-schema#label> "Termination Rule"@en .
+# 
+# https://w3id.org/ndsa#ThirdParty
+<https://w3id.org/ndsa#ThirdParty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ThirdParty> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Role> .
+<https://w3id.org/ndsa#ThirdParty> <http://www.w3.org/2000/01/rdf-schema#comment> "A third party is an entity that is not directly involved in a negotiation process."@en .
+<https://w3id.org/ndsa#ThirdParty> <http://www.w3.org/2000/01/rdf-schema#label> "Third Party"@en .
+# 
+# https://w3id.org/ndsa#UseClause
+<https://w3id.org/ndsa#UseClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#UseClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Clause> .
+<https://w3id.org/ndsa#UseClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies the requirements and conditions related to the purpose of the use of data."@en .
+<https://w3id.org/ndsa#UseClause> <http://www.w3.org/2000/01/rdf-schema#label> "Use Clause"@en .
+# 
+# https://w3id.org/ndsa#Value
+<https://w3id.org/ndsa#Value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#NegotiationOutcome> .
+_:genid11 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasOutcome> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid12 .
+_:genid12 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ndsa#NegotiationStatus> .
+_:genid12 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid12 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ndsa#hasStatus> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://w3id.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#comment> "Concerns a specific value of an issue"@en .
+<https://w3id.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#label> "Value"@en .
+<https://w3id.org/ndsa#Value> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/RightOperand> .
+# 
+# https://w3id.org/ndsa#ValuePreference
+<https://w3id.org/ndsa#ValuePreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ndsa#Prefrence> .
+<https://w3id.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#comment> "A value preference is a specific preference that a party has regarding a particular value of an issue."@en .
+<https://w3id.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#label> "Value Preference"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/ndsa#Accept
+<https://w3id.org/ndsa#Accept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Accept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#Agreement
+<https://w3id.org/ndsa#Agreement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Agreement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#TerminationCondition> .
+# 
+# https://w3id.org/ndsa#Challenge
+<https://w3id.org/ndsa#Challenge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Challenge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#CounterPropose
+<https://w3id.org/ndsa#CounterPropose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#CounterPropose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#Deadline
+<https://w3id.org/ndsa#Deadline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Deadline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#TerminationCondition> .
+# 
+# https://w3id.org/ndsa#Justify
+<https://w3id.org/ndsa#Justify> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Justify> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#Obligation
+<https://w3id.org/ndsa#Obligation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Obligation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#DeonticModality> .
+<https://w3id.org/ndsa#Obligation> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Duty> .
+# 
+# https://w3id.org/ndsa#Ongoing
+<https://w3id.org/ndsa#Ongoing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Ongoing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationStatus> .
+# 
+# https://w3id.org/ndsa#Permission
+<https://w3id.org/ndsa#Permission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Permission> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#DeonticModality> .
+<https://w3id.org/ndsa#Permission> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Permission> .
+# 
+# https://w3id.org/ndsa#Prohibition
+<https://w3id.org/ndsa#Prohibition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Prohibition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#DeonticModality> .
+<https://w3id.org/ndsa#Prohibition> <https://w3id.org/ndsa#partiallyAlignement> <http://www.w3.org/ns/odrl/2/Prohibition> .
+# 
+# https://w3id.org/ndsa#Propose
+<https://w3id.org/ndsa#Propose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Propose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#Reject
+<https://w3id.org/ndsa#Reject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Reject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#RoundLimit
+<https://w3id.org/ndsa#RoundLimit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#RoundLimit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#TerminationCondition> .
+# 
+# https://w3id.org/ndsa#Suspended
+<https://w3id.org/ndsa#Suspended> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Suspended> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationStatus> .
+# 
+# https://w3id.org/ndsa#Terminate
+<https://w3id.org/ndsa#Terminate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Terminate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# https://w3id.org/ndsa#Terminated
+<https://w3id.org/ndsa#Terminated> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Terminated> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationStatus> .
+# 
+# https://w3id.org/ndsa#Violation
+<https://w3id.org/ndsa#Violation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#Violation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#TerminationCondition> .
+# 
+# https://w3id.org/ndsa#terminate
+<https://w3id.org/ndsa#terminate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/ndsa#terminate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/ndsa#NegotiationAction> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
