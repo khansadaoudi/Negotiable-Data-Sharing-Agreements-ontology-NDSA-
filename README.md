@@ -1,6 +1,6 @@
 # Negotiable Data Sharing Agreement 
 
-[![DOI](https://zenodo.org/badge/github/1492846025.svg)](https://doi.org/10.5281/zenodo.25356253)
+[![DOI](https://zenodo.org/badge/github/1492846025.svg)](https://doi.org/10.5281/zenodo.25362087)
 
 This repository represents the Negotiable data sharing Agreement Ontology. The main purpose of the Negotiable Data Sharing (NDSA) ontology is to capture the different contractual elements that may constitute the DSA, their semantics and interdependencies. Furthermore, it must cover the knowledge that governs, influences and restricts the negotiation process.
 
