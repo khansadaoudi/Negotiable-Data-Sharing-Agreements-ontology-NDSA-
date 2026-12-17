@@ -1,0 +1,13 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ10:  What are the different modifications that happened to the offer until arriving to an agreement?
+
+SELECT DISTINCT ?offer ?offerId ?negotiationRound ?negotiationTimestamp
+WHERE {
+    ?offer a ndsa:DataSharingOffer ;
+           ndsa:hasId ?offerId ;
+           ndsa:exchangedIn ?negotiationRound .
+    ?negotiationRound ndsa:hasTimestamp ?negotiationTimestamp .
+
+}
+ORDER BY ?negotiationTimestamp

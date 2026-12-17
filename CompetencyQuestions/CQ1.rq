@@ -1,0 +1,17 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ1: What are the clauses that constitute the data sharing agreement ?
+
+SELECT DISTINCT ?agreement ?clause ?clauseType
+
+WHERE {
+    ?agreement a  ndsa:DataSharingAgreement.
+
+    ?offer a ndsa:DataSharingOffer; 
+            ndsa:leadsTo ?agreement;
+            ndsa:hasClause ?clause.
+    ?clause a ?clauseType .
+    ?clauseType rdfs:subClassOf+ ndsa:Clause
+}
+

@@ -1,0 +1,58 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+
+# This file contains a SPARQL query for semantic offer validity
+
+
+SELECT DISTINCT ?offer ?p1 ?p2 ?conflict
+WHERE {
+    ?offer a ndsa:DataSharingOffer ; 
+    ndsa:hasClause ?clause1, ?clause2 .
+
+    ?clause1 ndsa:hasProvision ?p1 .
+    ?clause2 ndsa:hasProvision ?p2 .
+
+    {
+    FILTER(?p1 != ?p2)
+
+    # conflicting modalities 
+    ?p1 ndsa:expresses ndsa:Obligation; 
+    ndsa:addresses ?party.
+
+    ?p2 ndsa:expresses ndsa:Prohibition;
+    ndsa:addresses ?party.
+
+    ?p1 ndsa:hasTerm ?term1 .
+    ?term1 ndsa:hasIssue ?issue ;
+           ndsa:hasValue ?value .
+    ?p2 ndsa:hasTerm ?term2 .
+    ?term2 ndsa:hasIssue ?issue ;
+           ndsa:hasValue ?value .
+
+    BIND (CONCAT("Conflict between provisions: ", STR(?p1), " and ", STR(?p2), " (Incompatible Modalities)") AS ?conflict)
+    }
+    UNION {
+        FILTER(STR(?p1) < STR(?p2))
+
+        # conflictinng terms
+        ?p1 ndsa:expresses ndsa:Obligation;
+        ndsa:addresses ?party;
+        ndsa:hasTerm ?term1.
+
+        ?p2 ndsa:expresses ndsa:Obligation;
+        ndsa:addresses ?party;
+        ndsa:hasTerm ?term2.
+
+        ?term1 ndsa:hasIssue ?issue;
+               ndsa:hasValue ?value1.
+        ?term2 ndsa:hasIssue ?issue;
+                ndsa:hasValue ?value2.
+        
+        FILTER (?value1 != ?value2)
+        BIND (CONCAT("Conflict between provisions: ", STR(?p1), " and ", STR(?p2), " (Incompatible Values)") AS ?conflict)
+
+    }
+   
+    # Incompatible activation conditions and incompatible terms and activation conditions requires external solver since the constraints are expressed by logical expression 
+    
+}

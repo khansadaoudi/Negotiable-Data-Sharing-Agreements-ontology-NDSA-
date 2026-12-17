@@ -2,19 +2,19 @@
   "@id" : "_:genid1",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasProvision"
+    "@id" : "https://purl.org/ndsa#hasProvision"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
   "@id" : "_:genid10",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#NegotiationOutcome"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasIssue"
+    "@id" : "https://purl.org/ndsa#hasOutcome"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -24,23 +24,10 @@
   "@id" : "_:genid11",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationOutcome"
+    "@id" : "https://purl.org/ndsa#NegotiationStatus"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasOutcome"
-  } ],
-  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ]
-}, {
-  "@id" : "_:genid12",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationStatus"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasStatus"
+    "@id" : "https://purl.org/ndsa#hasStatus"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -50,10 +37,10 @@
   "@id" : "_:genid2",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#DataProvider"
+    "@id" : "https://purl.org/ndsa#DataProvider"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasProvider"
+    "@id" : "https://purl.org/ndsa#hasProvider"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -63,10 +50,10 @@
   "@id" : "_:genid3",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#Signature"
+    "@id" : "https://purl.org/ndsa#Signature"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasSignature"
+    "@id" : "https://purl.org/ndsa#hasSignature"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -80,7 +67,7 @@
     "@value" : "1"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/hasClause"
@@ -89,10 +76,10 @@
   "@id" : "_:genid5",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#leadsTo"
+    "@id" : "https://purl.org/ndsa#leadsTo"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
@@ -101,51 +88,54 @@
 }, {
   "@id" : "_:genid6",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
-  } ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasValue"
-  } ],
-  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
-    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
-    "@value" : "1"
-  } ]
-}, {
-  "@id" : "_:genid7",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#minQualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "2"
   } ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasParticipant"
+    "@id" : "https://purl.org/ndsa#hasParticipant"
+  } ]
+}, {
+  "@id" : "_:genid7",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://purl.org/ndsa#hasTerm"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://purl.org/ndsa#Term"
   } ]
 }, {
   "@id" : "_:genid8",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#hasTerm"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/ndsa#Term"
-  } ]
-}, {
-  "@id" : "_:genid9",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onClass" : [ {
-    "@id" : "https://w3id.org/ndsa#DeonticModality"
+    "@id" : "https://purl.org/ndsa#DeonticModality"
   } ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/ndsa#expresses"
+    "@id" : "https://purl.org/ndsa#expresses"
   } ],
   "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
     "@value" : "1"
   } ]
+}, {
+  "@id" : "_:genid9",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onClass" : [ {
+    "@id" : "https://purl.org/ndsa#Issue"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://purl.org/ndsa#hasIssue"
+  } ],
+  "http://www.w3.org/2002/07/owl#qualifiedCardinality" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+    "@value" : "1"
+  } ]
+}, {
+  "@id" : "http://data.europa.eu/eli/ontology#LegalResource",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 }, {
   "@id" : "http://purl.org/dc/terms/creator",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
@@ -156,123 +146,7 @@
   "@id" : "http://purl.org/dc/terms/description",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
-  "@id" : "https://w3id.org/AccesClause",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A clause that specifies that concern all the aspects related to the access to data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Access Clause"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
-  } ]
-}, {
-  "@id" : "https://w3id.org/addresses",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The addresses property is used to indicate the party that is addressed by a provision."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "addresses"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
-  } ]
-}, {
-  "@id" : "https://w3id.org/concernsValue",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The concernsValue property is used to indicate the value that is concerned by a value preference."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#ValuePreference"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "concerns value"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
-  } ]
-}, {
-  "@id" : "https://w3id.org/hasActivationCondition",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has activation condition"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#ActivationCondition"
-  } ]
-}, {
-  "@id" : "https://w3id.org/hasClause",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The hasClause property is used to indicate the clause that is part of a data sharing offer."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has clause"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
-  } ]
-}, {
-  "@id" : "https://w3id.org/hasRole",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The hasRole property is used to indicate the role that a party plays during the negotiation process."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has role"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Role"
-  } ]
-}, {
-  "@id" : "https://w3id.org/hasSecondValue",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#PreferenceRelation"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has second value"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
-  } ]
-}, {
-  "@id" : "https://w3id.org/ndsa",
+  "@id" : "https://purl.org/ndsa",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/creator" : [ {
     "@value" : "Khensa Daoudi"
@@ -289,10 +163,10 @@
     "@id" : "https://w3id.org/dpv/2.3/owl#"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://w3id.org/ndsa/1.0.0"
+    "@id" : "https://purl.org/ndsa/1.0.0"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#AIAct",
+  "@id" : "https://purl.org/ndsa#AIAct",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -303,16 +177,16 @@
     "@value" : "AI Act"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Accept",
+  "@id" : "https://purl.org/ndsa#Accept",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#AcceptableValueSet",
+  "@id" : "https://purl.org/ndsa#AcceptableValueSet",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -323,10 +197,10 @@
     "@value" : "Acceptable Value Set"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#ValuePreference"
+    "@id" : "https://purl.org/ndsa#ValuePreference"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ActivationCondition",
+  "@id" : "https://purl.org/ndsa#ActivationCondition",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -337,13 +211,13 @@
     "@value" : "Activation Condition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Agreement",
+  "@id" : "https://purl.org/ndsa#Agreement",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationCondition"
+    "@id" : "https://purl.org/ndsa#TerminationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Argument",
+  "@id" : "https://purl.org/ndsa#Argument",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -354,10 +228,10 @@
     "@value" : "Argument"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#BussinessRule",
+  "@id" : "https://purl.org/ndsa#BussinessRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -368,10 +242,10 @@
     "@value" : "Business Rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#CardinalPreference",
+  "@id" : "https://purl.org/ndsa#CardinalPreference",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -382,16 +256,16 @@
     "@value" : "Cardinal Preference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#ValuePreference"
+    "@id" : "https://purl.org/ndsa#ValuePreference"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Challenge",
+  "@id" : "https://purl.org/ndsa#Challenge",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Clause",
+  "@id" : "https://purl.org/ndsa#Clause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -407,7 +281,7 @@
     "@id" : "_:genid1"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Comment",
+  "@id" : "https://purl.org/ndsa#Comment",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -418,10 +292,10 @@
     "@value" : "Comment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#CompetitionLaw",
+  "@id" : "https://purl.org/ndsa#CompetitionLaw",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -432,10 +306,10 @@
     "@value" : "Competition Law"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ComplianceClause",
+  "@id" : "https://purl.org/ndsa#ComplianceClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -446,10 +320,10 @@
     "@value" : "Compliance Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ConsumerQualificationClause",
+  "@id" : "https://purl.org/ndsa#ConsumerQualificationClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -460,10 +334,10 @@
     "@value" : "Consumer Qualification Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ContractLifeCycleClause",
+  "@id" : "https://purl.org/ndsa#ContractLifeCycleClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -474,16 +348,16 @@
     "@value" : "Contract Life Cycle Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#CounterPropose",
+  "@id" : "https://purl.org/ndsa#CounterPropose",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#CyberSecurityLaw",
+  "@id" : "https://purl.org/ndsa#CyberSecurityLaw",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -494,10 +368,10 @@
     "@value" : "Cyber Security Law"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataAct",
+  "@id" : "https://purl.org/ndsa#DataAct",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -508,10 +382,10 @@
     "@value" : "Data Act"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataConsumer",
+  "@id" : "https://purl.org/ndsa#DataConsumer",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -522,10 +396,10 @@
     "@value" : "Data Consumer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Role"
+    "@id" : "https://purl.org/ndsa#Role"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataGovernanceAct",
+  "@id" : "https://purl.org/ndsa#DataGovernanceAct",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -536,10 +410,10 @@
     "@value" : "Data Governance Act"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataProduct",
+  "@id" : "https://purl.org/ndsa#DataProduct",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -555,7 +429,7 @@
     "@id" : "_:genid2"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataProvider",
+  "@id" : "https://purl.org/ndsa#DataProvider",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -566,10 +440,10 @@
     "@value" : "Data Provider"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Role"
+    "@id" : "https://purl.org/ndsa#Role"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataQualityClause",
+  "@id" : "https://purl.org/ndsa#DataQualityClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -580,10 +454,10 @@
     "@value" : "Data Quality Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataSharingAgreement",
+  "@id" : "https://purl.org/ndsa#DataSharingAgreement",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -595,14 +469,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "_:genid3"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/Agreement"
-  }, {
-    "@id" : "https://w3id.org/dpv#NegotiatedContract"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataSharingOffer",
+  "@id" : "https://purl.org/ndsa#DataSharingOffer",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -616,12 +485,9 @@
     "@id" : "_:genid4"
   }, {
     "@id" : "_:genid5"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/Offer"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataSpaceGovernanceFramework",
+  "@id" : "https://purl.org/ndsa#DataSpaceGovernanceFramework",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -632,10 +498,10 @@
     "@value" : "Data Space Governance Framework"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceFramework"
+    "@id" : "https://purl.org/ndsa#GovernanceFramework"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DataTransferClause",
+  "@id" : "https://purl.org/ndsa#DataTransferClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -646,16 +512,16 @@
     "@value" : "Data Transfer Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Deadline",
+  "@id" : "https://purl.org/ndsa#Deadline",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationCondition"
+    "@id" : "https://purl.org/ndsa#TerminationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#DeonticModality",
+  "@id" : "https://purl.org/ndsa#DeonticModality",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -666,7 +532,7 @@
     "@value" : "Deontic Modality"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#FinancialClause",
+  "@id" : "https://purl.org/ndsa#FinancialClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -677,10 +543,10 @@
     "@value" : "Financial Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#GDPR",
+  "@id" : "https://purl.org/ndsa#GDPR",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -691,10 +557,10 @@
     "@value" : "General Data Protection Regulation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#GovernanceFramework",
+  "@id" : "https://purl.org/ndsa#GovernanceFramework",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -705,7 +571,7 @@
     "@value" : "Governance Framework"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#GovernanceRule",
+  "@id" : "https://purl.org/ndsa#GovernanceRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -716,7 +582,21 @@
     "@value" : "Governance Rule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#IPLaw",
+  "@id" : "https://purl.org/ndsa#IPClause",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A clause that specifies the requirements and conditions related to intellectual property."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "IP Clause"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://purl.org/ndsa#Clause"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#IPLaw",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -727,10 +607,16 @@
     "@value" : "Intellectual Property Law"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Issue",
+  "@id" : "https://purl.org/ndsa#IndifferentPreference",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#Issue",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -739,15 +625,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Issue"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid6"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/LeftOperand"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#IssuePreference",
+  "@id" : "https://purl.org/ndsa#IssuePreference",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -758,16 +638,16 @@
     "@value" : "Issue Preference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Prefrence"
+    "@id" : "https://purl.org/ndsa#Prefrence"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Justify",
+  "@id" : "https://purl.org/ndsa#Justify",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#LegalRule",
+  "@id" : "https://purl.org/ndsa#LegalRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -778,10 +658,10 @@
     "@value" : "Legal Rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#LegalSource",
+  "@id" : "https://purl.org/ndsa#LegalSource",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -791,13 +671,11 @@
     "@language" : "en",
     "@value" : "Legal Source"
   } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://data.europa.eu/eli/ontology#LegalResource"
-  }, {
-    "@id" : "http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Message",
+  "@id" : "https://purl.org/ndsa#Message",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -808,7 +686,7 @@
     "@value" : "Message"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationAction",
+  "@id" : "https://purl.org/ndsa#NegotiationAction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -819,7 +697,7 @@
     "@value" : "Negotiation Action"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationOutcome",
+  "@id" : "https://purl.org/ndsa#NegotiationOutcome",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -830,7 +708,7 @@
     "@value" : "Negotiation Outcome"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationProcess",
+  "@id" : "https://purl.org/ndsa#NegotiationProcess",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -841,10 +719,10 @@
     "@value" : "Negotiation Process"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid7"
+    "@id" : "_:genid6"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationProfile",
+  "@id" : "https://purl.org/ndsa#NegotiationProfile",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -855,7 +733,7 @@
     "@value" : "Negotiation Profile"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationProtocol",
+  "@id" : "https://purl.org/ndsa#NegotiationProtocol",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -866,7 +744,7 @@
     "@value" : "Negotiation Protocol"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationRound",
+  "@id" : "https://purl.org/ndsa#NegotiationRound",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -877,7 +755,7 @@
     "@value" : "Negotiation Round"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationRule",
+  "@id" : "https://purl.org/ndsa#NegotiationRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -888,7 +766,7 @@
     "@value" : "Negotiation Rule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#NegotiationStatus",
+  "@id" : "https://purl.org/ndsa#NegotiationStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -899,22 +777,19 @@
     "@value" : "Negotiation Status"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Obligation",
+  "@id" : "https://purl.org/ndsa#Obligation",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#DeonticModality"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/Duty"
+    "@id" : "https://purl.org/ndsa#DeonticModality"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Ongoing",
+  "@id" : "https://purl.org/ndsa#Ongoing",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationStatus"
+    "@id" : "https://purl.org/ndsa#NegotiationStatus"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#OrdinalPreference",
+  "@id" : "https://purl.org/ndsa#OrdinalPreference",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -925,10 +800,10 @@
     "@value" : "Ordinal Preference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#ValuePreference"
+    "@id" : "https://purl.org/ndsa#ValuePreference"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Party",
+  "@id" : "https://purl.org/ndsa#Party",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -938,20 +813,17 @@
     "@language" : "en",
     "@value" : "Party"
   } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/idsa/core/Participant"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Permission",
+  "@id" : "https://purl.org/ndsa#Permission",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#DeonticModality"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/Permission"
+    "@id" : "https://purl.org/ndsa#DeonticModality"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#PreferenceRelation",
+  "@id" : "https://purl.org/ndsa#PreferenceRelation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -962,7 +834,7 @@
     "@value" : "Preference Relation"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Prefrence",
+  "@id" : "https://purl.org/ndsa#Prefrence",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -973,7 +845,7 @@
     "@value" : "Preference"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ProcessingClause",
+  "@id" : "https://purl.org/ndsa#ProcessingClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -984,25 +856,22 @@
     "@value" : "Processing Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Prohibition",
+  "@id" : "https://purl.org/ndsa#Prohibition",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#DeonticModality"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/Prohibition"
+    "@id" : "https://purl.org/ndsa#DeonticModality"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Propose",
+  "@id" : "https://purl.org/ndsa#Propose",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ProvenanceClause",
+  "@id" : "https://purl.org/ndsa#ProvenanceClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1013,10 +882,10 @@
     "@value" : "Provenance Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Provision",
+  "@id" : "https://purl.org/ndsa#Provision",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1027,23 +896,18 @@
     "@value" : "Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "_:genid7"
+  }, {
     "@id" : "_:genid8"
-  }, {
-    "@id" : "_:genid9"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://docs.oasis-open.org/legalruleml/ns/v1.0/metamodel#PrescriptiveStatement"
-  }, {
-    "@id" : "http://www.w3.org/ns/odrl/2/Rule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Reject",
+  "@id" : "https://purl.org/ndsa#Reject",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ReportingClause",
+  "@id" : "https://purl.org/ndsa#ReportingClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1054,10 +918,10 @@
     "@value" : "Reporting Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Restriction",
+  "@id" : "https://purl.org/ndsa#Restriction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1068,7 +932,7 @@
     "@value" : "Restriction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Role",
+  "@id" : "https://purl.org/ndsa#Role",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1079,13 +943,13 @@
     "@value" : "Role"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#RoundLimit",
+  "@id" : "https://purl.org/ndsa#RoundLimit",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationCondition"
+    "@id" : "https://purl.org/ndsa#TerminationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#SectorialLaw",
+  "@id" : "https://purl.org/ndsa#SectorialLaw",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1096,10 +960,10 @@
     "@value" : "Sectorial Law"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#SecurityClause",
+  "@id" : "https://purl.org/ndsa#SecurityClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1110,10 +974,10 @@
     "@value" : "Security Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ServiceClause",
+  "@id" : "https://purl.org/ndsa#ServiceClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1124,10 +988,10 @@
     "@value" : "Service Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#SharingAndThirdPartyClause",
+  "@id" : "https://purl.org/ndsa#SharingAndThirdPartyClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1138,10 +1002,10 @@
     "@value" : "Sharing and Third Party Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Signature",
+  "@id" : "https://purl.org/ndsa#Signature",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1152,7 +1016,7 @@
     "@value" : "Signature"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#SpatialRestriction",
+  "@id" : "https://purl.org/ndsa#SpatialRestriction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1163,10 +1027,10 @@
     "@value" : "Spatial Restriction"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Restriction"
+    "@id" : "https://purl.org/ndsa#Restriction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#StateOfTheWorld",
+  "@id" : "https://purl.org/ndsa#StateOfTheWorld",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1177,13 +1041,19 @@
     "@value" : "State of the World"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Suspended",
+  "@id" : "https://purl.org/ndsa#StrictPreference",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationStatus"
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#TechnicalRestriction",
+  "@id" : "https://purl.org/ndsa#Suspended",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.org/ndsa#NegotiationStatus"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#TechnicalRestriction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1194,10 +1064,10 @@
     "@value" : "Technical Restriction"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Restriction"
+    "@id" : "https://purl.org/ndsa#Restriction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#TechnicalRule",
+  "@id" : "https://purl.org/ndsa#TechnicalRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1208,10 +1078,10 @@
     "@value" : "Technical Rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#TemporalRestriction",
+  "@id" : "https://purl.org/ndsa#TemporalRestriction",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1222,10 +1092,10 @@
     "@value" : "Temporal Restriction"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Restriction"
+    "@id" : "https://purl.org/ndsa#Restriction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Term",
+  "@id" : "https://purl.org/ndsa#Term",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1236,22 +1106,22 @@
     "@value" : "Term"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid10"
+    "@id" : "_:genid9"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Terminate",
+  "@id" : "https://purl.org/ndsa#Terminate",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Terminated",
+  "@id" : "https://purl.org/ndsa#Terminated",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationStatus"
+    "@id" : "https://purl.org/ndsa#NegotiationStatus"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#TerminationCondition",
+  "@id" : "https://purl.org/ndsa#TerminationCondition",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1262,7 +1132,7 @@
     "@value" : "Termination Condition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#TerminationRule",
+  "@id" : "https://purl.org/ndsa#TerminationRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1273,10 +1143,10 @@
     "@value" : "Termination Rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRule"
+    "@id" : "https://purl.org/ndsa#NegotiationRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ThirdParty",
+  "@id" : "https://purl.org/ndsa#ThirdParty",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1287,10 +1157,10 @@
     "@value" : "Third Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Role"
+    "@id" : "https://purl.org/ndsa#Role"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#UseClause",
+  "@id" : "https://purl.org/ndsa#UseClause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1301,10 +1171,10 @@
     "@value" : "Use Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Value",
+  "@id" : "https://purl.org/ndsa#Value",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1315,15 +1185,12 @@
     "@value" : "Value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "_:genid11"
+    "@id" : "_:genid10"
   }, {
-    "@id" : "_:genid12"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/RightOperand"
+    "@id" : "_:genid11"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#ValuePreference",
+  "@id" : "https://purl.org/ndsa#ValuePreference",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -1334,163 +1201,171 @@
     "@value" : "Value Preference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/ndsa#Prefrence"
+    "@id" : "https://purl.org/ndsa#Prefrence"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#Violation",
+  "@id" : "https://purl.org/ndsa#Violation",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationCondition"
+    "@id" : "https://purl.org/ndsa#TerminationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#challenges",
+  "@id" : "https://purl.org/ndsa#WeakPreference",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#challenges",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Argument"
+    "@id" : "https://purl.org/ndsa#Argument"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "challenges"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   }, {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   }, {
-    "@id" : "https://w3id.org/ndsa#Term"
+    "@id" : "https://purl.org/ndsa#Term"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#complements",
+  "@id" : "https://purl.org/ndsa#complements",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The complements property is used to indicate two provisions work together to govern a contractual aspect."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "complements"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#concernsIssue",
+  "@id" : "https://purl.org/ndsa#concernsIssue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The concernsIssue property is used to indicate the issue that is concerned by an issue preference."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#IssuePreference"
+    "@id" : "https://purl.org/ndsa#IssuePreference"
+  }, {
+    "@id" : "https://purl.org/ndsa#ValuePreference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "concerns issue"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#Issue"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#dependsOn",
+  "@id" : "https://purl.org/ndsa#dependsOn",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The dependsOn property is used to indicate that one provision depends on another provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "depends on"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#exchangedIn",
+  "@id" : "https://purl.org/ndsa#exchangedIn",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The exchangedIn property is used to indicate the negotiation round in which a data sharing offer is exchanged."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "exchanged in"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRound"
+    "@id" : "https://purl.org/ndsa#NegotiationRound"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#expresses",
+  "@id" : "https://purl.org/ndsa#expresses",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The expresses property is used to indicate the deontic modality that is expressed by a provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "expresses"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DeonticModality"
+    "@id" : "https://purl.org/ndsa#DeonticModality"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasAcceptableValue",
+  "@id" : "https://purl.org/ndsa#hasAcceptableValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasAcceptableValue property is used to indicate the values that are considered acceptable for a particular issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#AcceptableValueSet"
+    "@id" : "https://purl.org/ndsa#AcceptableValueSet"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has acceptable value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasAction",
+  "@id" : "https://purl.org/ndsa#hasAction",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasAction property is used to indicate the negotiation actions that are part of a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has action"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasContent",
+  "@id" : "https://purl.org/ndsa#hasContent",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasContent property is used to indicate the content of a message."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1500,16 +1375,16 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasCreationDate",
+  "@id" : "https://purl.org/ndsa#hasCreationDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   }, {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1519,14 +1394,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasDate",
+  "@id" : "https://purl.org/ndsa#hasDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasDate property is used to indicate the date when a signature was created."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Signature"
+    "@id" : "https://purl.org/ndsa#Signature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1536,14 +1411,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasEffectiveDate",
+  "@id" : "https://purl.org/ndsa#hasEffectiveDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasEffectiveDate property is used to indicate the date when a data sharing agreement becomes effective."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1553,14 +1428,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasExpression",
+  "@id" : "https://purl.org/ndsa#hasExpression",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The hasExpression property is used to indicate the expression associated with an activation condition."
+    "@value" : "The hasExpression property is used to indicate the logical expression associated with an activation condition."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#ActivationCondition"
+    "@id" : "https://purl.org/ndsa#ActivationCondition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1570,65 +1445,76 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasFirstValue",
+  "@id" : "https://purl.org/ndsa#hasFirstValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasFirstValue property is used to indicate the first value that is concerned by a preference relation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#PreferenceRelation"
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has first value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasGovernanceRule",
+  "@id" : "https://purl.org/ndsa#hasGovernanceRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasGovernanceRule property is used to indicate the governance rules that are part of a governance framework."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceFramework"
+    "@id" : "https://purl.org/ndsa#GovernanceFramework"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has governance rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasIssue",
+  "@id" : "https://purl.org/ndsa#hasId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
+  }, {
+    "@id" : "https://purl.org/ndsa#NegotiationRound"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#int"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#hasIssue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasIssue property is used to indicate the issue that is concerned by a term."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Term"
+    "@id" : "https://purl.org/ndsa#Term"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has issue"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#Issue"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasName",
+  "@id" : "https://purl.org/ndsa#hasName",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasName property is used to indicate the name of an issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#Issue"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1638,14 +1524,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasNegotiability",
+  "@id" : "https://purl.org/ndsa#hasNegotiability",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasNegotiability property is used to indicate whether an issue is negotiable or not."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#IssuePreference"
+    "@id" : "https://purl.org/ndsa#IssuePreference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1655,65 +1541,65 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasNegotiationProfile",
+  "@id" : "https://purl.org/ndsa#hasNegotiationProfile",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasNegotiationProfile property is used to indicate the negotiation profile that is associated with a party."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has negotiation profile"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProfile"
+    "@id" : "https://purl.org/ndsa#NegotiationProfile"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasNegotiationRound",
+  "@id" : "https://purl.org/ndsa#hasNegotiationRound",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasNegotiationRound property is used to indicate the negotiation rounds that are part of a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has negotiation round"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRound"
+    "@id" : "https://purl.org/ndsa#NegotiationRound"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasNegotiationRule",
+  "@id" : "https://purl.org/ndsa#hasNegotiationRule",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasNegotiationRule property is used to indicate the negotiation rules that are part of a negotiation protocol."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProtocol"
+    "@id" : "https://purl.org/ndsa#NegotiationProtocol"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has negotiation rule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRule"
+    "@id" : "https://purl.org/ndsa#NegotiationRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasNumericalValue",
+  "@id" : "https://purl.org/ndsa#hasNumericalValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasNumericalValue property is used to indicate the numerical value associated to a value of an issue ."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1723,201 +1609,227 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasOutcome",
+  "@id" : "https://purl.org/ndsa#hasOutcome",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasOutcome property is used to indicate the negotiation outcome ."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has outcome"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationOutcome"
+    "@id" : "https://purl.org/ndsa#NegotiationOutcome"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasParticipant",
+  "@id" : "https://purl.org/ndsa#hasParticipant",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasParticipant property is used to indicate the parties that are participating in a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has participant"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasPreferenceRelation",
+  "@id" : "https://purl.org/ndsa#hasPossibleValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#Issue"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Value"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#hasPreference",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The hasPreference property is used to indicate the preferences that are part of a negotiation profile."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#NegotiationProfile"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has preference"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Prefrence"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#hasPreferenceRelation",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasPreferenceRelation property is used to indicate the preference relations that are part of an ordinal preference."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#OrdinalPreference"
+    "@id" : "https://purl.org/ndsa#OrdinalPreference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has preference relation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#PreferenceRelation"
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasPrefrences",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The hasPreferences property is used to indicate the preferences that are part of a negotiation profile."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProfile"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "has preferences"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Prefrence"
-  } ]
-}, {
-  "@id" : "https://w3id.org/ndsa#hasProtocol",
+  "@id" : "https://purl.org/ndsa#hasProtocol",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasProtocol property is used to indicate the negotiation protocol that governs a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has protocol"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProtocol"
+    "@id" : "https://purl.org/ndsa#NegotiationProtocol"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasProvider",
+  "@id" : "https://purl.org/ndsa#hasProvider",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasProvider property is used to indicate the data provider that provides a data product."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataProduct"
+    "@id" : "https://purl.org/ndsa#DataProduct"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has provider"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataProvider"
+    "@id" : "https://purl.org/ndsa#DataProvider"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasProvision",
+  "@id" : "https://purl.org/ndsa#hasProvision",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasProvision property is used to indicate the provisions that are part of a clause."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasSignature",
+  "@id" : "https://purl.org/ndsa#hasRole",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The hasRole property is used to indicate the role that a party plays during the negotiation process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#Party"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has role"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Role"
+  } ]
+}, {
+  "@id" : "https://purl.org/ndsa#hasSignature",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasSignature property is used to indicate the signature on a data sharing agreement."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has signature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Signature"
+    "@id" : "https://purl.org/ndsa#Signature"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasStatus",
+  "@id" : "https://purl.org/ndsa#hasStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasStatus property is used to indicate the status of a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has status"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationStatus"
+    "@id" : "https://purl.org/ndsa#NegotiationStatus"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTerm",
+  "@id" : "https://purl.org/ndsa#hasTerm",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTerm property is used to indicate the terms that are part of a provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has term"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Term"
+    "@id" : "https://purl.org/ndsa#Term"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTerminationCondition",
+  "@id" : "https://purl.org/ndsa#hasTerminationCondition",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTerminationCondition property is used to indicate the termination conditions that are part of a termination rule."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationRule"
+    "@id" : "https://purl.org/ndsa#TerminationRule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has termination condition"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#TerminationCondition"
+    "@id" : "https://purl.org/ndsa#TerminationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTerminationDate",
+  "@id" : "https://purl.org/ndsa#hasTerminationDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTerminationDate property is used to indicate the date when a data sharing agreement terminates."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1927,16 +1839,18 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasText",
+  "@id" : "https://purl.org/ndsa#hasText",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasText property is used to indicate the text of a clause or provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Clause"
+    "@id" : "https://purl.org/ndsa#Clause"
   }, {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
+  }, {
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1946,14 +1860,14 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTextualValue",
+  "@id" : "https://purl.org/ndsa#hasTextualValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTextualValue property is used to indicate the textual value associated with a value of an issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1966,14 +1880,14 @@
     "@id" : "http://www.w3.org/2002/07/owl#topDataProperty"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTimeValue",
+  "@id" : "https://purl.org/ndsa#hasTimeValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTimeValue property is used to indicate the time value associated with a value of an issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1983,16 +1897,16 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasTimestamp",
+  "@id" : "https://purl.org/ndsa#hasTimestamp",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   }, {
-    "@id" : "https://w3id.org/ndsa#NegotiationRound"
+    "@id" : "https://purl.org/ndsa#NegotiationRound"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2002,7 +1916,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasUtility",
+  "@id" : "https://purl.org/ndsa#hasUtility",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -2016,31 +1930,31 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasValue",
+  "@id" : "https://purl.org/ndsa#hasValue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasValue property is used to indicate the value that is associated with an issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#Term"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "has value"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Value"
+    "@id" : "https://purl.org/ndsa#Value"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#hasWeight",
+  "@id" : "https://purl.org/ndsa#hasWeight",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The hasWeight property is used to indicate the weight preference associated to a specific issue."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#IssuePreference"
+    "@id" : "https://purl.org/ndsa#IssuePreference"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2050,404 +1964,492 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#float"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isBasedOn",
+  "@id" : "https://purl.org/ndsa#isBasedOn",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isBasedOn property is used to indicate the legal source that a legal rule is based on."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalRule"
+    "@id" : "https://purl.org/ndsa#LegalRule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is based on"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#LegalSource"
+    "@id" : "https://purl.org/ndsa#LegalSource"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isConstrainedBy",
+  "@id" : "https://purl.org/ndsa#isConstrainedBy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isConstrainedBy property is used to indicate the governance rule that constrains a negotiation rule."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRule"
+    "@id" : "https://purl.org/ndsa#NegotiationRule"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is constrained by"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isException",
+  "@id" : "https://purl.org/ndsa#isException",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isException property is used to indicate that one provision is an exception to another provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is exception"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isGoverned",
+  "@id" : "https://purl.org/ndsa#isGoverned",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isGoverned property is used to indicate the governance framework that governs a negotiation process."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationProcess"
+    "@id" : "https://purl.org/ndsa#NegotiationProcess"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is governed"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceFramework"
+    "@id" : "https://purl.org/ndsa#GovernanceFramework"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isReceiver",
+  "@id" : "https://purl.org/ndsa#isReceiver",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isReceiver property is used to indicate the party that receives a message."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is receiver"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#isSender",
+  "@id" : "https://purl.org/ndsa#isSender",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The isSender property is used to indicate the party that sends a message."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "is sender"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Message"
+    "@id" : "https://purl.org/ndsa#Message"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#leadsTo",
+  "@id" : "https://purl.org/ndsa#leadsTo",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The leadsTo property is used to indicate that a data sharing offer leads to a data sharing agreement, when negotiation has positive outcome."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "leads to"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#negotiateOver",
+  "@id" : "https://purl.org/ndsa#negotiateOver",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The negotiateOver property is used to indicate the data product that is the object of the negotiation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "negotiate over"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataProduct"
+    "@id" : "https://purl.org/ndsa#DataProduct"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#partiallyAlignement",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "It indicates that there is a partial semantic corresponding between ontology entities without implying equivalence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Partially Alignement"
-  } ],
-  "https://w3id.org/ndsa#partiallyAlignement" : [ {
-    "@id" : "http://www.w3.org/ns/odrl/2/LeftOperand"
-  } ]
-}, {
-  "@id" : "https://w3id.org/ndsa#performedBy",
+  "@id" : "https://purl.org/ndsa#performedBy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The performedBy property is used to indicate the party that performs a negotiation action."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "performed by"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#precedes",
+  "@id" : "https://purl.org/ndsa#precedes",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The precedes property is used to indicate that one provision precedes another provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "precedes"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#proposes",
+  "@id" : "https://purl.org/ndsa#proposes",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The proposes property is used to indicate the negotiation rule that is proposed by a party."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "proposes"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationRule"
+    "@id" : "https://purl.org/ndsa#NegotiationRule"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#receives",
+  "@id" : "https://purl.org/ndsa#receives",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The receives property is used to indicate the data sharing offer that is received by a party."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "receives"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#responsesTo",
+  "@id" : "https://purl.org/ndsa#responsesTo",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "responses to"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#restricts",
+  "@id" : "https://purl.org/ndsa#restricts",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The restricts property is used to indicate that one provision restricts another provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "restricts"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#resultsIn",
+  "@id" : "https://purl.org/ndsa#resultsIn",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The resultsIn property is used to indicate the data sharing agreement that results from a negotiation outcome."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationOutcome"
+    "@id" : "https://purl.org/ndsa#NegotiationOutcome"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "results in"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingAgreement"
+    "@id" : "https://purl.org/ndsa#DataSharingAgreement"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#satisfies",
+  "@id" : "https://purl.org/ndsa#satisfies",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The satisfies property is used to indicate the activation condition that is satisfied by a state of the world."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#StateOfTheWorld"
+    "@id" : "https://purl.org/ndsa#StateOfTheWorld"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "satisfies"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#ActivationCondition"
+    "@id" : "https://purl.org/ndsa#ActivationCondition"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#sends",
+  "@id" : "https://purl.org/ndsa#sends",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The sends property is used to indicate the data sharing offer that is sent by a party."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "sends"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#signedBy",
+  "@id" : "https://purl.org/ndsa#signedBy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The signedBy property is used to indicate the party that signed a signature."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Signature"
+    "@id" : "https://purl.org/ndsa#Signature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "signed by"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Party"
+    "@id" : "https://purl.org/ndsa#Party"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#specifies",
+  "@id" : "https://purl.org/ndsa#specifies",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The specifies property is used to indicate that one provision provides more granular description of what is mentioned in an another provision ."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "specifies"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#subjectOf",
+  "@id" : "https://purl.org/ndsa#subjectOf",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The subjectOf property is used to indicate the restriction that the issue relates to."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Issue"
+    "@id" : "https://purl.org/ndsa#Issue"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "subject of"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#Restriction"
+    "@id" : "https://purl.org/ndsa#Restriction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#supports",
+  "@id" : "https://purl.org/ndsa#supports",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Argument"
+    "@id" : "https://purl.org/ndsa#Argument"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "supports"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#DataSharingOffer"
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
   }, {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   }, {
-    "@id" : "https://w3id.org/ndsa#Term"
+    "@id" : "https://purl.org/ndsa#Term"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#terminate",
+  "@id" : "https://purl.org/ndsa#terminate",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://w3id.org/ndsa#NegotiationAction"
+    "@id" : "https://purl.org/ndsa#NegotiationAction"
   } ]
 }, {
-  "@id" : "https://w3id.org/ndsa#triggerdBy",
+  "@id" : "https://purl.org/ndsa#triggeredBy",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The triggeredBy property is used to indicate the governance rule that triggers a provision."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ndsa#Provision"
+    "@id" : "https://purl.org/ndsa#Provision"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "triggered by"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/ndsa#GovernanceRule"
+    "@id" : "https://purl.org/ndsa#GovernanceRule"
   } ]
+}, {
+  "@id" : "https://w3id.org/AccesClause",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A clause that specifies that concern all the aspects related to the access to data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Access Clause"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://purl.org/ndsa#Clause"
+  } ]
+}, {
+  "@id" : "https://w3id.org/addresses",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The addresses property is used to indicate the party that is addressed by a provision."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#Provision"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "addresses"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Party"
+  } ]
+}, {
+  "@id" : "https://w3id.org/concernsValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The concernsValue property is used to indicate the value that is concerned by a value preference."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#ValuePreference"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "concerns value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Value"
+  } ]
+}, {
+  "@id" : "https://w3id.org/hasActivationCondition",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#Provision"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has activation condition"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#ActivationCondition"
+  } ]
+}, {
+  "@id" : "https://w3id.org/hasClause",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The hasClause property is used to indicate the clause that is part of a data sharing offer."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#DataSharingOffer"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has clause"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Clause"
+  } ]
+}, {
+  "@id" : "https://w3id.org/hasSecondValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://purl.org/ndsa#PreferenceRelation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has second value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://purl.org/ndsa#Value"
+  } ]
+}, {
+  "@id" : "https://w3id.org/idsa/core/Participant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
 } ]

@@ -1,0 +1,13 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ8: What are the provisions that are triggered by legal rule
+
+SELECT DISTINCT ?provision ?legalRule
+WHERE {
+    ?provision a ndsa:Provision.
+    ?legalRule a ndsa:LegalRule .
+    ?provision ndsa:triggeredBy ?legalRule .
+
+    
+                       
+}

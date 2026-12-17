@@ -1,0 +1,720 @@
+@prefix ndsa: <https://purl.org/ndsa#> .
+@prefix ex: <https://example.org/usecase#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+## State of the world and governance framework
+
+ex:UseCaseStateOfTheWorld a ndsa:StateOfTheWorld ;  ;
+    ndsa:satisfies
+        ex:ConsumerComplianceSatisfied,
+        ex:ResearchTeamMembersApproved,
+        ex:SecurityAndConfidentialityMeasuresImplemented,
+        ex:SecureStorageInfrastructureAvailable,
+        ex:UniversityStorageInfrastructureApproved .
+
+ex:ConsumerComplianceSatisfied a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Each research team member have to agree and  to confirm compliance with the agreement conditions.".
+
+ex:ResearchTeamMembersApproved a ndsa:ActivationCondition ;
+    ndsa:hasExpression "The research team members have to be identified and approved by the provider." .
+
+ex:SecurityAndConfidentialityMeasuresImplemented a ndsa:ActivationCondition ;
+    ndsa:hasExpression "The required security and confidentiality measures have to be implemented." .
+
+ex:SecureStorageInfrastructureAvailable a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Secure storage infrastructure has to be available at the university.".
+
+ex:UniversityStorageInfrastructureApproved a ndsa:ActivationCondition ;
+    ndsa:hasExpression "The university storage infrastructure has to be approved by the data provider.".
+
+ex:UseCaseGovernanceFramework a ndsa:GovernanceFramework ;
+    ndsa:hasGovernanceRule
+        ex:MemberAccessApprovalRule,
+        ex:StorageInfrastructureApprovalRule,
+        ex:EthicalApprovalRevocationRule .
+
+ex:MemberAccessApprovalRule a ndsa:BussinessRule; ;
+    ndsa:hasText "The member access has to be approved." .
+
+ex:StorageInfrastructureApprovalRule a ndsa:TechnicalRule ;
+    ndsa:hasText "The storage infrastructure has to be approved." .
+
+
+ex:EthicalApprovalRevocationRule a ndsa:LegalRule ;
+    ndsa:hasText "Data access suspension upon ethical approval revocation.".
+
+
+
+
+## Negotiation Profiles for Data Provider and Data Consumer
+ex:BiomedicalInstitute a ndsa:Party, ndsa:DataProvider; 
+    rdfs:label "Biomedical Institute" ;
+    ndsa:hasNegotiationProfile ex:DataProviderNegotiationProfile .
+
+ex:ResearchLab a ndsa:Party, ndsa:DataConsumer;
+    rdfs:label "Research Lab" ;
+    ndsa:hasNegotiationProfile ex:DataConsumerNegotiationProfile .
+
+ex:BiomedicalInstitute ndsa:hasRole ex:BiomedicalInstituteProviderRole .
+ex:BiomedicalInstituteProviderRole a ndsa:DataProvider .
+
+ex:ResearchLab ndsa:hasRole ex:ResearchLabConsumerRole .
+ex:ResearchLabConsumerRole a ndsa:DataConsumer .
+
+
+ex:DataProviderNegotiationProfile a ndsa:NegotiationProfile .
+ex:DataConsumerNegotiationProfile a ndsa:NegotiationProfile .
+
+ex:DataProviderNegotiationProfile ndsa:hasPreference ex:DataProviderPreference .
+ex:DataConsumerNegotiationProfile ndsa:hasPreference ex:DataConsumerPreference .
+
+
+
+## Issues 
+ex:PurposeOfUse a ndsa:Issue;
+    ndsa:hasName "Purpose of Use";
+    ndsa:hasPossibleValue ex:Research, ex:Commercial .
+
+ex:DataSale a ndsa:Issue;
+    ndsa:hasName "Data Sale";
+    ndsa:hasPossibleValue ex:Yes, ex:No .
+
+ex:ConfidentialityMeasurement a ndsa:Issue;
+    ndsa:hasName "Confidentiality Measurement";
+    ndsa:hasPossibleValue ex:Yes, ex:No .
+
+
+ex:AccessDuration a ndsa:Issue; 
+    ndsa:hasName "Access Duration";
+    ndsa:hasPossibleValue ex:12Months, ex:18Months, ex:24Months, ex:36Months .
+ex:StorageLocation a ndsa:Issue;
+    ndsa:hasName "Storage Location";
+    ndsa:hasPossibleValue ex:StorageUniversity, ex:StorageProvider .
+
+ex:Reporting a ndsa:Issue;
+    ndsa:hasName "Reporting";
+    ndsa:hasPossibleValue ex:Reporting1, ex:Reporting3, ex:Reporting6 .
+
+ex:Price a ndsa:Issue;
+    ndsa:hasName "Price";
+    ndsa:hasPossibleValue ex:350Price, ex:400Price, ex:500Price, ex:700Price .
+
+## Values
+
+ex:Yes a ndsa:Value;
+    ndsa:TextValue "Yes" .
+
+ex:No a ndsa:Value;
+    ndsa:TextValue "No" .
+
+ex:Research a ndsa:Value;
+    ndsa:TextValue "Research" .
+
+ex:Commercial a ndsa:Value;
+    ndsa:TextValue "Commercial" .
+
+ex:12Months a ndsa:Value;
+    ndsa:NumericValue "12"^^xsd:float ;
+    ndsa:TextValue "12 Months" .
+
+ex:18Months a ndsa:Value;
+    ndsa:NumericValue "18"^^xsd:float ;
+    ndsa:TextValue "18 Months" .
+
+ex:24Months a ndsa:Value;
+    ndsa:NumericValue "24"^^xsd:float ;
+    ndsa:TextValue "24 Months" .
+
+ex:36Months a ndsa:Value;
+    ndsa:NumericValue "36"^^xsd:float ;
+    ndsa:TextValue "36 Months" .
+
+ex:350Price a ndsa:Value;
+    ndsa:NumericValue "350"^^xsd:float ;
+    ndsa:TextValue "350" .
+
+
+ex:400Price a ndsa:Value;
+    ndsa:NumericValue "400"^^xsd:float ;
+    ndsa:TextValue "400" .
+
+ex:500Price a ndsa:Value;
+    ndsa:NumericValue "500"^^xsd:float ;
+    ndsa:TextValue "500" .
+
+ex:700Price a ndsa:Value;
+    ndsa:NumericValue "700"^^xsd:float ;
+    ndsa:TextValue "700" .
+
+
+ex:StorageUniversity a ndsa:Value;
+    ndsa:TextValue "University" .
+ex:StorageProvider a ndsa:Value;
+    ndsa:TextValue "Provider " .
+
+ex:Reporting1 a ndsa:Value;
+    ndsa:TextValue "Reporting every month" .
+
+ex:Reporting3 a ndsa:Value;
+    ndsa:TextValue "Reporting every quarter" .
+
+ex:Reporting6 a ndsa:Value;
+    ndsa:TextValue "Reporting every six months" .
+
+
+
+
+## Negotiability 
+
+ex:AccessDurationNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasNegotiability true .
+
+ex:DataSaleNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:DataSale;
+    ndsa:hasNegotiability false .
+
+ex:ConfidentialityMeasurementNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:ConfidentialityMeasurement;
+    ndsa:hasNegotiability false .
+
+ex:PriceNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasNegotiability true .
+
+ex:StorageLocationNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasNegotiability true .
+
+ex:ReportingNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasNegotiability true .
+
+ex:PurposeOfUseNegotiability a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:PurposeOfUse;
+    ndsa:hasNegotiability false .
+
+
+## Acceptable values 
+
+ex:ProviderDurationAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasAcceptableValue ex:12Months, ex:18Months .
+
+ex:ConsumerDurationAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasAcceptableValue ex:18Months, ex:24Months, ex:36Months .
+
+ex:ProviderPriceAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasAcceptableValue  ex:500Price, ex:700Price .
+
+ex:ConsumerPriceAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasAcceptableValue ex:350Price, ex:400Price, ex:500Price .
+
+ex:ProviderStorageLocationAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasAcceptableValue ex:StorageUniversity, ex:StorageProvider .
+
+ex:ConsumerStorageLocationAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasAcceptableValue ex:StorageUniversity .
+
+ex:ProviderReportingAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasAcceptableValue ex:Reporting1, ex:Reporting3 .
+
+ex:ConsumerReportingAcceptable a ndsa:AcceptableValueSet;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasAcceptableValue ex:Reporting3, ex:Reporting6 .
+
+
+ex:ProviderDurationOrdinal a ndsa:OrdinalPreference;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasPreferenceRelation ex:12MonthsBefore18Months .
+
+ex:12MonthsBefore18Months a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:12Months;
+    ndsa:hasSecondValue ex:18Months .
+
+ex:ProviderPriceOrdinal a ndsa:OrdinalPreference ;
+    ndsa:concernsIssue ex:Price ;
+    ndsa:hasPreferenceRelation ex:Price700Over500 .
+
+ex:Price700Over500 a ndsa:PreferenceRelation ;
+    ndsa:hasFirstValue ex:700Price;
+    ndsa:hasSecondValue ex:500Price .
+
+# Storage location
+ex:ProviderStorageOrdinal a ndsa:OrdinalPreference ;
+    ndsa:concernsIssue ex:StorageLocation ;
+    ndsa:hasPreferenceRelation ex:ProviderStorageOverUniversity .
+
+ex:ProviderStorageOverUniversity a ndsa:PreferenceRelation ;
+    ndsa:hasFirstValue ex:StorageProvider ;
+    ndsa:hasSecondValue ex:StorageUniversity .
+
+# Reporting
+ex:ProviderReportingOrdinal a ndsa:OrdinalPreference ;
+    ndsa:concernsIssue ex:Reporting ;
+    ndsa:hasPreferenceRelation ex:ProviderReport1Over3 .
+
+ex:ProviderReport1Over3 a ndsa:PreferenceRelation ;
+    ndsa:hasFirstValue ex:Reporting1 ;
+    ndsa:hasSecondValue ex:Reporting3 .
+
+
+## Consumer Ordinal Preferences
+
+# Duration
+
+ex:ConsumerDurationOrdinal a ndsa:OrdinalPreference;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasPreferenceRelation ex:36MonthsBefore24Months,
+                               ex:24MonthsBefore18Months .
+
+ex:36MonthsBefore24Months a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:36Months;
+    ndsa:hasSecondValue ex:24Months .
+
+ex:24MonthsBefore18Months a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:24Months;
+    ndsa:hasSecondValue ex:18Months .
+
+
+# Price
+
+ex:ConsumerPriceOrdinal a ndsa:OrdinalPreference;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasPreferenceRelation ex:Price350Over400,
+                               ex:Price400Over500 .
+
+ex:Price350Over400 a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:350Price;
+    ndsa:hasSecondValue ex:400Price .
+
+ex:Price400Over500 a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:400Price;
+    ndsa:hasSecondValue ex:500Price .
+
+
+# Storage location
+
+ex:ConsumerStorageOrdinal a ndsa:OrdinalPreference;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasPreferenceRelation ex:ConsumerUniversityOverProvider .
+
+ex:ConsumerUniversityOverProvider a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:StorageUniversity;
+    ndsa:hasSecondValue ex:StorageProvider .
+
+
+# Reporting
+
+ex:ConsumerReportingOrdinal a ndsa:OrdinalPreference;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasPreferenceRelation ex:ConsumerReport6Over3 .
+
+ex:ConsumerReport6Over3 a ndsa:PreferenceRelation;
+    ndsa:hasFirstValue ex:Reporting6;
+    ndsa:hasSecondValue ex:Reporting3 .
+
+
+## Provider Issue Weights
+
+ex:ProviderDurationWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasWeight "0.30"^^xsd:float .
+
+ex:ProviderPriceWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasWeight "0.25"^^xsd:float .
+
+ex:ProviderStorageLocationWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasWeight "0.30"^^xsd:float .
+
+ex:ProviderReportingWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasWeight "0.15"^^xsd:float .
+
+
+## Consumer Issue Weights
+
+ex:ConsumerDurationWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:AccessDuration;
+    ndsa:hasWeight "0.40"^^xsd:float .
+
+ex:ConsumerPriceWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Price;
+    ndsa:hasWeight "0.25"^^xsd:float .
+
+ex:ConsumerStorageLocationWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:StorageLocation;
+    ndsa:hasWeight "0.20"^^xsd:float .
+
+ex:ConsumerReportingWeight a ndsa:IssuePreference;
+    ndsa:concernsIssue ex:Reporting;
+    ndsa:hasWeight "0.15"^^xsd:float .
+
+
+## Data Provider Negotiation Profile
+
+ex:DataProviderNegotiationProfile
+    ndsa:hasPreference
+
+        # Negotiability
+        ex:AccessDurationNegotiability,
+        ex:DataSaleNegotiability,
+        ex:ConfidentialityMeasurementNegotiability,
+        ex:PriceNegotiability,
+        ex:StorageLocationNegotiability,
+        ex:ReportingNegotiability,
+        ex:PurposeOfUseNegotiability,
+
+        # Acceptable values
+        ex:ProviderDurationAcceptable,
+        ex:ProviderPriceAcceptable,
+        ex:ProviderStorageLocationAcceptable,
+        ex:ProviderReportingAcceptable,
+
+        # Ordinal preferences
+        ex:ProviderDurationOrdinal,
+        ex:ProviderPriceOrdinal,
+        ex:ProviderStorageOrdinal,
+        ex:ProviderReportingOrdinal,
+
+        # Issue weights
+        ex:ProviderDurationWeight,
+        ex:ProviderPriceWeight,
+        ex:ProviderStorageLocationWeight,
+        ex:ProviderReportingWeight .
+
+## Data Consumer Negotiation Profile
+
+ex:DataConsumerNegotiationProfile
+    ndsa:hasPreference
+
+        # Negotiability
+        ex:AccessDurationNegotiability,
+        ex:DataSaleNegotiability,
+        ex:ConfidentialityMeasurementNegotiability,
+        ex:PriceNegotiability,
+        ex:StorageLocationNegotiability,
+        ex:ReportingNegotiability,
+        ex:PurposeOfUseNegotiability,
+
+        # Acceptable values
+        ex:ConsumerDurationAcceptable,
+        ex:ConsumerPriceAcceptable,
+        ex:ConsumerStorageLocationAcceptable,
+        ex:ConsumerReportingAcceptable,
+
+        # Ordinal preferences
+        ex:ConsumerDurationOrdinal,
+        ex:ConsumerPriceOrdinal,
+        ex:ConsumerStorageOrdinal,
+        ex:ConsumerReportingOrdinal,
+
+        # Issue weights
+        ex:ConsumerDurationWeight,
+        ex:ConsumerPriceWeight,
+        ex:ConsumerStorageLocationWeight,
+        ex:ConsumerReportingWeight .
+
+ex:NegotiationProcess a ndsa:NegotiationProcess ;
+    rdfs:label "Cancer patient data sharing negotiation"@en ;
+    ndsa:isGoverned ex:UseCaseGovernanceFramework ;
+    ndsa:hasParticipant ex:BiomedicalInstitute, ex:ResearchLab .
+
+###### Negotiation rounds 
+
+## Negotiation Rounds
+
+ex:Round1 a ndsa:NegotiationRound;
+    ndsa:hasId "1"^^xsd:int ;
+    ndsa:hasTimestamp "2025-01-15T10:00:00Z"^^xsd:dateTimeStamp .
+
+ex:Round2 a ndsa:NegotiationRound;
+    ndsa:hasId "2"^^xsd:int ;
+    ndsa:hasTimestamp "2025-01-16T14:30:00Z"^^xsd:dateTimeStamp .
+
+ex:Round3 a ndsa:NegotiationRound;
+    ndsa:hasId "3"^^xsd:int ;
+    ndsa:hasTimestamp "2025-01-17T09:15:00Z"^^xsd:dateTimeStamp .
+
+## First Negotiation Round
+
+ex:BiomedicalInstitute ndsa:sends ex:Round1Offer .
+ex:ResearchLab ndsa:receives ex:Round1Offer .
+
+ex:Round1Offer a ndsa:DataSharingOffer;
+    rdfs:label "Initial offer";
+    ndsa:hasId "101"^^xsd:int;
+    ndsa:exchangedIn ex:Round1;
+    ndsa:negotiateOver ex:CancerPatientDataset;
+    ndsa:hasClause ex:Round1DurationClause,
+                   ex:Round1PriceClause,
+                   ex:Round1StorageClause,
+                   ex:Round1ReportingClause .
+
+
+# Access Duration
+
+ex:Round1DurationClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round1DurationProvision .
+
+ex:Round1DurationProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Permission;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round1DurationTerm .
+
+ex:Round1DurationTerm a ndsa:Term;
+    ndsa:hasIssue ex:AccessDuration;
+    ndsa:hasValue ex:12Months .
+
+
+# Price
+
+ex:Round1PriceClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round1PriceProvision .
+
+ex:Round1PriceProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round1PriceTerm .
+
+ex:Round1PriceTerm a ndsa:Term;
+    ndsa:hasIssue ex:Price;
+    ndsa:hasValue ex:700Price .
+
+
+# Storage Location
+
+ex:Round1StorageClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round1StorageProvision .
+
+ex:Round1StorageProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round1StorageTerm .
+
+ex:Round1StorageTerm a ndsa:Term;
+    ndsa:hasIssue ex:StorageLocation;
+    ndsa:hasValue ex:StorageProvider .
+
+
+# Reporting
+
+ex:Round1ReportingClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round1ReportingProvision .
+
+ex:Round1ReportingProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round1ReportingTerm .
+
+ex:Round1ReportingTerm a ndsa:Term;
+    ndsa:hasIssue ex:Reporting;
+    ndsa:hasValue ex:Reporting1 .
+
+## Second Negotiation Round
+
+ex:ResearchLab ndsa:sends ex:Round2Offer .
+ex:BiomedicalInstitute ndsa:receives ex:Round2Offer .
+
+ex:Round2Offer a ndsa:DataSharingOffer;
+    rdfs:label "Consumer counteroffer";
+    ndsa:hasId "102"^^xsd:int;
+    ndsa:exchangedIn ex:Round2;
+    ndsa:responsesTo ex:Round1Offer;
+    ndsa:negotiateOver ex:CancerPatientDataset;
+    ndsa:hasClause ex:Round2DurationClause,
+                   ex:Round2PriceClause,
+                   ex:Round2StorageClause,
+                   ex:Round2ReportingClause .
+
+
+# Access Duration
+
+ex:Round2DurationClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round2DurationProvision .
+
+ex:Round2DurationProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Permission;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round2DurationTerm .
+
+ex:Round2DurationTerm a ndsa:Term;
+    ndsa:hasIssue ex:AccessDuration;
+    ndsa:hasValue ex:36Months .
+
+
+# Price
+
+ex:Round2PriceClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round2PriceProvision .
+
+ex:Round2PriceProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round2PriceTerm .
+
+ex:Round2PriceTerm a ndsa:Term;
+    ndsa:hasIssue ex:Price;
+    ndsa:hasValue ex:400Price .
+
+
+# Storage Location
+
+ex:Round2StorageClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round2StorageProvision .
+
+ex:Round2StorageProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round2StorageTerm;
+    ndsa:hasActivationCondition ex:SecureStorageInfrastructureAvailable,
+                                 ex:UniversityStorageInfrastructureApproved.
+
+ex:Round2StorageTerm a ndsa:Term;
+    ndsa:hasIssue ex:StorageLocation;
+    ndsa:hasValue ex:StorageUniversity .
+
+
+# Reporting
+
+ex:Round2ReportingClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round2ReportingProvision .
+
+ex:Round2ReportingProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round2ReportingTerm .
+
+ex:Round2ReportingTerm a ndsa:Term;
+    ndsa:hasIssue ex:Reporting;
+    ndsa:hasValue ex:Reporting6 .
+
+
+## Third Negotiation Round
+
+ex:BiomedicalInstitute ndsa:sends ex:Round3Offer .
+ex:ResearchLab ndsa:receives ex:Round3Offer .
+
+ex:Round3Offer a ndsa:DataSharingOffer;
+    rdfs:label "Compromise offer";
+    ndsa:hasId "103"^^xsd:int;
+    ndsa:exchangedIn ex:Round3;
+    ndsa:responsesTo ex:Round2Offer;
+    ndsa:negotiateOver ex:CancerPatientDataset;
+    ndsa:hasClause ex:Round3DurationClause,
+                   ex:Round3PriceClause,
+                   ex:Round3StorageClause,
+                   ex:Round3ReportingClause,
+                   ex:Round3EthicalApprovalClause .
+
+
+# Access Duration
+
+ex:Round3DurationClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round3DurationProvision .
+
+ex:Round3DurationProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Permission;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round3DurationTerm .
+
+ex:Round3DurationTerm a ndsa:Term;
+    ndsa:hasIssue ex:AccessDuration;
+    ndsa:hasValue ex:18Months .
+
+
+# Price
+
+ex:Round3PriceClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round3PriceProvision .
+
+ex:Round3PriceProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round3PriceTerm .
+
+ex:Round3PriceTerm a ndsa:Term;
+    ndsa:hasIssue ex:Price;
+    ndsa:hasValue ex:500Price .
+
+
+# Storage Location
+
+ex:Round3StorageClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round3StorageProvision .
+
+ex:Round3StorageProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round3StorageTerm;
+    ndsa:hasActivationCondition ex:SecureStorageInfrastructureAvailable,
+                                 ex:UniversityStorageInfrastructureApproved.
+
+ex:Round3StorageTerm a ndsa:Term;
+    ndsa:hasIssue ex:StorageLocation;
+    ndsa:hasValue ex:StorageUniversity .
+
+
+# Reporting
+
+ex:Round3ReportingClause a ndsa:Clause;
+    ndsa:hasProvision ex:Round3ReportingProvision .
+
+ex:Round3ReportingProvision a ndsa:Provision;
+    ndsa:expresses ndsa:Obligation;
+    ndsa:addresses ex:ResearchLab;
+    ndsa:hasTerm ex:Round3ReportingTerm .
+
+ex:Round3ReportingTerm a ndsa:Term;
+    ndsa:hasIssue ex:Reporting;
+    ndsa:hasValue ex:Reporting3 .
+
+ex:Round3EthicalApprovalClause a ndsa:Clause ;
+    ndsa:hasProvision ex:EthicalApprovalSuspensionProvision .
+
+ex:EthicalApprovalSuspensionProvision a ndsa:Provision ;
+    ndsa:hasText "Suspend data access if ethical approval is revoked."@en ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:addresses ex:ResearchLab ;
+    ndsa:hasTerm ex:EthicalApprovalSuspensionTerm ;
+    ndsa:triggeredBy ex:EthicalApprovalRevocationRule .
+
+ex:EthicalApprovalSuspensionTerm a ndsa:Term ;
+    ndsa:hasIssue ex:EthicalApprovalStatus ;
+    ndsa:hasValue ex:ApprovalRevoked .
+
+ex:EthicalApprovalStatus a ndsa:Issue ;
+    ndsa:hasName "Ethical approval status"@en .
+
+ex:ApprovalRevoked a ndsa:Value ;
+    ndsa:hasTextualValue "Revoked"@en .
+
+
+
+### Final agreement 
+
+ex:FinalAgreement a ndsa:DataSharingAgreement.
+
+ex:Round3Offer ndsa:leadsTo ex:FinalAgreement .
+
+ex:FinalAgreement ndsa:hasSignature ex:ProviderSignature ;
+                   ndsa:hasSignature ex:RecipientSignature .
+
+
+ex:ProviderSignature a ndsa:Signature ;
+    ndsa:signedBy ex:BiomedicalInstitute .
+
+ex:RecipientSignature a ndsa:Signature ;
+    ndsa:signedBy ex:ResearchLab .
+
+
+

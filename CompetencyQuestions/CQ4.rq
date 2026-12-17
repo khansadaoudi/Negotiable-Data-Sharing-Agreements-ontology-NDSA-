@@ -1,0 +1,18 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ4: What are the permissions, the obligations and the prohibitions presented in the agreements
+
+SELECT DISTINCT ?agreement ?clause ?provision ?modality
+WHERE {
+  ?agreement a ndsa:DataSharingAgreement .
+
+  ?offer a ndsa:DataSharingOffer ;
+         ndsa:leadsTo ?agreement;
+         ndsa:hasClause ?clause .
+         
+  ?clause a ndsa:Clause ;
+          ndsa:hasProvision ?provision .
+         
+    ?provision ndsa:expresses ?modality .
+    VALUES ?modality { ndsa:Permission ndsa:Obligation ndsa:Prohibition }
+}

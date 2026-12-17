@@ -1,0 +1,30 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+PREFIX ex: <https://example.org/usecase#>
+
+
+ASK WHERE {
+
+    VALUES (?offer ?party ?round) {
+        (ex:Round2Offer ex:BiomedicalInstitute ex:Round2)
+    }
+
+    ?offer a ndsa:DataSharingOffer; 
+        ndsa:exchangedIn ?round .
+    
+    ?party ndsa:receives ?offer .
+    ?party a ndsa:Party;
+        ndsa:hasNegotiationProfile ?profile .
+
+    FILTER NOT EXISTS {
+        ?offer ndsa:hasClause/ndsa:hasProvision/ndsa:hasTerm ?term .
+        ?term ndsa:hasValue ?value ;
+              ndsa:hasIssue ?issue .
+
+        FILTER NOT EXISTS {
+            ?profile ndsa:hasPreference ?acceptableSet .
+            ?acceptableSet a ndsa:AcceptableValueSet ;
+                           ndsa:concernsIssue ?issue ;
+                           ndsa:hasAcceptableValue ?value .
+        }
+    }
+}

@@ -1,0 +1,15 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+#CQ9: What are the acceptable values that a party selects concerning a specific issue ?
+
+SELECT DISTINCT ?party ?issue ?acceptableValue
+WHERE {
+    ?party a ndsa:Party ;
+           ndsa:hasNegotiationProfile ?negotiationProfile .
+
+    ?negotiationProfile ndsa:hasPreference ?preference .
+
+    ?preference a ndsa:AcceptableValueSet ;
+                ndsa:concernsIssue ?issue ;
+                ndsa:hasAcceptableValue ?acceptableValue .
+}

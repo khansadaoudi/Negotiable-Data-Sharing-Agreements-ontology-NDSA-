@@ -1,0 +1,20 @@
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ2 What are the parties participating in the agreements and what are their roles
+
+SELECT DISTINCT ?agreement ?party ?roleType
+
+WHERE {
+    ?agreement a ndsa:DataSharingAgreement; 
+            ndsa:hasSignature ?signature.
+    ?signature ndsa:signedBy ?party .
+
+    ?party ndsa:hasRole ?role.
+    
+    ?role rdf:type ?roleType .
+    ?roleType rdfs:subClassOf ndsa:Role .
+
+
+}

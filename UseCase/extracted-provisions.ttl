@@ -1,0 +1,395 @@
+@prefix ndsa: <https://purl.org/ndsa#> .
+@prefix ex: <https://example.org/usecase#> .
+
+
+### Issues  
+
+ex:PurposeOfUse a ndsa:Issue ;
+    ndsa:hasName "Purpose of use" .
+
+ex:Reporting a ndsa:Issue ;
+    ndsa:hasName "Reporting" .
+
+ex:Notification a ndsa:Issue ;
+    ndsa:hasName "Notification" .
+
+ex:MemberCompliance a ndsa:Issue ;
+    ndsa:hasName "Member compliance" .
+
+ex:Action a ndsa:Issue ;
+    ndsa:hasName "Action" .
+
+ex:Use a ndsa:Issue ;
+    ndsa:hasName "Use" .
+
+ex:Agreement a ndsa:Issue ;
+    ndsa:hasName "Agreement" .
+
+ex:Confidentiality a ndsa:Issue ;
+    ndsa:hasName "Confidentiality" .
+
+ex:Impact a ndsa:Issue ;
+    ndsa:hasName "Impact" .
+
+ex:Attribution a ndsa:Issue ;
+    ndsa:hasName "Attribution" .
+
+ex:SecurityLevel a ndsa:Issue ;
+    ndsa:hasName "Security level" .
+
+ex:Audit a ndsa:Issue ;
+    ndsa:hasName "Audit" .
+
+ex:AgreementRenewal a ndsa:Issue ;
+    ndsa:hasName "Agreement renewal" .
+
+# Values
+
+ex:AgreedPurposeOfUse a ndsa:Value ;
+    ndsa:hasTextualValue "Agreed purpose of use" .
+
+ex:DataUse a ndsa:Value ;
+    ndsa:hasTextualValue "Data use"@en .
+
+ex:Members a ndsa:Value ;
+    ndsa:hasTextualValue "Members"@en .
+
+ex:ModificationOfMembers a ndsa:Value ;
+    ndsa:hasTextualValue "Modification of members"@en .
+
+ex:Agreed a ndsa:Value ;
+    ndsa:hasTextualValue "Agreed"@en .
+
+ex:DuplicateData a ndsa:Value ;
+    ndsa:hasTextualValue "Duplicate data"@en .
+
+ex:SellData a ndsa:Value ;
+    ndsa:hasTextualValue "Sell data"@en .
+
+ex:TransferIntellectualProperty a ndsa:Value ;
+    ndsa:hasTextualValue "Transfer intellectual property"@en .
+
+ex:BlockAccessToData a ndsa:Value ;
+    ndsa:hasTextualValue "Block access to data"@en .
+
+ex:FurtherResearch a ndsa:Value ;
+    ndsa:hasTextualValue "Further research"@en .
+
+ex:TransferDataToThirdParties a ndsa:Value ;
+    ndsa:hasTextualValue "Transfer data to third parties"@en .
+
+ex:ThirdPartyAgreement a ndsa:Value ;
+    ndsa:hasTextualValue "Third-party agreement"@en .
+
+ex:ContractualBreach a ndsa:Value ;
+    ndsa:hasTextualValue "Contractual breach"@en .
+
+ex:PreserveConfidentiality a ndsa:Value ;
+    ndsa:hasTextualValue "Preserve confidentiality"@en .
+
+ex:HarmToResearchParticipants a ndsa:Value ;
+    ndsa:hasTextualValue "Harm to research participants"@en .
+
+ex:AttributionStatement a ndsa:Value ;
+    ndsa:hasTextualValue "Attribution statement"@en .
+
+ex:DestroyData a ndsa:Value ;
+    ndsa:hasTextualValue "Destroy data"@en .
+
+ex:RetainData a ndsa:Value ;
+    ndsa:hasTextualValue "Retain data"@en .
+
+ex:Necessary a ndsa:Value ;
+    ndsa:hasTextualValue "Necessary"@en .
+
+ex:AuditByProvider a ndsa:Value ;
+    ndsa:hasTextualValue "Audit by the provider"@en .
+
+ex:StopDataProcessing a ndsa:Value ;
+    ndsa:hasTextualValue "Stop data processing"@en .
+
+ex:RenewUnderSameConditions a ndsa:Value ;
+    ndsa:hasTextualValue "Renew under the same conditions"@en .
+
+# Activation conditions 
+
+ex:ProjectTerminationOrCompletion a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Termination or completion of the research project".
+
+ex:AdditionOrRemovalOfMembers a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Addition or removal of research team members".
+
+ex:AwarenessOfContractualBreach a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Awareness of a contractual breach".
+
+ex:PublicationOfFindings a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Publication of new findings".
+
+ex:DataNoLongerUsefulOrAgreementTermination a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Data no longer useful or agreement termination".
+
+ex:WrittenRequest a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Upon written request".
+
+ex:BreachOfContractualClause a ndsa:ActivationCondition ;
+    ndsa:hasExpression "Breach of a contractual clause".
+
+ex:OneYear a ndsa:ActivationCondition ;
+    ndsa:hasExpression "After one year".
+
+
+
+# Clause 
+ex:Clause2 a ndsa:Clause, ndsa:UseClause ;
+    ndsa:hasProvision ex:Clause2Provision1 .
+
+ex:Clause2Provision1 a ndsa:Provision ;
+    ndsa:hasText"Use data only for the agreed purpose" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause2Term1 .
+
+ex:Clause2Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:PurposeOfUse ;
+    ndsa:hasValue ex:AgreedPurposeOfUse .
+
+# Clause 3
+ex:Clause3 a ndsa:Clause, ndsa:ReportingClause ;
+    ndsa:hasProvision ex:Clause3Provision1,
+                      ex:Clause3Provision2,
+                      ex:Clause3Provision3,
+                      ex:Clause3Provision4 .
+
+ex:Clause3Provision1 a ndsa:Provision ;
+    ndsa:hasText "Submit a report on data use";
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause3Term1 ;
+    ndsa:hasActivationCondition ex:ProjectTerminationOrCompletion .
+
+ex:Clause3Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Reporting ;
+    ndsa:hasValue ex:DataUse .
+
+ex:Clause3Provision2 a ndsa:Provision ;
+    ndsa:hasText "Submit a list of members having access to the data" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause3Term2 .
+
+ex:Clause3Term2 a ndsa:Term ;
+    ndsa:hasIssue ex:Reporting ;
+    ndsa:hasValue ex:Members .
+
+ex:Clause3Provision3 a ndsa:Provision ;
+    ndsa:hasText "Notify the data provider" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause3Term3 ;
+    ndsa:hasActivationCondition ex:AdditionOrRemovalOfMembers .
+
+ex:Clause3Term3 a ndsa:Term ;
+    ndsa:hasIssue ex:Notification ;
+    ndsa:hasValue ex:ModificationOfMembers .
+
+ex:Clause3Provision4 a ndsa:Provision ;
+    ndsa:hasText "Each research team member must agree to and confirm compliance with the conditions" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause3Term4 .
+
+ex:Clause3Term4 a ndsa:Term ;
+    ndsa:hasIssue ex:MemberCompliance ;
+    ndsa:hasValue ex:Agreed .
+
+# Clause 4
+ex:Clause4 a ndsa:Clause, ndsa:IPClause ;
+   
+    ndsa:hasProvision ex:Clause4Provision1,
+                      ex:Clause4Provision2,
+                      ex:Clause4Provision3,
+                      ex:Clause4Provision4,
+                      ex:Clause4Provision5 .
+
+ex:Clause4Provision1 a ndsa:Provision ;
+    ndsa:hasText "Duplicate the data" ;
+    ndsa:expresses ndsa:Permission ;
+    ndsa:hasTerm ex:Clause4Term1 .
+
+ex:Clause4Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:DuplicateData .
+
+ex:Clause4Provision2 a ndsa:Provision ;
+    ndsa:hasText "Sell the data" ;
+    ndsa:expresses ndsa:Prohibition ;
+    ndsa:hasTerm ex:Clause4Term2 .
+
+ex:Clause4Term2 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:SellData .
+
+ex:Clause4Provision3 a ndsa:Provision ;
+    ndsa:hasText "Transfer any intellectual property" ;
+    ndsa:expresses ndsa:Prohibition ;
+    ndsa:hasTerm ex:Clause4Term3 .
+
+ex:Clause4Term3 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:TransferIntellectualProperty .
+
+ex:Clause4Provision4 a ndsa:Provision ;
+    ndsa:hasText "Use data in a manner that prevents or blocks access to it" ;
+    ndsa:expresses ndsa:Prohibition ;
+    ndsa:hasTerm ex:Clause4Term4 .
+
+ex:Clause4Term4 a ndsa:Term ;
+    ndsa:hasIssue ex:Use ;
+    ndsa:hasValue ex:BlockAccessToData .
+
+ex:Clause4Provision5 a ndsa:Provision ;
+    ndsa:hasText "Perform further research and obtain intellectual property rights in downstream discoveries" ;
+    ndsa:expresses ndsa:Permission ;
+    ndsa:hasTerm ex:Clause4Term5 .
+
+ex:Clause4Term5 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:FurtherResearch .
+
+# Clause 5
+ex:Clause5 a ndsa:Clause, ndsa:SharingAndThirdPartyClause ;
+   
+    ndsa:hasProvision ex:Clause5Provision1,
+                      ex:Clause5Provision2 .
+
+ex:Clause5Provision1 a ndsa:Provision ;
+    ndsa:hasText "Transfer data to third parties outside the research team" ;
+    ndsa:expresses ndsa:Prohibition ;
+    ndsa:hasTerm ex:Clause5Term1 .
+
+ex:Clause5Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:TransferDataToThirdParties .
+
+ex:Clause5Provision2 a ndsa:Provision ;
+    ndsa:hasText "Establish a separate data sharing agreement for the third party" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause5Term2 .
+
+ex:Clause5Term2 a ndsa:Term ;
+    ndsa:hasIssue ex:Agreement ;
+    ndsa:hasValue ex:ThirdPartyAgreement .
+
+# Clause 6
+ex:Clause6 a ndsa:Clause, ndsa:ComplianceClause ;
+   
+    ndsa:hasProvision ex:Clause6Provision1 .
+
+ex:Clause6Provision1 a ndsa:Provision ;
+    ndsa:hasText "Notify the data provider of contractual breaches" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause6Term1 ;
+    ndsa:hasActivationCondition ex:AwarenessOfContractualBreach .
+
+ex:Clause6Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Notification ;
+    ndsa:hasValue ex:ContractualBreach .
+
+# Clause 7
+ex:Clause7 a ndsa:Clause, ndsa:SecurityClause ;
+   
+    ndsa:hasProvision ex:Clause7Provision1 .
+
+ex:Clause7Provision1 a ndsa:Provision ;
+    ndsa:hasText "Use and preserve data without violating confidentiality" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause7Term1 .
+
+ex:Clause7Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Confidentiality ;
+    ndsa:hasValue ex:PreserveConfidentiality .
+
+# Clause 8
+ex:Clause8 a ndsa:Clause, ndsa:ComplianceClause ;
+   
+    ndsa:hasProvision ex:Clause8Provision1 .
+
+ex:Clause8Provision1 a ndsa:Provision ;
+    ndsa:hasText "Cause harm to research participants" ;
+    ndsa:expresses ndsa:Prohibition ;
+    ndsa:hasTerm ex:Clause8Term1 .
+
+ex:Clause8Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Impact ;
+    ndsa:hasValue ex:HarmToResearchParticipants .
+
+# Clause 9
+ex:Clause9 a ndsa:Clause, ndsa:IPClause ;
+   
+    ndsa:hasProvision ex:Clause9Provision1 .
+
+ex:Clause9Provision1 a ndsa:Provision ;
+    ndsa:hasText "Include the attribution statement" ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause9Term1 ;
+    ndsa:hasActivationCondition ex:PublicationOfFindings .
+
+ex:Clause9Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Attribution ;
+    ndsa:hasValue ex:AttributionStatement .
+
+
+# Clause 11
+ex:Clause11 a ndsa:Clause, ndsa:SecurityClause ;
+   
+    ndsa:hasProvision ex:Clause11Provision1,
+                      ex:Clause11Provision2 .
+
+ex:Clause11Provision1 a ndsa:Provision ;
+    ndsa:hasText "Implement and maintain reasonable security levels"@en ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause11Term1 .
+
+ex:Clause11Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:SecurityLevel ;
+    ndsa:hasValue ex:Necessary .
+
+ex:Clause11Provision2 a ndsa:Provision ;
+    ndsa:hasText "Allow the data provider to audit security measures"@en ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause11Term2 ;
+    ndsa:hasActivationCondition ex:WrittenRequest .
+
+ex:Clause11Term2 a ndsa:Term ;
+    ndsa:hasIssue ex:Audit ;
+    ndsa:hasValue ex:AuditByProvider .
+
+# Clause 12
+ex:Clause12 a ndsa:Clause, ndsa:ComplianceClause ;
+   
+    ndsa:hasProvision ex:Clause12Provision1 .
+
+ex:Clause12Provision1 a ndsa:Provision ;
+    ndsa:hasText "Stop data processing"@en ;
+    ndsa:expresses ndsa:Obligation ;
+    ndsa:hasTerm ex:Clause12Term1 ;
+    ndsa:hasActivationCondition ex:BreachOfContractualClause .
+
+ex:Clause12Term1 a ndsa:Term ;
+    ndsa:hasIssue ex:Action ;
+    ndsa:hasValue ex:StopDataProcessing .
+
+ex:Clause3Provision4
+    ndsa:complements ex:Clause3Provision2 .
+
+
+ex:Agreement1 a ndsa:DataSharingAgreement .
+
+ex:offer a ndsa:DataSharingOffer ;
+    ndsa:hasClause ex:Clause2,
+                        ex:Clause3,
+                        ex:Clause4,
+                        ex:Clause5,
+                        ex:Clause6,
+                        ex:Clause7,
+                        ex:Clause8,
+                        ex:Clause9,
+                        ex:Clause11,
+                        ex:Clause12 .
+
+ex:offer ndsa:leadsTo ex:Agreement1 .

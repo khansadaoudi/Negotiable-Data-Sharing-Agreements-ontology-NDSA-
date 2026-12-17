@@ -1,0 +1,29 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+PREFIX ex: <https://example.org/usecase#> 
+
+
+ASK WHERE {
+    ## satisfaction of the state of the world  
+    VALUES (?offer  ?state) {
+
+        (ex:Round2Offer ex:UseCaseStateOfTheWorld)
+    }
+    ?offer a ndsa:DataSharingOffer .
+    ?state a ndsa:StateOfTheWorld .
+
+    FILTER NOT EXISTS {
+        ?offer ndsa:hasClause/ndsa:hasProvision ?provision .
+        ?provision ndsa:hasActivationCondition ?condition .
+        FILTER NOT EXISTS {
+            ?state ndsa:satisfies ?condition .
+        }
+    }
+
+    ## satisfaction of role requirements 
+    ?state ndsa:satisfies 
+        ex:ConsumerComplianceSatisfied,
+        ex:ResearchTeamMembersApproved .
+    
+
+    
+}

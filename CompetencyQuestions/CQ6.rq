@@ -1,0 +1,16 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ6: What are the conditions that activate a provision in the agreement
+
+SELECT DISTINCT ?provision ?activationCondition
+WHERE {
+   ?agreement a  ndsa:DataSharingAgreement.
+
+    ?offer a ndsa:DataSharingOffer; 
+            ndsa:leadsTo ?agreement;
+            ndsa:hasClause ?clause.
+    ?clause a ndsa:Clause ;
+            ndsa:hasProvision ?provision .
+    ?provision a ndsa:Provision ;
+               ndsa:hasActivationCondition ?activationCondition .
+}

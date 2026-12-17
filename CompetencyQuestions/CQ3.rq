@@ -1,0 +1,10 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+
+# CQ3:  What are the different provisions contained in each clause ?
+
+SELECT DISTINCT ?clause ?provision
+WHERE {
+  ?clause a ndsa:Clause ;
+          ndsa:hasProvision ?provision .
+}

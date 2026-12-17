@@ -1,0 +1,92 @@
+@prefix ndsa: <https://purl.org/ndsa#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+
+# This file contains SHACL shapes for syntactic offer validity
+
+ndsa:DataSharingOfferShape a sh:NodeShape ;
+    sh:targetClass ndsa:DataSharingOffer ;
+    sh:property [
+        sh:path [sh:inversePath ndsa:sends] ;
+        sh:maxCount 1 ;
+        sh:class ndsa:Party ;
+        sh:message "A DataSharingOffer may have at most one sender, which must be a Party." ;
+    ] ; 
+    sh:property [
+        sh:path [sh:inversePath ndsa:receives] ;
+        sh:maxCount 1 ;
+        sh:class ndsa:Party ;
+        sh:message "A DataSharingOffer may have at most one recipient, which must be a Party." ;
+    ] ;
+    sh:property [
+        sh:path ndsa:exchangedIn ;
+        sh:maxCount 1 ;
+        sh:class ndsa:NegotiationRound ;
+        sh:message "A DataSharingOffer may be associated with at most one NegotiationRound." ;
+    ] ;
+    sh:property[
+        sh:path ndsa:hasClause ;
+        sh:minCount 1 ;
+        sh:message "A DataSharingOffer must have at least one Clause." ;
+    ].
+
+ndsa:ClauseShape a sh:NodeShape ;
+    sh:targetClass ndsa:Clause ;
+    sh:property [
+        sh:path ndsa:hasProvision ;
+        sh:minCount 1 ;
+        sh:message "A Clause must have at least one Provision." ;
+    ].
+
+
+ndsa:ProvisionShape a sh:NodeShape ;
+    sh:targetClass ndsa:Provision ;
+    sh:property [
+        sh:path ndsa:hasTerm ;
+        sh:minCount 1 ;
+        sh:message "A Provision must have at least one Term." ;
+    ];
+    sh:property [
+        sh:path ndsa:hasActivationCondition ;
+        sh:class ndsa:ActivationCondition ;
+        sh:message "Each activation condition must be an ActivationCondition." ;
+    ];
+    sh:property[
+        sh:path ndsa:expresses;
+        sh:minCount 1;
+        sh:maxCount 1;
+        sh:class ndsa:DeonticModality;
+        sh:message "A Provision must express exactly one Deontic Modality."
+    ];
+    sh:property[
+        sh:path ndsa:addresses;
+        sh:maxCount 1;
+        sh:class ndsa:Party;
+        sh:message "A Provision may address at most one Party."@en
+    ].
+
+ndsa:TermShape a sh:NodeShape ;
+    sh:targetClass ndsa:Term ;
+    sh:property [
+        sh:path ndsa:hasIssue ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class ndsa:Issue ;
+        sh:message "A Term must have exactly one Issue."@en ;
+
+    ] ;
+    sh:property [
+        sh:path ndsa:hasValue ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class ndsa:Value ;
+        sh:message "A Term must have exactly one Value."@en ;
+    ].
+
+ndsa:IssueShape a sh:NodeShape ;
+    sh:targetClass ndsa:Issue ;
+    sh:property [
+        sh:path ndsa:hasPossibleValue ;
+        sh:class ndsa:Value ;
+        sh:message "Each possible value must be a Value."@en ;
+    ].

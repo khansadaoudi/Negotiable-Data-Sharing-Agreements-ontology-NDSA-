@@ -1,0 +1,11 @@
+PREFIX ndsa: <https://purl.org/ndsa#>
+
+# CQ7: What are the negotiable and non negotiable elements in the agreement
+
+SELECT DISTINCT ?issue ?negotiability 
+WHERE {
+    ?issue a ndsa:Issue.
+    ?issuePrefrence a ndsa:IssuePreference ;
+                     ndsa:concernsIssue ?issue ;
+                     ndsa:hasNegotiability ?negotiability .
+}
