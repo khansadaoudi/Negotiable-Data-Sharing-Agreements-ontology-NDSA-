@@ -1,10 +1,11 @@
 <https://purl.org/ndsa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://purl.org/ndsa> <http://www.w3.org/2002/07/owl#versionIRI> <https://purl.org/ndsa/1.0.0> .
+<https://purl.org/ndsa> <http://www.w3.org/2002/07/owl#versionIRI> <https://purl.org/ndsa/1.0.1> .
 <https://purl.org/ndsa> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/dcat3> .
 <https://purl.org/ndsa> <http://www.w3.org/2002/07/owl#imports> <https://w3id.org/dpv/2.3/owl#> .
 <https://purl.org/ndsa> <http://purl.org/dc/terms/creator> "Khensa Daoudi" .
 <https://purl.org/ndsa> <http://www.w3.org/2000/01/rdf-schema#comment> "This ontology represent the Negotiable Data Sharing Agreement for Data Spaces" .
 <https://purl.org/ndsa> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiable Data Sharing Agreement Ontology" .
+<https://purl.org/ndsa> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.1" .
 # 
 # 
 # #################################################################

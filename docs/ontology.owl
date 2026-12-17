@@ -25,12 +25,13 @@
      xmlns:schema="https://schema.org/"
      xmlns:schema1="http://schema.org/">
     <owl:Ontology rdf:about="https://purl.org/ndsa">
-        <owl:versionIRI rdf:resource="https://purl.org/ndsa/1.0.0"/>
+        <owl:versionIRI rdf:resource="https://purl.org/ndsa/1.0.1"/>
         <owl:imports rdf:resource="http://www.w3.org/ns/dcat3"/>
         <owl:imports rdf:resource="https://w3id.org/dpv/2.3/owl#"/>
         <terms:creator>Khensa Daoudi</terms:creator>
         <rdfs:comment>This ontology represent the Negotiable Data Sharing Agreement for Data Spaces</rdfs:comment>
         <rdfs:label>Negotiable Data Sharing Agreement Ontology</rdfs:label>
+        <owl:versionInfo>1.0.1</owl:versionInfo>
     </owl:Ontology>
     
 

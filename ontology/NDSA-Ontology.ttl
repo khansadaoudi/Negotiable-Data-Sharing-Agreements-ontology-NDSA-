@@ -11,12 +11,13 @@
 @base <https://purl.org/ndsa#> .
 
 <https://purl.org/ndsa> rdf:type owl:Ontology ;
-                         owl:versionIRI <https://purl.org/ndsa/1.0.0> ;
+                         owl:versionIRI <https://purl.org/ndsa/1.0.1> ;
                          owl:imports <http://www.w3.org/ns/dcat3> ,
                                      <https://w3id.org/dpv/2.3/owl#> ;
                          terms:creator "Khensa Daoudi" ;
                          rdfs:comment "This ontology represent the Negotiable Data Sharing Agreement for Data Spaces" ;
-                         rdfs:label "Negotiable Data Sharing Agreement Ontology" .
+                         rdfs:label "Negotiable Data Sharing Agreement Ontology" ;
+                         owl:versionInfo "1.0.1" .
 
 #################################################################
 #    Annotation properties
@@ -34,46 +35,6 @@ terms:description rdf:type owl:AnnotationProperty .
 #################################################################
 #    Object Properties
 #################################################################
-
-###  https://w3id.org/addresses
-<https://w3id.org/addresses> rdf:type owl:ObjectProperty ;
-                             rdfs:domain ndsa:Provision ;
-                             rdfs:range ndsa:Party ;
-                             rdfs:comment "The addresses property is used to indicate the party that is addressed by a provision."@en ;
-                             rdfs:label "addresses"@en .
-
-
-###  https://w3id.org/concernsValue
-<https://w3id.org/concernsValue> rdf:type owl:ObjectProperty ;
-                                 rdfs:domain ndsa:ValuePreference ;
-                                 rdfs:range ndsa:Value ;
-                                 rdfs:comment "The concernsValue property is used to indicate the value that is concerned by a value preference."@en ;
-                                 rdfs:label "concerns value"@en .
-
-
-###  https://w3id.org/hasActivationCondition
-<https://w3id.org/hasActivationCondition> rdf:type owl:ObjectProperty ;
-                                          rdfs:domain ndsa:Provision ;
-                                          rdfs:range ndsa:ActivationCondition ;
-                                          rdfs:comment "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en ;
-                                          rdfs:label "has activation condition"@en .
-
-
-###  https://w3id.org/hasClause
-<https://w3id.org/hasClause> rdf:type owl:ObjectProperty ;
-                             rdfs:domain ndsa:DataSharingOffer ;
-                             rdfs:range ndsa:Clause ;
-                             rdfs:comment "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en ;
-                             rdfs:label "has clause"@en .
-
-
-###  https://w3id.org/hasSecondValue
-<https://w3id.org/hasSecondValue> rdf:type owl:ObjectProperty ;
-                                  rdfs:domain ndsa:PreferenceRelation ;
-                                  rdfs:range ndsa:Value ;
-                                  rdfs:comment "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en ;
-                                  rdfs:label "has second value"@en .
-
 
 ###  https://purl.org/ndsa#challenges
 ndsa:challenges rdf:type owl:ObjectProperty ;
@@ -479,6 +440,46 @@ ndsa:triggeredBy rdf:type owl:ObjectProperty ;
                  rdfs:label "triggered by"@en .
 
 
+###  https://w3id.org/addresses
+<https://w3id.org/addresses> rdf:type owl:ObjectProperty ;
+                             rdfs:domain ndsa:Provision ;
+                             rdfs:range ndsa:Party ;
+                             rdfs:comment "The addresses property is used to indicate the party that is addressed by a provision."@en ;
+                             rdfs:label "addresses"@en .
+
+
+###  https://w3id.org/concernsValue
+<https://w3id.org/concernsValue> rdf:type owl:ObjectProperty ;
+                                 rdfs:domain ndsa:ValuePreference ;
+                                 rdfs:range ndsa:Value ;
+                                 rdfs:comment "The concernsValue property is used to indicate the value that is concerned by a value preference."@en ;
+                                 rdfs:label "concerns value"@en .
+
+
+###  https://w3id.org/hasActivationCondition
+<https://w3id.org/hasActivationCondition> rdf:type owl:ObjectProperty ;
+                                          rdfs:domain ndsa:Provision ;
+                                          rdfs:range ndsa:ActivationCondition ;
+                                          rdfs:comment "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en ;
+                                          rdfs:label "has activation condition"@en .
+
+
+###  https://w3id.org/hasClause
+<https://w3id.org/hasClause> rdf:type owl:ObjectProperty ;
+                             rdfs:domain ndsa:DataSharingOffer ;
+                             rdfs:range ndsa:Clause ;
+                             rdfs:comment "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en ;
+                             rdfs:label "has clause"@en .
+
+
+###  https://w3id.org/hasSecondValue
+<https://w3id.org/hasSecondValue> rdf:type owl:ObjectProperty ;
+                                  rdfs:domain ndsa:PreferenceRelation ;
+                                  rdfs:range ndsa:Value ;
+                                  rdfs:comment "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en ;
+                                  rdfs:label "has second value"@en .
+
+
 #################################################################
 #    Data properties
 #################################################################
@@ -620,17 +621,6 @@ ndsa:hasWeight rdf:type owl:DatatypeProperty ;
 
 ###  http://data.europa.eu/eli/ontology#LegalResource
 eli:LegalResource rdf:type owl:Class .
-
-
-###  https://w3id.org/AccesClause
-<https://w3id.org/AccesClause> rdf:type owl:Class ;
-                               rdfs:subClassOf ndsa:Clause ;
-                               rdfs:comment "A clause that specifies that concern all the aspects related to the access to data."@en ;
-                               rdfs:label "Access Clause"@en .
-
-
-###  https://w3id.org/idsa/core/Participant
-ids:Participant rdf:type owl:Class .
 
 
 ###  https://purl.org/ndsa#AIAct
@@ -1148,6 +1138,17 @@ ndsa:ValuePreference rdf:type owl:Class ;
                      rdfs:subClassOf ndsa:Prefrence ;
                      rdfs:comment "A value preference is a specific preference that a party has regarding a particular value of an issue."@en ;
                      rdfs:label "Value Preference"@en .
+
+
+###  https://w3id.org/AccesClause
+<https://w3id.org/AccesClause> rdf:type owl:Class ;
+                               rdfs:subClassOf ndsa:Clause ;
+                               rdfs:comment "A clause that specifies that concern all the aspects related to the access to data."@en ;
+                               rdfs:label "Access Clause"@en .
+
+
+###  https://w3id.org/idsa/core/Participant
+ids:Participant rdf:type owl:Class .
 
 
 #################################################################

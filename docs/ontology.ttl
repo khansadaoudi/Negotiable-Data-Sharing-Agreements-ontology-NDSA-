@@ -7,12 +7,13 @@
 @base <https://purl.org/ndsa#> .
 
 <https://purl.org/ndsa> rdf:type owl:Ontology ;
-                         owl:versionIRI <https://purl.org/ndsa/1.0.0> ;
+                         owl:versionIRI <https://purl.org/ndsa/1.0.1> ;
                          owl:imports <http://www.w3.org/ns/dcat3> ,
                                      <https://w3id.org/dpv/2.3/owl#> ;
                          <http://purl.org/dc/terms/creator> "Khensa Daoudi" ;
                          rdfs:comment "This ontology represent the Negotiable Data Sharing Agreement for Data Spaces" ;
-                         rdfs:label "Negotiable Data Sharing Agreement Ontology" .
+                         rdfs:label "Negotiable Data Sharing Agreement Ontology" ;
+                         owl:versionInfo "1.0.1" .
 
 #################################################################
 #    Annotation properties

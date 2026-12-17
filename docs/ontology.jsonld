@@ -163,7 +163,10 @@
     "@id" : "https://w3id.org/dpv/2.3/owl#"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://purl.org/ndsa/1.0.0"
+    "@id" : "https://purl.org/ndsa/1.0.1"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "1.0.1"
   } ]
 }, {
   "@id" : "https://purl.org/ndsa#AIAct",
