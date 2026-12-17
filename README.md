@@ -10,7 +10,7 @@ The ontology is implemented in OWL and serialised in RDF/Turtle.
 
 [Ontology source file](/ontology/NDSA-Ontology.ttl)
 
-[Ontology documentation](https://khensadaoudi.github.io/Negotiable-Data-Sharing-Agreements-ontology-NDSA-/)
+[Ontology documentation](https://khansadaoudi.github.io/Negotiable-Data-Sharing-Agreements-ontology-NDSA-/)
 
 
 # Repository Structure
