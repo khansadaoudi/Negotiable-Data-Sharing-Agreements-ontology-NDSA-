@@ -31,12 +31,28 @@
 # #################################################################
 # 
 # 
+# https://purl.org/ndsa#addresses
+<https://purl.org/ndsa#addresses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#addresses> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Provision> .
+<https://purl.org/ndsa#addresses> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Party> .
+<https://purl.org/ndsa#addresses> <http://www.w3.org/2000/01/rdf-schema#comment> "The addresses property is used to indicate the party that is addressed by a provision."@en .
+<https://purl.org/ndsa#addresses> <http://www.w3.org/2000/01/rdf-schema#label> "addresses"@en .
+# 
 # https://purl.org/ndsa#challenges
 <https://purl.org/ndsa#challenges> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Argument> .
-<https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#DataSharingOffer> .
-<https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Provision> .
-<https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Term> .
+<https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#range> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#unionOf> _:genid4 .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid3 .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid2 .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Term> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Provision> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#DataSharingOffer> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#comment> "The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term."@en .
 <https://purl.org/ndsa#challenges> <http://www.w3.org/2000/01/rdf-schema#label> "challenges"@en .
 # 
@@ -49,11 +65,25 @@
 # 
 # https://purl.org/ndsa#concernsIssue
 <https://purl.org/ndsa#concernsIssue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#IssuePreference> .
-<https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#ValuePreference> .
+<https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#unionOf> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#ValuePreference> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#IssuePreference> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Issue> .
 <https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#comment> "The concernsIssue property is used to indicate the issue that is concerned by an issue preference."@en .
 <https://purl.org/ndsa#concernsIssue> <http://www.w3.org/2000/01/rdf-schema#label> "concerns issue"@en .
+# 
+# https://purl.org/ndsa#concernsValue
+<https://purl.org/ndsa#concernsValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#concernsValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#ValuePreference> .
+<https://purl.org/ndsa#concernsValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Value> .
+<https://purl.org/ndsa#concernsValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The concernsValue property is used to indicate the value that is concerned by a value preference."@en .
+<https://purl.org/ndsa#concernsValue> <http://www.w3.org/2000/01/rdf-schema#label> "concerns value"@en .
 # 
 # https://purl.org/ndsa#dependsOn
 <https://purl.org/ndsa#dependsOn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -89,6 +119,20 @@
 <https://purl.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#NegotiationAction> .
 <https://purl.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasAction property is used to indicate the negotiation actions that are part of a negotiation process."@en .
 <https://purl.org/ndsa#hasAction> <http://www.w3.org/2000/01/rdf-schema#label> "has action"@en .
+# 
+# https://purl.org/ndsa#hasActivationCondition
+<https://purl.org/ndsa#hasActivationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Provision> .
+<https://purl.org/ndsa#hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#ActivationCondition> .
+<https://purl.org/ndsa#hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en .
+<https://purl.org/ndsa#hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "has activation condition"@en .
+# 
+# https://purl.org/ndsa#hasClause
+<https://purl.org/ndsa#hasClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#hasClause> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
+<https://purl.org/ndsa#hasClause> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Clause> .
+<https://purl.org/ndsa#hasClause> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en .
+<https://purl.org/ndsa#hasClause> <http://www.w3.org/2000/01/rdf-schema#label> "has clause"@en .
 # 
 # https://purl.org/ndsa#hasFirstValue
 <https://purl.org/ndsa#hasFirstValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -154,7 +198,7 @@
 # https://purl.org/ndsa#hasPreference
 <https://purl.org/ndsa#hasPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://purl.org/ndsa#hasPreference> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#NegotiationProfile> .
-<https://purl.org/ndsa#hasPreference> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Prefrence> .
+<https://purl.org/ndsa#hasPreference> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Preference> .
 <https://purl.org/ndsa#hasPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasPreference property is used to indicate the preferences that are part of a negotiation profile."@en .
 <https://purl.org/ndsa#hasPreference> <http://www.w3.org/2000/01/rdf-schema#label> "has preference"@en .
 # 
@@ -192,6 +236,13 @@
 <https://purl.org/ndsa#hasRole> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Role> .
 <https://purl.org/ndsa#hasRole> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasRole property is used to indicate the role that a party plays during the negotiation process."@en .
 <https://purl.org/ndsa#hasRole> <http://www.w3.org/2000/01/rdf-schema#label> "has role"@en .
+# 
+# https://purl.org/ndsa#hasSecondValue
+<https://purl.org/ndsa#hasSecondValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#PreferenceRelation> .
+<https://purl.org/ndsa#hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Value> .
+<https://purl.org/ndsa#hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en .
+<https://purl.org/ndsa#hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#label> "has second value"@en .
 # 
 # https://purl.org/ndsa#hasSignature
 <https://purl.org/ndsa#hasSignature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -313,12 +364,12 @@
 <https://purl.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#comment> "The receives property is used to indicate the data sharing offer that is received by a party."@en .
 <https://purl.org/ndsa#receives> <http://www.w3.org/2000/01/rdf-schema#label> "receives"@en .
 # 
-# https://purl.org/ndsa#responsesTo
-<https://purl.org/ndsa#responsesTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://purl.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
-<https://purl.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#DataSharingOffer> .
-<https://purl.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#comment> "The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en .
-<https://purl.org/ndsa#responsesTo> <http://www.w3.org/2000/01/rdf-schema#label> "responses to"@en .
+# https://purl.org/ndsa#respondsTo
+<https://purl.org/ndsa#respondsTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://purl.org/ndsa#respondsTo> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
+<https://purl.org/ndsa#respondsTo> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#DataSharingOffer> .
+<https://purl.org/ndsa#respondsTo> <http://www.w3.org/2000/01/rdf-schema#comment> "The respondsTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en .
+<https://purl.org/ndsa#respondsTo> <http://www.w3.org/2000/01/rdf-schema#label> "responses to"@en .
 # 
 # https://purl.org/ndsa#restricts
 <https://purl.org/ndsa#restricts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -372,9 +423,18 @@
 # https://purl.org/ndsa#supports
 <https://purl.org/ndsa#supports> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Argument> .
-<https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#DataSharingOffer> .
-<https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Provision> .
-<https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Term> .
+<https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#range> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#unionOf> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Term> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Provision> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#DataSharingOffer> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#comment> "The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term."@en .
 <https://purl.org/ndsa#supports> <http://www.w3.org/2000/01/rdf-schema#label> "supports"@en .
 # 
@@ -384,41 +444,6 @@
 <https://purl.org/ndsa#triggeredBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#GovernanceRule> .
 <https://purl.org/ndsa#triggeredBy> <http://www.w3.org/2000/01/rdf-schema#comment> "The triggeredBy property is used to indicate the governance rule that triggers a provision."@en .
 <https://purl.org/ndsa#triggeredBy> <http://www.w3.org/2000/01/rdf-schema#label> "triggered by"@en .
-# 
-# https://w3id.org/addresses
-<https://w3id.org/addresses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Provision> .
-<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Party> .
-<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#comment> "The addresses property is used to indicate the party that is addressed by a provision."@en .
-<https://w3id.org/addresses> <http://www.w3.org/2000/01/rdf-schema#label> "addresses"@en .
-# 
-# https://w3id.org/concernsValue
-<https://w3id.org/concernsValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#ValuePreference> .
-<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Value> .
-<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The concernsValue property is used to indicate the value that is concerned by a value preference."@en .
-<https://w3id.org/concernsValue> <http://www.w3.org/2000/01/rdf-schema#label> "concerns value"@en .
-# 
-# https://w3id.org/hasActivationCondition
-<https://w3id.org/hasActivationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Provision> .
-<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#ActivationCondition> .
-<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en .
-<https://w3id.org/hasActivationCondition> <http://www.w3.org/2000/01/rdf-schema#label> "has activation condition"@en .
-# 
-# https://w3id.org/hasClause
-<https://w3id.org/hasClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
-<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Clause> .
-<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en .
-<https://w3id.org/hasClause> <http://www.w3.org/2000/01/rdf-schema#label> "has clause"@en .
-# 
-# https://w3id.org/hasSecondValue
-<https://w3id.org/hasSecondValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#PreferenceRelation> .
-<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#range> <https://purl.org/ndsa#Value> .
-<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en .
-<https://w3id.org/hasSecondValue> <http://www.w3.org/2000/01/rdf-schema#label> "has second value"@en .
 # 
 # 
 # 
@@ -438,8 +463,15 @@
 # 
 # https://purl.org/ndsa#hasCreationDate
 <https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingAgreement> .
-<https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
+<https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid12 .
+_:genid12 <http://www.w3.org/2002/07/owl#unionOf> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#DataSharingOffer> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#DataSharingAgreement> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created."@en .
 <https://purl.org/ndsa#hasCreationDate> <http://www.w3.org/2000/01/rdf-schema#label> "has creation date"@en .
@@ -467,8 +499,15 @@
 # 
 # https://purl.org/ndsa#hasId
 <https://purl.org/ndsa#hasId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.org/ndsa#hasId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#DataSharingOffer> .
-<https://purl.org/ndsa#hasId> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#NegotiationRound> .
+<https://purl.org/ndsa#hasId> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid15 .
+_:genid15 <http://www.w3.org/2002/07/owl#unionOf> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#NegotiationRound> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#DataSharingOffer> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#hasId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#int> .
 # 
 # https://purl.org/ndsa#hasName
@@ -501,9 +540,18 @@
 # 
 # https://purl.org/ndsa#hasText
 <https://purl.org/ndsa#hasText> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Clause> .
-<https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#GovernanceRule> .
-<https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Provision> .
+<https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#unionOf> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Provision> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#GovernanceRule> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Clause> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasText property is used to indicate the text of a clause or provision."@en .
 <https://purl.org/ndsa#hasText> <http://www.w3.org/2000/01/rdf-schema#label> "has text"@en .
@@ -525,8 +573,15 @@
 # 
 # https://purl.org/ndsa#hasTimestamp
 <https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#Message> .
-<https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#domain> <https://purl.org/ndsa#NegotiationRound> .
+<https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#unionOf> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#NegotiationRound> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://purl.org/ndsa#Message> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTimeStamp> .
 <https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#comment> "The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round."@en .
 <https://purl.org/ndsa#hasTimestamp> <http://www.w3.org/2000/01/rdf-schema#label> "has timestamp"@en .
@@ -568,6 +623,12 @@
 <https://purl.org/ndsa#AcceptableValueSet> <http://www.w3.org/2000/01/rdf-schema#comment> "A set of values that are considered acceptable for a particular issue."@en .
 <https://purl.org/ndsa#AcceptableValueSet> <http://www.w3.org/2000/01/rdf-schema#label> "Acceptable Value Set"@en .
 # 
+# https://purl.org/ndsa#AccessClause
+<https://purl.org/ndsa#AccessClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.org/ndsa#AccessClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Clause> .
+<https://purl.org/ndsa#AccessClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies that concern all the aspects related to the access to data."@en .
+<https://purl.org/ndsa#AccessClause> <http://www.w3.org/2000/01/rdf-schema#label> "Access Clause"@en .
+# 
 # https://purl.org/ndsa#ActivationCondition
 <https://purl.org/ndsa#ActivationCondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#ActivationCondition> <http://www.w3.org/2000/01/rdf-schema#comment> "A condition that must be met for a particular action or event to occur."@en .
@@ -579,11 +640,11 @@
 <https://purl.org/ndsa#Argument> <http://www.w3.org/2000/01/rdf-schema#comment> "A statement send by a negotiating party that supports or challenges a clause, aprovision or a term."@en .
 <https://purl.org/ndsa#Argument> <http://www.w3.org/2000/01/rdf-schema#label> "Argument"@en .
 # 
-# https://purl.org/ndsa#BussinessRule
-<https://purl.org/ndsa#BussinessRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#GovernanceRule> .
-<https://purl.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A rule that governs the business part of the negotiation system."@en .
-<https://purl.org/ndsa#BussinessRule> <http://www.w3.org/2000/01/rdf-schema#label> "Business Rule"@en .
+# https://purl.org/ndsa#BusinessRule
+<https://purl.org/ndsa#BusinessRule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.org/ndsa#BusinessRule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#GovernanceRule> .
+<https://purl.org/ndsa#BusinessRule> <http://www.w3.org/2000/01/rdf-schema#comment> "A rule that governs the business part of the negotiation system."@en .
+<https://purl.org/ndsa#BusinessRule> <http://www.w3.org/2000/01/rdf-schema#label> "Business Rule"@en .
 # 
 # https://purl.org/ndsa#CardinalPreference
 <https://purl.org/ndsa#CardinalPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -594,10 +655,10 @@
 # https://purl.org/ndsa#Clause
 <https://purl.org/ndsa#Clause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/dpv/owl#ContractualClause> .
-<https://purl.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
-_:genid1 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://purl.org/ndsa#Provision> .
-_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasProvision> .
-_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid25 .
+_:genid25 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://purl.org/ndsa#Provision> .
+_:genid25 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasProvision> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause is a part of a contract that specifies a particular contractual aspect"@en .
 <https://purl.org/ndsa#Clause> <http://www.w3.org/2000/01/rdf-schema#label> "Clause"@en .
 # 
@@ -658,11 +719,11 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://purl.org/ndsa#DataProduct
 <https://purl.org/ndsa#DataProduct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/dcat#Resource> .
-<https://purl.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
-_:genid2 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DataProvider> .
-_:genid2 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasProvider> .
-_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid26 .
+_:genid26 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DataProvider> .
+_:genid26 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid26 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasProvider> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#comment> "data sharing unit, packaging data and metadata, and any associated license terms."@en .
 <https://purl.org/ndsa#DataProduct> <http://www.w3.org/2000/01/rdf-schema#label> "Data Product"@en .
 # 
@@ -680,26 +741,26 @@ _:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#DataSharingAgreement
 <https://purl.org/ndsa#DataSharingAgreement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
-_:genid3 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Signature> .
-_:genid3 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasSignature> .
-_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid27 .
+_:genid27 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Signature> .
+_:genid27 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid27 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasSignature> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#comment> "A data sharing agreement is a legally binding contract that governs the data sharing process between two or more parties, it specifies the constraints for access, use of the data and the rights, obligations and responsibilities of the parties."@en .
 <https://purl.org/ndsa#DataSharingAgreement> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sharing Agreement"@en .
 # 
 # https://purl.org/ndsa#DataSharingOffer
 <https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
-_:genid4 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Clause> .
-_:genid4 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hasClause> .
-_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
-_:genid5 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DataSharingAgreement> .
-_:genid5 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#leadsTo> .
-_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid28 .
+_:genid28 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Clause> .
+_:genid28 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid28 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasClause> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DataSharingAgreement> .
+_:genid29 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid29 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#leadsTo> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#comment> "A proposal submitted by a negotiation party specifying the contractual terms and conditions under which it is willing to share or access a data product."@en .
 <https://purl.org/ndsa#DataSharingOffer> <http://www.w3.org/2000/01/rdf-schema#label> "Data Sharing Offer"@en .
 # 
@@ -761,7 +822,7 @@ _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#IssuePreference
 <https://purl.org/ndsa#IssuePreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Prefrence> .
+<https://purl.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Preference> .
 <https://purl.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#comment> "An issue preference is a specific preference that a party has regarding a particular issue it is a weighted preference."@en .
 <https://purl.org/ndsa#IssuePreference> <http://www.w3.org/2000/01/rdf-schema#label> "Issue Preference"@en .
 # 
@@ -794,11 +855,21 @@ _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#NegotiationProcess
 <https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
-_:genid6 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Party> .
-_:genid6 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasParticipant> .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid30 .
+_:genid30 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Party> .
+_:genid30 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> "2"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid30 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasParticipant> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid31 .
+_:genid31 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#NegotiationOutcome> .
+_:genid31 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid31 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasOutcome> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid32 .
+_:genid32 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#NegotiationStatus> .
+_:genid32 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid32 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasStatus> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#comment> "A negotiation process is a series of actions and communications between two parties with the goal of reaching an agreement on the terms and conditions of a data sharing offer."@en .
 <https://purl.org/ndsa#NegotiationProcess> <http://www.w3.org/2000/01/rdf-schema#label> "Negotiation Process"@en .
 # 
@@ -839,15 +910,15 @@ _:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://purl.org/ndsa#Party> <http://www.w3.org/2000/01/rdf-schema#comment> "A party is an entity that participates in a negotiation process, it can be a data provider, a data consumer or a third party."@en .
 <https://purl.org/ndsa#Party> <http://www.w3.org/2000/01/rdf-schema#label> "Party"@en .
 # 
+# https://purl.org/ndsa#Preference
+<https://purl.org/ndsa#Preference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://purl.org/ndsa#Preference> <http://www.w3.org/2000/01/rdf-schema#comment> "A preference is a specific preference that a party has regarding a particular issue."@en .
+<https://purl.org/ndsa#Preference> <http://www.w3.org/2000/01/rdf-schema#label> "Preference"@en .
+# 
 # https://purl.org/ndsa#PreferenceRelation
 <https://purl.org/ndsa#PreferenceRelation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://purl.org/ndsa#PreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#comment> "A preference relation is a binary relation that represents the preference of a party over two values of an issue."@en .
 <https://purl.org/ndsa#PreferenceRelation> <http://www.w3.org/2000/01/rdf-schema#label> "Preference Relation"@en .
-# 
-# https://purl.org/ndsa#Prefrence
-<https://purl.org/ndsa#Prefrence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#Prefrence> <http://www.w3.org/2000/01/rdf-schema#comment> "A preference is a specific preference that a party has regarding a particular issue."@en .
-<https://purl.org/ndsa#Prefrence> <http://www.w3.org/2000/01/rdf-schema#label> "Preference"@en .
 # 
 # https://purl.org/ndsa#ProcessingClause
 <https://purl.org/ndsa#ProcessingClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -863,15 +934,15 @@ _:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#Provision
 <https://purl.org/ndsa#Provision> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
-_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://purl.org/ndsa#Term> .
-_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasTerm> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
-_:genid8 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DeonticModality> .
-_:genid8 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#expresses> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid33 .
+_:genid33 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://purl.org/ndsa#Term> .
+_:genid33 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasTerm> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid34 .
+_:genid34 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#DeonticModality> .
+_:genid34 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid34 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#expresses> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#comment> "deontic statement expressed through deontic modality, which can be a permission, an obligation or a prohibition, and a set of terms"@en .
 <https://purl.org/ndsa#Provision> <http://www.w3.org/2000/01/rdf-schema#label> "Provision"@en .
 # 
@@ -951,11 +1022,16 @@ _:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#Term
 <https://purl.org/ndsa#Term> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
-_:genid9 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Issue> .
-_:genid9 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasIssue> .
-_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid35 .
+_:genid35 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Issue> .
+_:genid35 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid35 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasIssue> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://purl.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid36 .
+_:genid36 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#Value> .
+_:genid36 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid36 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasValue> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#comment> "A term is an an association of an issue and its value and it can be seen as a parameter of a provision."@en .
 <https://purl.org/ndsa#Term> <http://www.w3.org/2000/01/rdf-schema#label> "Term"@en .
 # 
@@ -984,30 +1060,14 @@ _:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://purl.org/ndsa#Value
 <https://purl.org/ndsa#Value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
-_:genid10 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#NegotiationOutcome> .
-_:genid10 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasOutcome> .
-_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://purl.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid11 .
-_:genid11 <http://www.w3.org/2002/07/owl#onClass> <https://purl.org/ndsa#NegotiationStatus> .
-_:genid11 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
-_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <https://purl.org/ndsa#hasStatus> .
-_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://purl.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#comment> "Concerns a specific value of an issue"@en .
 <https://purl.org/ndsa#Value> <http://www.w3.org/2000/01/rdf-schema#label> "Value"@en .
 # 
 # https://purl.org/ndsa#ValuePreference
 <https://purl.org/ndsa#ValuePreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://purl.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Prefrence> .
+<https://purl.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Preference> .
 <https://purl.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#comment> "A value preference is a specific preference that a party has regarding a particular value of an issue."@en .
 <https://purl.org/ndsa#ValuePreference> <http://www.w3.org/2000/01/rdf-schema#label> "Value Preference"@en .
-# 
-# https://w3id.org/AccesClause
-<https://w3id.org/AccesClause> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://purl.org/ndsa#Clause> .
-<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#comment> "A clause that specifies that concern all the aspects related to the access to data."@en .
-<https://w3id.org/AccesClause> <http://www.w3.org/2000/01/rdf-schema#label> "Access Clause"@en .
 # 
 # https://w3id.org/idsa/core/Participant
 <https://w3id.org/idsa/core/Participant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

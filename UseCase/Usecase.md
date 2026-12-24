@@ -59,7 +59,7 @@ Here we extract the different relationships between the provision in the clause:
 |`precedes`|10| Permission to retain data, such as its anonymisation, its archiving |Obtain explicit approval from the data provider |
 
 # Negotiation Profiles 
-In this case we consider only the ordinal preferences as an expressive way to represent the prefrences toward values of the issue 
+In this case we consider only the ordinal preferences as an expressive way to represent the preferences toward values of the issue 
 ## Accptable values
 |Issue | Data provider| Data consumer |
 |----|-----|--------|

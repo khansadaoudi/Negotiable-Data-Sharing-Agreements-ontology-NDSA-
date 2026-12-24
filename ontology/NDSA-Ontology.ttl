@@ -39,9 +39,14 @@ terms:description rdf:type owl:AnnotationProperty .
 ###  https://purl.org/ndsa#challenges
 ndsa:challenges rdf:type owl:ObjectProperty ;
                 rdfs:domain ndsa:Argument ;
-                rdfs:range ndsa:DataSharingOffer ,
-                           ndsa:Provision ,
-                           ndsa:Term ;
+                rdfs:range [
+                    a owl:Class ;
+                    owl:unionOf (
+                        ndsa:DataSharingOffer
+                        ndsa:Provision 
+                        ndsa:Term
+                    )
+                ] ;
                 rdfs:comment "The challenges property is used to indicate the arguments that challenges a particular data sharing offer, provision, or term."@en ;
                 rdfs:label "challenges"@en .
 
@@ -56,8 +61,13 @@ ndsa:complements rdf:type owl:ObjectProperty ;
 
 ###  https://purl.org/ndsa#concernsIssue
 ndsa:concernsIssue rdf:type owl:ObjectProperty ;
-                   rdfs:domain ndsa:IssuePreference ,
-                               ndsa:ValuePreference ;
+                   rdfs:domain [
+                       a owl:Class ;
+                       owl:unionOf (
+                           ndsa:IssuePreference
+                           ndsa:ValuePreference
+                       )
+                   ] ;
                    rdfs:range ndsa:Issue ;
                    rdfs:comment "The concernsIssue property is used to indicate the issue that is concerned by an issue preference."@en ;
                    rdfs:label "concerns issue"@en .
@@ -176,7 +186,7 @@ ndsa:hasPossibleValue rdf:type owl:ObjectProperty ;
 ###  https://purl.org/ndsa#hasPreference
 ndsa:hasPreference rdf:type owl:ObjectProperty ;
                    rdfs:domain ndsa:NegotiationProfile ;
-                   rdfs:range ndsa:Prefrence ;
+                   rdfs:range ndsa:Preference ;
                    rdfs:comment "The hasPreference property is used to indicate the preferences that are part of a negotiation profile."@en ;
                    rdfs:label "has preference"@en .
 
@@ -358,11 +368,11 @@ ndsa:receives rdf:type owl:ObjectProperty ;
               rdfs:label "receives"@en .
 
 
-###  https://purl.org/ndsa#responsesTo
-ndsa:responsesTo rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#respondsTo
+ndsa:respondsTo rdf:type owl:ObjectProperty ;
                  rdfs:domain ndsa:DataSharingOffer ;
                  rdfs:range ndsa:DataSharingOffer ;
-                 rdfs:comment "The responsesTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en ;
+                 rdfs:comment "The respondsTo property is used to indicate the data sharing offer that is response to another data sharing offer."@en ;
                  rdfs:label "responses to"@en .
 
 
@@ -425,9 +435,14 @@ ndsa:subjectOf rdf:type owl:ObjectProperty ;
 ###  https://purl.org/ndsa#supports
 ndsa:supports rdf:type owl:ObjectProperty ;
               rdfs:domain ndsa:Argument ;
-              rdfs:range ndsa:DataSharingOffer ,
-                         ndsa:Provision ,
-                         ndsa:Term ;
+              rdfs:range [
+                  a owl:Class ;
+                  owl:unionOf (
+                      ndsa:DataSharingOffer
+                      ndsa:Provision
+                      ndsa:Term
+                  )
+              ] ;
               rdfs:comment "The supports property is used to indicate the arguments that support a particular data sharing offer, provision, or term."@en ;
               rdfs:label "supports"@en .
 
@@ -440,40 +455,40 @@ ndsa:triggeredBy rdf:type owl:ObjectProperty ;
                  rdfs:label "triggered by"@en .
 
 
-###  https://w3id.org/addresses
-<https://w3id.org/addresses> rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#addresses
+ndsa:addresses rdf:type owl:ObjectProperty ;
                              rdfs:domain ndsa:Provision ;
                              rdfs:range ndsa:Party ;
                              rdfs:comment "The addresses property is used to indicate the party that is addressed by a provision."@en ;
                              rdfs:label "addresses"@en .
 
 
-###  https://w3id.org/concernsValue
-<https://w3id.org/concernsValue> rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#concernsValue
+ndsa:concernsValue rdf:type owl:ObjectProperty ;
                                  rdfs:domain ndsa:ValuePreference ;
                                  rdfs:range ndsa:Value ;
                                  rdfs:comment "The concernsValue property is used to indicate the value that is concerned by a value preference."@en ;
                                  rdfs:label "concerns value"@en .
 
 
-###  https://w3id.org/hasActivationCondition
-<https://w3id.org/hasActivationCondition> rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#hasActivationCondition
+ndsa:hasActivationCondition rdf:type owl:ObjectProperty ;
                                           rdfs:domain ndsa:Provision ;
                                           rdfs:range ndsa:ActivationCondition ;
                                           rdfs:comment "The hasActivationCondition property is used to indicate the activation condition that activates the provision when it is satisfied."@en ;
                                           rdfs:label "has activation condition"@en .
 
 
-###  https://w3id.org/hasClause
-<https://w3id.org/hasClause> rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#hasClause
+ndsa:hasClause rdf:type owl:ObjectProperty ;
                              rdfs:domain ndsa:DataSharingOffer ;
                              rdfs:range ndsa:Clause ;
                              rdfs:comment "The hasClause property is used to indicate the clause that is part of a data sharing offer."@en ;
                              rdfs:label "has clause"@en .
 
 
-###  https://w3id.org/hasSecondValue
-<https://w3id.org/hasSecondValue> rdf:type owl:ObjectProperty ;
+###  https://purl.org/ndsa#hasSecondValue
+ndsa:hasSecondValue rdf:type owl:ObjectProperty ;
                                   rdfs:domain ndsa:PreferenceRelation ;
                                   rdfs:range ndsa:Value ;
                                   rdfs:comment "The hasSecondValue property is used to indicate the second value that is concerned by a preference relation."@en ;
@@ -494,8 +509,13 @@ ndsa:hasContent rdf:type owl:DatatypeProperty ;
 
 ###  https://purl.org/ndsa#hasCreationDate
 ndsa:hasCreationDate rdf:type owl:DatatypeProperty ;
-                     rdfs:domain ndsa:DataSharingAgreement ,
-                                 ndsa:DataSharingOffer ;
+                     rdfs:domain [
+                         a owl:Class ;
+                         owl:unionOf (
+                             ndsa:DataSharingAgreement
+                             ndsa:DataSharingOffer
+                         )
+                     ] ;
                      rdfs:range xsd:dateTime ;
                      rdfs:comment "The hasCreationDate property is used to indicate the date when a data sharing agreement or offer was created."@en ;
                      rdfs:label "has creation date"@en .
@@ -527,8 +547,13 @@ ndsa:hasExpression rdf:type owl:DatatypeProperty ;
 
 ###  https://purl.org/ndsa#hasId
 ndsa:hasId rdf:type owl:DatatypeProperty ;
-           rdfs:domain ndsa:DataSharingOffer ,
-                       ndsa:NegotiationRound ;
+           rdfs:domain [
+               a owl:Class ;
+               owl:unionOf (
+                   ndsa:DataSharingOffer
+                   ndsa:NegotiationRound
+               )
+           ] ;
            rdfs:range xsd:int .
 
 
@@ -566,9 +591,14 @@ ndsa:hasTerminationDate rdf:type owl:DatatypeProperty ;
 
 ###  https://purl.org/ndsa#hasText
 ndsa:hasText rdf:type owl:DatatypeProperty ;
-             rdfs:domain ndsa:Clause ,
-                         ndsa:GovernanceRule ,
-                         ndsa:Provision ;
+             rdfs:domain [
+                 a owl:Class ;
+                 owl:unionOf (
+                     ndsa:Clause
+                     ndsa:GovernanceRule
+                     ndsa:Provision
+                 )
+             ] ;
              rdfs:range xsd:string ;
              rdfs:comment "The hasText property is used to indicate the text of a clause or provision."@en ;
              rdfs:label "has text"@en .
@@ -593,8 +623,13 @@ ndsa:hasTimeValue rdf:type owl:DatatypeProperty ;
 
 ###  https://purl.org/ndsa#hasTimestamp
 ndsa:hasTimestamp rdf:type owl:DatatypeProperty ;
-                  rdfs:domain ndsa:Message ,
-                              ndsa:NegotiationRound ;
+                  rdfs:domain [
+                      a owl:Class ;
+                      owl:unionOf (
+                          ndsa:Message
+                          ndsa:NegotiationRound
+                      )
+                  ] ;
                   rdfs:range xsd:dateTimeStamp ;
                   rdfs:comment "The hasTimestamp property is used to indicate the timestamp associated with a message or negotiation round."@en ;
                   rdfs:label "has timestamp"@en .
@@ -650,8 +685,8 @@ ndsa:Argument rdf:type owl:Class ;
               rdfs:label "Argument"@en .
 
 
-###  https://purl.org/ndsa#BussinessRule
-ndsa:BussinessRule rdf:type owl:Class ;
+###  https://purl.org/ndsa#BusinessRule
+ndsa:BusinessRule rdf:type owl:Class ;
                    rdfs:subClassOf ndsa:GovernanceRule ;
                    rdfs:comment "A rule that governs the business part of the negotiation system."@en ;
                    rdfs:label "Business Rule"@en .
@@ -778,13 +813,13 @@ ndsa:DataSharingAgreement rdf:type owl:Class ;
 ###  https://purl.org/ndsa#DataSharingOffer
 ndsa:DataSharingOffer rdf:type owl:Class ;
                       rdfs:subClassOf [ rdf:type owl:Restriction ;
-                                        owl:onProperty <https://w3id.org/hasClause> ;
+                                        owl:onProperty ndsa:hasClause ;
                                         owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                         owl:onClass ndsa:Clause
                                       ] ,
                                       [ rdf:type owl:Restriction ;
                                         owl:onProperty ndsa:leadsTo ;
-                                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                        owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                                         owl:onClass ndsa:DataSharingAgreement
                                       ] ;
                       rdfs:comment "A proposal submitted by a negotiation party specifying the contractual terms and conditions under which it is willing to share or access a data product."@en ;
@@ -859,7 +894,7 @@ ndsa:Issue rdf:type owl:Class ;
 
 ###  https://purl.org/ndsa#IssuePreference
 ndsa:IssuePreference rdf:type owl:Class ;
-                     rdfs:subClassOf ndsa:Prefrence ;
+                     rdfs:subClassOf ndsa:Preference ;
                      rdfs:comment "An issue preference is a specific preference that a party has regarding a particular issue it is a weighted preference."@en ;
                      rdfs:label "Issue Preference"@en .
 
@@ -902,6 +937,16 @@ ndsa:NegotiationProcess rdf:type owl:Class ;
                                           owl:onProperty ndsa:hasParticipant ;
                                           owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
                                           owl:onClass ndsa:Party
+                                        ] , 
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty ndsa:hasOutcome ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onClass ndsa:NegotiationOutcome
+                                        ] ,
+                                        [ rdf:type owl:Restriction ;
+                                          owl:onProperty ndsa:hasStatus ;
+                                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                          owl:onClass ndsa:NegotiationStatus
                                         ] ;
                         rdfs:comment "A negotiation process is a series of actions and communications between two parties with the goal of reaching an agreement on the terms and conditions of a data sharing offer."@en ;
                         rdfs:label "Negotiation Process"@en .
@@ -957,8 +1002,8 @@ ndsa:PreferenceRelation rdf:type owl:Class ;
                         rdfs:label "Preference Relation"@en .
 
 
-###  https://purl.org/ndsa#Prefrence
-ndsa:Prefrence rdf:type owl:Class ;
+###  https://purl.org/ndsa#Preference
+ndsa:Preference rdf:type owl:Class ;
                rdfs:comment "A preference is a specific preference that a party has regarding a particular issue."@en ;
                rdfs:label "Preference"@en .
 
@@ -1085,7 +1130,12 @@ ndsa:Term rdf:type owl:Class ;
                             owl:onProperty ndsa:hasIssue ;
                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
                             owl:onClass ndsa:Issue
-                          ] ;
+                          ], 
+                          [rdf:type owl:Restriction ;
+                            owl:onProperty ndsa:hasValue ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass ndsa:Value
+                          ];
           rdfs:comment "A term is an an association of an issue and its value and it can be seen as a parameter of a provision."@en ;
           rdfs:label "Term"@en .
 
@@ -1119,29 +1169,19 @@ ndsa:UseClause rdf:type owl:Class ;
 
 ###  https://purl.org/ndsa#Value
 ndsa:Value rdf:type owl:Class ;
-           rdfs:subClassOf [ rdf:type owl:Restriction ;
-                             owl:onProperty ndsa:hasOutcome ;
-                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                             owl:onClass ndsa:NegotiationOutcome
-                           ] ,
-                           [ rdf:type owl:Restriction ;
-                             owl:onProperty ndsa:hasStatus ;
-                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
-                             owl:onClass ndsa:NegotiationStatus
-                           ] ;
            rdfs:comment "Concerns a specific value of an issue"@en ;
            rdfs:label "Value"@en .
 
 
 ###  https://purl.org/ndsa#ValuePreference
 ndsa:ValuePreference rdf:type owl:Class ;
-                     rdfs:subClassOf ndsa:Prefrence ;
+                     rdfs:subClassOf ndsa:Preference ;
                      rdfs:comment "A value preference is a specific preference that a party has regarding a particular value of an issue."@en ;
                      rdfs:label "Value Preference"@en .
 
 
-###  https://w3id.org/AccesClause
-<https://w3id.org/AccesClause> rdf:type owl:Class ;
+###  https://purl.org/ndsa#AccessClause
+ndsa:AccessClause rdf:type owl:Class ;
                                rdfs:subClassOf ndsa:Clause ;
                                rdfs:comment "A clause that specifies that concern all the aspects related to the access to data."@en ;
                                rdfs:label "Access Clause"@en .

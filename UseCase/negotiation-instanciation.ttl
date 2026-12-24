@@ -34,7 +34,7 @@ ex:UseCaseGovernanceFramework a ndsa:GovernanceFramework ;
         ex:StorageInfrastructureApprovalRule,
         ex:EthicalApprovalRevocationRule .
 
-ex:MemberAccessApprovalRule a ndsa:BussinessRule; ;
+ex:MemberAccessApprovalRule a ndsa:BusinessRule ;
     ndsa:hasText "The member access has to be approved." .
 
 ex:StorageInfrastructureApprovalRule a ndsa:TechnicalRule ;
@@ -529,7 +529,7 @@ ex:Round2Offer a ndsa:DataSharingOffer;
     rdfs:label "Consumer counteroffer";
     ndsa:hasId "102"^^xsd:int;
     ndsa:exchangedIn ex:Round2;
-    ndsa:responsesTo ex:Round1Offer;
+    ndsa:respondsTo ex:Round1Offer;
     ndsa:negotiateOver ex:CancerPatientDataset;
     ndsa:hasClause ex:Round2DurationClause,
                    ex:Round2PriceClause,
@@ -608,7 +608,7 @@ ex:Round3Offer a ndsa:DataSharingOffer;
     rdfs:label "Compromise offer";
     ndsa:hasId "103"^^xsd:int;
     ndsa:exchangedIn ex:Round3;
-    ndsa:responsesTo ex:Round2Offer;
+    ndsa:respondsTo ex:Round2Offer;
     ndsa:negotiateOver ex:CancerPatientDataset;
     ndsa:hasClause ex:Round3DurationClause,
                    ex:Round3PriceClause,
